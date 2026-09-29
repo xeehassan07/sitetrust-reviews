@@ -1,0 +1,85 @@
+// ============================================================================
+// LOCALE CONFIG — pure constants, safe to import from anywhere (incl. proxy).
+// ============================================================================
+
+export const locales = ["en", "de", "fr", "it", "es"] as const;
+
+export type Locale = (typeof locales)[number];
+
+export const defaultLocale: Locale = "en";
+
+export const localeNames: Record<Locale, string> = {
+  en: "English",
+  de: "Deutsch",
+  fr: "Français",
+  it: "Italiano",
+  es: "Español",
+};
+
+/** BCP-47 region tag used for `og:locale` / `<html lang>` where region matters. */
+export const localeRegion: Record<Locale, string> = {
+  en: "en_US",
+  de: "de_DE",
+  fr: "fr_FR",
+  it: "it_IT",
+  es: "es_ES",
+};
+
+export function isLocale(value: string): value is Locale {
+  return (locales as readonly string[]).includes(value);
+}
+
+/**
+ * ISO 3166-1 alpha-2 country code -> locale, for IP/geo language detection.
+ * Countries not listed fall through to `Accept-Language` / the default.
+ */
+const countryToLocale: Record<string, Locale> = {
+  // German
+  AT: "de",
+  CH: "de",
+  DE: "de",
+  LI: "de",
+  // French
+  BE: "fr",
+  FR: "fr",
+  LU: "fr",
+  MC: "fr",
+  // Italian
+  IT: "it",
+  SM: "it",
+  VA: "it",
+  // Spanish
+  AR: "es",
+  BO: "es",
+  CL: "es",
+  CO: "es",
+  CR: "es",
+  CU: "es",
+  DO: "es",
+  EC: "es",
+  ES: "es",
+  GQ: "es",
+  GT: "es",
+  HN: "es",
+  MX: "es",
+  NI: "es",
+  PA: "es",
+  PE: "es",
+  PY: "es",
+  SV: "es",
+  UY: "es",
+  VE: "es",
+};
+
+/** Resolve a country code (e.g. Vercel `request.geo.country`) to a locale,
+ *  or `undefined` when there is no match. */
+export function localeForCountry(country: string | undefined): Locale | undefined {
+  if (!country) return undefined;
+  return countryToLocale[country.toUpperCase()];
+}
+
+/** Prefix an app path with the locale. "/" -> "/en"; "/reviews" -> "/en/reviews". */
+export function localePath(locale: Locale, path: string): string {
+  const base = path.startsWith("/") ? path : `/${path}`;
+  return base === "/" ? `/${locale}` : `/${locale}${base}`;
+}
