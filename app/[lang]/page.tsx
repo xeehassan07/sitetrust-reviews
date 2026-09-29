@@ -10,7 +10,7 @@ import { formatMonthYear } from "@/lib/i18n/format";
 import { localizeReviews } from "@/lib/i18n/reviews";
 import JsonLd from "@/components/JsonLd";
 import SectionHeading from "@/components/SectionHeading";
-import ReviewCard from "@/components/ReviewCard";
+import ReviewGrid from "@/components/ReviewGrid";
 import ComparisonTable from "@/components/ComparisonTable";
 import Quiz from "@/components/Quiz";
 import { ArrowRight, Check, Search, Shield, Star } from "@/components/icons";
@@ -152,15 +152,13 @@ export default async function HomePage() {
             eyebrow={m.home.latestEyebrow}
             title={m.home.latestTitle}
           />
-          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {latestReviews.map((r) => (
-              <ReviewCard
-                key={r.slug}
-                review={toReviewCardData(r)}
-                locale={locale}
-                common={m.common}
-              />
-            ))}
+          <div className="mt-12">
+            <ReviewGrid
+              reviews={latestReviews.map(toReviewCardData)}
+              locale={locale}
+              common={m.common}
+              labels={m.reviews}
+            />
           </div>
         </div>
       </section>
