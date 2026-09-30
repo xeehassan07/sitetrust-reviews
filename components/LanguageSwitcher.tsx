@@ -32,7 +32,9 @@ export default function LanguageSwitcher({ label }: { label: string }) {
   function change(next: Locale) {
     document.cookie = `lang=${next}; path=/; max-age=31536000; samesite=lax`;
     const base = rest.length ? `/${rest.join("/")}` : "";
-    window.location.href = `/${next}${base}`;
+    // The default locale has no URL prefix, so an English switch lands on the
+    // clean path ("/", "/reviews/…") instead of "/en/…".
+    window.location.href = next === defaultLocale ? base || "/" : `/${next}${base}`;
   }
 
   useEffect(() => {

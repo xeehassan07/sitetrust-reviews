@@ -15,10 +15,10 @@ function geoCountry(request: NextRequest): string | undefined {
 }
 
 /**
- * Redirect locale-less requests (including "/") to the user's preferred
- * locale. Priority: manual `lang` cookie > IP/geo country > `Accept-Language`
+ * Resolve the preferred locale for a locale-less request (including "/").
+ * Priority: manual `lang` cookie > IP/geo country > `Accept-Language`
  * header > default. Requests that already carry a valid locale prefix pass
- * straight through.
+ * straight through (see `proxy` below).
  */
 function detectLocale(request: NextRequest): string {
   // 1. Manual choice (the header dropdown sets this cookie) always wins.
@@ -58,8 +58,18 @@ export function proxy(request: NextRequest) {
     ? `/${pathname.split("/").slice(2).join("/")}`
     : pathname;
 
-  // Locale-prefixed request: pass through, except permanent legacy renames.
+  // Locale-prefixed request.
   if (hasLocale) {
+    // The default locale has no URL prefix, so redirect `/en/...` to its
+    // prefix-less canonical form (one URL per English page).
+    if (first === defaultLocale) {
+      const url = request.nextUrl.clone();
+      url.pathname = rest;
+      const response = NextResponse.redirect(url, 301);
+      response.headers.set("Cache-Control", "public, max-age=31536000, immutable");
+      return response;
+    }
+    // Non-default locale: pass through, except permanent legacy renames.
     const mapped = LEGACY_REDIRECTS[rest];
     if (mapped) {
       const url = request.nextUrl.clone();
@@ -69,14 +79,23 @@ export function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
-  // Locale-less request: detect locale, apply any legacy rename, redirect.
+  // Locale-less request: detect locale, apply any legacy rename.
   const locale = detectLocale(request);
   const target = LEGACY_REDIRECTS[rest] ?? rest;
+
+  if (locale === defaultLocale) {
+    // Default locale is served from the clean, prefix-less URL. Rewrite
+    // internally to the `[lang]` route so the browser URL stays unchanged.
+    const url = request.nextUrl.clone();
+    url.pathname = target === "/" ? `/${defaultLocale}` : `/${defaultLocale}${target}`;
+    return NextResponse.rewrite(url);
+  }
+
+  // Non-default locale: redirect to the locale-prefixed URL. This depends on
+  // per-request cookie / geo / Accept-Language, so it must never be cached.
   const url = request.nextUrl.clone();
   url.pathname = target === "/" ? `/${locale}` : `/${locale}${target}`;
   const response = NextResponse.redirect(url);
-  // The target locale depends on per-request cookie / geo / Accept-Language,
-  // so this redirect must never be cached by a browser or CDN.
   response.headers.set("Cache-Control", "no-store");
   return response;
 }

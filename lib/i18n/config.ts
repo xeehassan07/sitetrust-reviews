@@ -78,8 +78,11 @@ export function localeForCountry(country: string | undefined): Locale | undefine
   return countryToLocale[country.toUpperCase()];
 }
 
-/** Prefix an app path with the locale. "/" -> "/en"; "/reviews" -> "/en/reviews". */
+/** Prefix an app path with the locale, omitting the prefix for the default
+ *  locale. "/" -> "/" for "en" but "/" -> "/de" for "de"; "/reviews" ->
+ *  "/reviews" for "en" but "/de/reviews" for "de". */
 export function localePath(locale: Locale, path: string): string {
   const base = path.startsWith("/") ? path : `/${path}`;
+  if (locale === defaultLocale) return base;
   return base === "/" ? `/${locale}` : `/${locale}${base}`;
 }
