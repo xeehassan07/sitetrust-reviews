@@ -115,21 +115,36 @@ export function jsonLdBreadcrumbs(items: { name: string; path: string }[]) {
   };
 }
 
+/** Serialize a `YYYY-MM-DD` review date as a full ISO 8601 datetime. Google
+ *  accepts date-only strings, but a complete timestamp removes any ambiguity
+ *  in rich-results parsing. */
+function toIsoDate(date: string): string {
+  return new Date(date).toISOString();
+}
+
 export function jsonLdReview(review: Review, locale: Locale) {
   const author = getAuthorByName(review.author);
   return {
     "@context": "https://schema.org",
     "@type": "Review",
+    url: absoluteUrl(localePath(locale, `/reviews/${review.slug}`)),
     itemReviewed: {
-      "@type": "Product",
+      "@type": "SoftwareApplication",
       name: review.name,
       description: review.summary,
+      applicationCategory: "FinanceApplication",
+      operatingSystem: "Web",
       image: absoluteUrl(localePath(locale, `/reviews/${review.slug}/opengraph-image`)),
     },
     author: {
       "@type": "Person",
       name: review.author,
       ...(author ? { url: absoluteUrl(localePath(locale, `/author/${author.slug}`)) } : {}),
+    },
+    publisher: {
+      "@type": "Organization",
+      name: site.name,
+      url: site.url,
     },
     reviewRating: {
       "@type": "Rating",
@@ -138,8 +153,8 @@ export function jsonLdReview(review: Review, locale: Locale) {
       worstRating: 1,
     },
     reviewBody: review.verdict,
-    datePublished: review.publishedAt,
-    dateModified: review.updatedAt,
+    datePublished: toIsoDate(review.publishedAt),
+    dateModified: toIsoDate(review.updatedAt),
   };
 }
 
