@@ -6,7 +6,7 @@ export const batch2: Review[] = [
   {
     "slug": "finarvex",
     "name": "Finarvex",
-    "title": "Finarvex Review: AI Signals for Crypto & Forex",
+    "title": "Finarvex Review 2026: AI Signals for Crypto & Forex",
     "metaDescription": "Finarvex review: AI trading signals across crypto and forex with a $250 minimum. We rate it 4.1/5.",
     "monogram": "FV",
     "accent": "#b45309",
@@ -201,7 +201,7 @@ export const batch2: Review[] = [
   {
     "slug": "stakeli",
     "name": "Stakeli",
-    "title": "Stakeli Review: Crypto Staking & AI Trading",
+    "title": "Stakeli Review 2026: Crypto Staking & AI Trading",
     "metaDescription": "Stakeli review: crypto staking and AI trading on one platform with a $250 minimum. Our 4.0/5 verdict.",
     "monogram": "SK",
     "accent": "#0f766e",
@@ -396,7 +396,7 @@ export const batch2: Review[] = [
   {
     "slug": "momentum-finspire",
     "name": "Momentum Finspire",
-    "title": "Momentum Finspire Review: Momentum AI for Stocks & Crypto",
+    "title": "Momentum Finspire Review 2026: Momentum AI for Stocks & Crypto",
     "metaDescription": "Momentum Finspire review: momentum-based AI signals for stocks and crypto with a $250 minimum. Rated 4.2/5.",
     "monogram": "MF",
     "accent": "#1d4ed8",
@@ -591,7 +591,7 @@ export const batch2: Review[] = [
   {
     "slug": "thorn-fondwell",
     "name": "Thorn Fondwell",
-    "title": "Thorn Fondwell Review: Hedge-Fund-Style AI Claims",
+    "title": "Thorn Fondwell Review 2026: Hedge-Fund-Style AI Claims",
     "metaDescription": "Thorn Fondwell review: we test this hedge-fund-style AI asset manager's claims against reality. Our 3.8/5 verdict.",
     "monogram": "TF",
     "accent": "#6d28d9",
@@ -798,7 +798,7 @@ export const batch2: Review[] = [
   {
     "slug": "torch-kapivex",
     "name": "Torch Kapivex",
-    "title": "Torch Kapivex Review: High-Leverage Forex Signals",
+    "title": "Torch Kapivex Review 2026: High-Leverage Forex Signals",
     "metaDescription": "Torch Kapivex review: high-leverage forex AI signals with unverified claims. We rate it 3.8/5.",
     "monogram": "TK",
     "accent": "#c2410c",
@@ -1005,7 +1005,7 @@ export const batch2: Review[] = [
   {
     "slug": "prunkelvor",
     "name": "Prunkelvor",
-    "title": "Prunkelvor Review: Automated Crypto Trading Claims",
+    "title": "Prunkelvor Review 2026: Automated Crypto Trading Claims",
     "metaDescription": "Prunkelvor review: we test this automated crypto trading platform's claims. Our 3.9/5 verdict.",
     "monogram": "PV",
     "accent": "#4f46e5",
@@ -1214,7 +1214,7 @@ export const batch2: Review[] = [
   {
     "slug": "mercerholm",
     "name": "Mercerholm",
-    "title": "Mercerholm Review: Wealth-Management-Style AI Investing",
+    "title": "Mercerholm Review 2026: Wealth-Management-Style AI Investing",
     "metaDescription": "Mercerholm review: wealth-management-style AI investing with a $250 minimum. We rate it 4.0/5.",
     "monogram": "MH",
     "accent": "#155e75",
@@ -1409,7 +1409,7 @@ export const batch2: Review[] = [
   {
     "slug": "kramuzgolu",
     "name": "Kramuzgolu",
-    "title": "Kramuzgolu Review: Crypto & Forex Auto-Trading Claims",
+    "title": "Kramuzgolu Review 2026: Crypto & Forex Auto-Trading Claims",
     "metaDescription": "Kramuzgolu review: crypto and forex auto-trading with thin evidence. We rate it 3.8/5.",
     "monogram": "KR",
     "accent": "#be185d",
@@ -1618,7 +1618,7 @@ export const batch2: Review[] = [
   {
     "slug": "cristal-fondion",
     "name": "Cristal Fondion",
-    "title": "Cristal Fondion Review: European Fund-Style AI Investing",
+    "title": "Cristal Fondion Review 2026: European Fund-Style AI Investing",
     "metaDescription": "Cristal Fondion review: European fund-style AI investing with a $250 minimum. We rate it 4.1/5.",
     "monogram": "CF",
     "accent": "#0369a1",
@@ -1813,7 +1813,7 @@ export const batch2: Review[] = [
   {
     "slug": "stala-rentovanto",
     "name": "Stálá Rentovanto",
-    "title": "Stálá Rentovanto Review: Passive-Income Robo-Advisor",
+    "title": "Stálá Rentovanto Review 2026: Passive-Income Robo-Advisor",
     "metaDescription": "Stálá Rentovanto review: we test this passive-income robo-advisor's claims. Our 3.8/5 verdict.",
     "monogram": "SR",
     "accent": "#a16207",
@@ -2020,7 +2020,7 @@ export const batch2: Review[] = [
   {
     "slug": "valoriai",
     "name": "Valoriai",
-    "title": "Valoriai Review: AI Trading with Copy-Trading",
+    "title": "Valoriai Review 2026: AI Trading with Copy-Trading",
     "metaDescription": "Valoriai review: AI trading with copy-trading features and a $250 minimum. We rate it 4.1/5.",
     "monogram": "VA",
     "accent": "#4338ca",
@@ -2215,7 +2215,7 @@ export const batch2: Review[] = [
   {
     "slug": "boreal-zinsmere",
     "name": "Boreal Zinsmere",
-    "title": "Boreal Zinsmere Review: Interest-Yield AI Investing",
+    "title": "Boreal Zinsmere Review 2026: Interest-Yield AI Investing",
     "metaDescription": "Boreal Zinsmere review: interest-yield AI investing with a $250 minimum. Our 4.0/5 verdict.",
     "monogram": "BZ",
     "accent": "#0e7490",
@@ -2410,7 +2410,7 @@ export const batch2: Review[] = [
   {
     "slug": "hodladvisor-ai",
     "name": "Hodladvisor AI",
-    "title": "Hodladvisor AI Review: Long-Term Crypto Guidance",
+    "title": "Hodladvisor AI Review 2026: Long-Term Crypto Guidance",
     "metaDescription": "Hodladvisor AI review: long-term crypto guidance with AI signals and a $250 minimum. Rated 4.0/5.",
     "monogram": "HA",
     "accent": "#059669",
@@ -2605,7 +2605,7 @@ export const batch2: Review[] = [
   {
     "slug": "trade-fortune-ai",
     "name": "Trade Fortune AI",
-    "title": "Trade Fortune AI Review: Multi-Asset AI Signals",
+    "title": "Trade Fortune AI Review 2026: Multi-Asset AI Signals",
     "metaDescription": "Trade Fortune AI review: multi-asset AI trading signals with a $250 minimum. We rate it 4.3/5.",
     "monogram": "TR",
     "accent": "#92400e",
@@ -2800,7 +2800,7 @@ export const batch2: Review[] = [
   {
     "slug": "skelvurizont",
     "name": "Skelvurizont",
-    "title": "Skelvurizont Review: Automated Crypto Bot Claims",
+    "title": "Skelvurizont Review 2026: Automated Crypto Bot Claims",
     "metaDescription": "Skelvurizont review: we test this automated crypto bot's claims against reality. Our 3.9/5 verdict.",
     "monogram": "SV",
     "accent": "#7c2d12",
@@ -3008,7 +3008,7 @@ export const batch2: Review[] = [
   {
     "slug": "velgorinth-marnexa",
     "name": "Velgorinth Marnexa",
-    "title": "Velgorinth Marnexa Review: AI Trading Claims Tested",
+    "title": "Velgorinth Marnexa Review 2026: AI Trading Claims Tested",
     "metaDescription": "Velgorinth Marnexa review: we test this AI trading platform's claims against reality. Our 3.8/5 verdict.",
     "monogram": "VM",
     "accent": "#581c87",
@@ -3216,7 +3216,7 @@ export const batch2: Review[] = [
   {
     "slug": "groei",
     "name": "Groei",
-    "title": "Groei Review: Automated Crypto Trading",
+    "title": "Groei Review 2026: Automated Crypto Trading",
     "metaDescription": "Groei review: automated crypto trading with a $250 minimum. Our 3.9/5 verdict.",
     "monogram": "GR",
     "accent": "#166534",
@@ -3424,7 +3424,7 @@ export const batch2: Review[] = [
   {
     "slug": "hexoria-forex",
     "name": "Hexoria Forex",
-    "title": "Hexoria Forex Review: Forex-Focused AI Signals",
+    "title": "Hexoria Forex Review 2026: Forex-Focused AI Signals",
     "metaDescription": "Hexoria Forex review: forex-focused AI signals with a $250 minimum. We rate it 4.0/5.",
     "monogram": "HX",
     "accent": "#1e40af",
@@ -3619,7 +3619,7 @@ export const batch2: Review[] = [
   {
     "slug": "investormatch",
     "name": "Investormatch",
-    "title": "Investormatch Review: AI Trade Ideas & Matching",
+    "title": "Investormatch Review 2026: AI Trade Ideas & Matching",
     "metaDescription": "Investormatch review: AI trade ideas and strategy matching with a $250 minimum. We rate it 4.3/5.",
     "monogram": "IM",
     "accent": "#065f46",
@@ -3814,7 +3814,7 @@ export const batch2: Review[] = [
   {
     "slug": "bitcoin-apex",
     "name": "Bitcoin Apex",
-    "title": "Bitcoin Apex Review: BTC-Focused AI Trading",
+    "title": "Bitcoin Apex Review 2026: BTC-Focused AI Trading",
     "metaDescription": "Bitcoin Apex review: BTC-focused AI trading signals with a $250 minimum. We rate it 4.1/5.",
     "monogram": "BA",
     "accent": "#b91c1c",
@@ -4009,7 +4009,7 @@ export const batch2: Review[] = [
   {
     "slug": "xrplatform",
     "name": "XrPlatform",
-    "title": "XrPlatform Review: AI Trading Claims Tested",
+    "title": "XrPlatform Review 2026: AI Trading Claims Tested",
     "metaDescription": "XrPlatform review: we test this AI trading platform's claims against reality. Our 3.9/5 verdict.",
     "monogram": "XR",
     "accent": "#3730a3",
@@ -4217,7 +4217,7 @@ export const batch2: Review[] = [
   {
     "slug": "signal-ark-app",
     "name": "Signal +Ark App",
-    "title": "Signal +Ark App Review: Trading Signals on Mobile",
+    "title": "Signal +Ark App Review 2026: Trading Signals on Mobile",
     "metaDescription": "Signal +Ark App review: mobile trading signals with a $250 minimum. We rate it 4.0/5.",
     "monogram": "AR",
     "accent": "#047857",
@@ -4412,7 +4412,7 @@ export const batch2: Review[] = [
   {
     "slug": "switch-hub-app",
     "name": "Switch Hub App",
-    "title": "Switch Hub App Review: Multi-Exchange Trading Claims",
+    "title": "Switch Hub App Review 2026: Multi-Exchange Trading Claims",
     "metaDescription": "Switch Hub App review: we test this multi-exchange trading app's claims. Our 3.9/5 verdict.",
     "monogram": "SH",
     "accent": "#9a3412",
@@ -4620,7 +4620,7 @@ export const batch2: Review[] = [
   {
     "slug": "finance26",
     "name": "Finance26",
-    "title": "Finance26 Review: AI Trading with a Budget Focus",
+    "title": "Finance26 Review 2026: AI Trading with a Budget Focus",
     "metaDescription": "Finance26 review: AI trading with a budget-friendly $250 minimum. We rate it 4.0/5.",
     "monogram": "F26",
     "accent": "#075985",
@@ -4815,7 +4815,7 @@ export const batch2: Review[] = [
   {
     "slug": "sensebroker-ai",
     "name": "Sensebroker AI",
-    "title": "Sensebroker AI Review: AI-Assisted Broker Signals",
+    "title": "Sensebroker AI Review 2026: AI-Assisted Broker Signals",
     "metaDescription": "Sensebroker AI review: AI-assisted broker signals with a $250 minimum. We rate it 4.2/5.",
     "monogram": "SB",
     "accent": "#3f3f46",
@@ -5010,7 +5010,7 @@ export const batch2: Review[] = [
   {
     "slug": "boersengenien-ai",
     "name": "Börsengenien Ai",
-    "title": "Börsengenien Ai Review: German 'Stock Genius' AI Claims",
+    "title": "Börsengenien Ai Review 2026: German 'Stock Genius' AI Claims",
     "metaDescription": "Börsengenien Ai review: we test this German 'stock genius' AI platform's claims. Our 3.9/5 verdict.",
     "monogram": "BG",
     "accent": "#854d0e",

@@ -1,6 +1,7 @@
 import type { Faq, Review, ReviewFacts, ReviewSection, TradingStep } from "../reviews";
 import { getReview } from "../reviews";
 import type { Locale } from "./config";
+import { interpolate } from "./format";
 import { reviewTitles } from "./review-titles";
 import { deReviews } from "./reviews-de";
 import { frReviews } from "./reviews-fr";
@@ -256,15 +257,48 @@ const introByLocale: Record<
 };
 
 /** Return a copy of `review` with prose translated for `locale`. */
+/** Resolve `{name}`, `{min}` and `{rating}` placeholders left in review prose.
+ *  Seed reviews use these tokens (e.g. "Opening an account with {name}"), so we
+ *  fill them in before the review reaches the page. */
+function resolvePlaceholders(review: Review): Review {
+  const vars: Record<string, string> = {
+    name: review.name,
+    min: review.minimumDeposit ?? "$250",
+    rating: review.rating.toFixed(1),
+  };
+  const t = (s: string) => interpolate(s, vars);
+  return {
+    ...review,
+    summary: t(review.summary),
+    verdict: t(review.verdict),
+    tagline: t(review.tagline),
+    intro: review.intro.map(t),
+    sections: review.sections.map((s) => ({
+      ...s,
+      heading: t(s.heading),
+      paragraphs: s.paragraphs.map(t),
+    })),
+    tradingSteps: review.tradingSteps.map((s) => ({
+      ...s,
+      heading: t(s.heading),
+      paragraphs: s.paragraphs.map(t),
+    })),
+    faq: review.faq.map((f) => ({
+      question: t(f.question),
+      answer: t(f.answer),
+    })),
+  };
+}
+
 export function localizeReview(review: Review, locale: Locale): Review {
-  if (locale === "en") return review;
+  if (locale === "en") return resolvePlaceholders(review);
   const l10n = reviewL10n[locale][review.slug];
-  if (!l10n) return review;
+  if (!l10n) return resolvePlaceholders(review);
 
   const rating = review.rating.toFixed(1);
   const intro = introByLocale[locale];
 
-  return {
+  return resolvePlaceholders({
     ...review,
     ...l10n,
     category: categoryByLocale[locale][review.category] ?? review.category,
@@ -281,7 +315,7 @@ export function localizeReview(review: Review, locale: Locale): Review {
       intro.closing(review.name),
     ],
     facts: l10n.facts ?? localizeFacts(review.facts, locale),
-  };
+  });
 }
 
 /** Fetch a review already localized for `locale`. */
