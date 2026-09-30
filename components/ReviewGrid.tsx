@@ -37,6 +37,9 @@ export default function ReviewGrid({
         ))}
       </div>
 
+      {/* Scroll sentinel: reaching this triggers the lead-capture popup. */}
+      <div aria-hidden="true" data-lead-trigger />
+
       {pageCount > 1 && (
         <nav
           aria-label={labels.pagination}

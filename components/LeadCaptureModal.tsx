@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { PhoneInput } from "react-international-phone";
 import { site } from "@/lib/site";
 import { Check, X } from "@/components/icons";
@@ -9,13 +9,13 @@ import type { Messages } from "@/lib/i18n/messages-en";
 import "react-international-phone/style.css";
 
 const STORAGE_KEY = "st-lead-dismissed";
-const EXIT_KEY = "st-exit-shown";
 
 /**
  * First-visit lead-capture popup. Shows once per browser (dismissal is stored
- * in localStorage), after a short delay. On submit it posts to a configured
- * form endpoint when one is set, otherwise it opens the visitor's email client
- * pre-filled, matching the contact form's zero-backend pattern.
+ * in localStorage) when the visitor scrolls to the end of the review cards.
+ * On submit it posts to a configured form endpoint when one is set, otherwise
+ * it opens the visitor's email client pre-filled, matching the contact form's
+ * zero-backend pattern.
  */
 export default function LeadCaptureModal({
   labels,
@@ -34,6 +34,10 @@ export default function LeadCaptureModal({
   });
   const [detectedCountry, setDetectedCountry] = useState<string | null>(null);
 
+  // Show the popup once per browser, but only when the visitor scrolls to the
+  // end of the review cards. A sentinel (`data-lead-trigger`) is rendered at
+  // the bottom of the review grid on the homepage and the reviews page; we
+  // observe it and open the modal the first time it scrolls into view.
   useEffect(() => {
     if (typeof window === "undefined") return;
     let dismissed = false;
@@ -43,38 +47,21 @@ export default function LeadCaptureModal({
       dismissed = false;
     }
     if (dismissed) return;
-    const timer = window.setTimeout(() => setOpen(true), 2500);
-    return () => window.clearTimeout(timer);
-  }, []);
 
-  // Mirror `open` so the exit-intent listener (registered once) sees current state.
-  const openRef = useRef(false);
-  useEffect(() => {
-    openRef.current = open;
-  }, [open]);
+    const sentinel = document.querySelector<HTMLElement>("[data-lead-trigger]");
+    if (!sentinel || typeof IntersectionObserver === "undefined") return;
 
-  useEffect(() => {
-    if (typeof window === "undefined") return;
-    const onExit = (e: MouseEvent) => {
-      // Desktop exit-intent: the pointer leaves via the top edge of the viewport.
-      if (e.relatedTarget || e.clientY > 0) return;
-      if (openRef.current) return;
-      let shown = false;
-      try {
-        shown = Boolean(window.localStorage.getItem(EXIT_KEY));
-      } catch {
-        shown = false;
-      }
-      if (shown) return;
-      try {
-        window.localStorage.setItem(EXIT_KEY, "1");
-      } catch {
-        /* ignore */
-      }
-      setOpen(true);
-    };
-    document.addEventListener("mouseout", onExit);
-    return () => document.removeEventListener("mouseout", onExit);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setOpen(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0 },
+    );
+    observer.observe(sentinel);
+    return () => observer.disconnect();
   }, []);
 
   useEffect(() => {

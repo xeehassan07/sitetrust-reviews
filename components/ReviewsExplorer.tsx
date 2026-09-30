@@ -150,16 +150,21 @@ export default function ReviewsExplorer({
 
       {/* Grid */}
       {filtered.length > 0 ? (
-        <div className="mt-5 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {pageItems.map((r) => (
-            <ReviewCard
-              key={r.slug}
-              review={r}
-              locale={locale}
-              common={common}
-            />
-          ))}
-        </div>
+        <>
+          <div className="mt-5 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {pageItems.map((r) => (
+              <ReviewCard
+                key={r.slug}
+                review={r}
+                locale={locale}
+                common={common}
+              />
+            ))}
+          </div>
+
+          {/* Scroll sentinel: reaching this triggers the lead-capture popup. */}
+          <div aria-hidden="true" data-lead-trigger />
+        </>
       ) : (
         <div className="mt-5 rounded-2xl border border-dashed border-slate-300 bg-white p-12 text-center">
           <p className="text-lg font-semibold text-slate-900">
