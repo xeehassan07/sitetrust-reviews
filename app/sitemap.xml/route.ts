@@ -1,12 +1,25 @@
-import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { reviews } from "@/lib/reviews";
 import { authors } from "@/lib/authors";
 import { comparisonPairs } from "@/lib/comparisons";
 import { locales, localePath, type Locale } from "@/lib/i18n/config";
 
-type Entry = MetadataRoute.Sitemap[number];
-type ChangeFrequency = NonNullable<Entry["changeFrequency"]>;
+type ChangeFrequency =
+  | "always"
+  | "hourly"
+  | "daily"
+  | "weekly"
+  | "monthly"
+  | "yearly"
+  | "never";
+
+interface Entry {
+  url: string;
+  lastModified: Date;
+  changeFrequency: ChangeFrequency;
+  priority: number;
+  alternates: Record<Locale, string>;
+}
 
 // Fixed "last modified" for pages whose content changes rarely. Using
 // `new Date()` here would tell crawlers the page changed on every crawl,
@@ -26,10 +39,11 @@ function urlFor(locale: Locale, path: string): string {
 }
 
 /** Hreflang alternates map for every locale of a path. */
-function alternates(path: string) {
-  return {
-    languages: Object.fromEntries(locales.map((l) => [l, urlFor(l, path)])),
-  };
+function alternates(path: string): Record<Locale, string> {
+  return Object.fromEntries(locales.map((l) => [l, urlFor(l, path)])) as Record<
+    Locale,
+    string
+  >;
 }
 
 /** Fan out a single path into one entry per locale, each with hreflang. */
@@ -69,12 +83,10 @@ const STATIC_PAGES: StaticPage[] = [
   { path: "/risk-disclaimer", lastModified: STATIC_LAST_MODIFIED, changeFrequency: "yearly", priority: 0.3 },
 ];
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPages: Entry[] = STATIC_PAGES.flatMap((p) =>
-    localizedEntries(p.path, p),
-  );
+function buildEntries(): Entry[] {
+  const staticPages = STATIC_PAGES.flatMap((p) => localizedEntries(p.path, p));
 
-  const authorPages: Entry[] = authors.flatMap((a) =>
+  const authorPages = authors.flatMap((a) =>
     localizedEntries(`/author/${a.slug}`, {
       lastModified: STATIC_LAST_MODIFIED,
       changeFrequency: "monthly",
@@ -82,7 +94,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }),
   );
 
-  const reviewPages: Entry[] = reviews.flatMap((r) =>
+  const reviewPages = reviews.flatMap((r) =>
     localizedEntries(`/reviews/${r.slug}`, {
       lastModified: new Date(r.updatedAt),
       changeFrequency: "monthly",
@@ -90,7 +102,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }),
   );
 
-  const comparePages: Entry[] = comparisonPairs().flatMap((p) =>
+  const comparePages = comparisonPairs().flatMap((p) =>
     localizedEntries(`/compare/${p.slug}`, {
       lastModified: new Date(
         Math.max(+new Date(p.a.updatedAt), +new Date(p.b.updatedAt)),
@@ -101,4 +113,54 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   return [...staticPages, ...authorPages, ...reviewPages, ...comparePages];
+}
+
+/** Escape a string for use inside XML text / attribute values. */
+function esc(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
+/** Serialize the entries to a sitemap XML document with an XSL stylesheet
+ *  attached so browsers render a readable page instead of raw tags. */
+function renderXml(entries: Entry[]): string {
+  const lines: string[] = [];
+
+  lines.push('<?xml version="1.0" encoding="UTF-8"?>');
+  lines.push('<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>');
+  lines.push(
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+  );
+
+  for (const entry of entries) {
+    const lastmod = entry.lastModified.toISOString().slice(0, 10);
+    lines.push("  <url>");
+    lines.push(`    <loc>${esc(entry.url)}</loc>`);
+    lines.push(`    <lastmod>${lastmod}</lastmod>`);
+    lines.push(`    <changefreq>${entry.changeFrequency}</changefreq>`);
+    lines.push(`    <priority>${entry.priority}</priority>`);
+    for (const [locale, href] of Object.entries(entry.alternates)) {
+      lines.push(
+        `    <xhtml:link rel="alternate" hreflang="${locale}" href="${esc(href)}"/>`,
+      );
+    }
+    lines.push("  </url>");
+  }
+
+  lines.push("</urlset>");
+  return lines.join("\n") + "\n";
+}
+
+export function GET() {
+  const xml = renderXml(buildEntries());
+  return new Response(xml, {
+    headers: {
+      "Content-Type": "application/xml; charset=utf-8",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+    },
+  });
 }
