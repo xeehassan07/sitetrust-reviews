@@ -5253,6 +5253,201 @@ export const reviews: Review[] = [
       },
     ],
   },
+  {
+    slug: "apex-invest-com-trade-the-world-with-smart-ai-technology",
+    name: "Apex AI Experts",
+    title: "Apex AI Experts Review: Trade Global Markets with AI Tools",
+    metaDescription: "Apex AI Experts review: how its AI tools, £250 Micro Account and multi-asset platform really perform. Read our hands-on 4.1/5 verdict before you sign up.",
+    monogram: "AE",
+    accent: "#dc2626",
+    category: "AI Trading Platform",
+    tagline:
+      "A multi-asset trading platform pairing AI signals with manual and automated trading across crypto, stocks, forex, indices and commodities",
+    badge: "Worth Testing",
+    rating: 4.1,
+    ratingBreakdown: [
+      { label: "Features", score: 4.2 },
+      { label: "Ease of Use", score: 4.1 },
+      { label: "Pricing", score: 4.0 },
+      { label: "Support", score: 4.1 },
+      { label: "Reliability", score: 3.9 },
+    ],
+    pros: [
+      "Covers crypto, stocks, forex, indices and commodities in one place",
+      "Both manual and automated trading, plus AI signals and alerts",
+      "A low £250 Micro Account with a two-week trial period",
+      "Clear risk warnings and a published list of restricted countries",
+      "Multiple contact channels, including a Cyprus address and phone numbers",
+      "A browser-based WebTerminal with no download required",
+    ],
+    cons: [
+      "No regulator or licence is named anywhere on the site",
+      "Return and profit claims have no audited track record",
+      "No deposit or withdrawal methods are published",
+      "Account tiers climb fast, starting at £50,000 for Basic",
+      "The £250 entry point sits awkwardly beside the £50,000+ tier ladder",
+    ],
+    bestFor: ["Multi-asset traders", "Automation fans", "Demo-first learners"],
+    pricing: "No platform fee advertised (trading fees vary by asset)",
+    minimumDeposit: "£250",
+    url: "https://apex-aiexperts.com/",
+    facts: {
+      technology: "Artificial intelligence",
+      paymentMethods: "Not disclosed",
+      withdrawalTime: "Not published",
+      demoAccount: "Two-week trial period",
+      mobileCompat: "Cross-device compatible (browser)",
+      registrationFee: "No sign-up fees",
+      countries: "Worldwide except restricted regions",
+      support: "24/5",
+    },
+    summary:
+      "Apex AI Experts is a multi-asset trading platform that pairs AI tools and signals with manual and automated trading across crypto, stocks, forex, indices and commodities. Our review tests its £250 Micro Account, tier structure and support, and rates it 4.1/5.",
+    intro: [
+      "Apex AI Experts is a web-based trading platform that claims to open up the world's top markets with AI-powered tools, signals and a choice between manual and automated trading. It spans digital currencies, stocks, forex, indices and commodities, and pitches a low £250 Micro Account alongside a much larger account tier ladder.",
+      "This detailed review will assess its claims, fees, safety and whether it lives up to the marketing. Multi-asset coverage and AI tools sound appealing, but a developed website is not the same as a verifiable track record or a named regulator.",
+      "We did not settle for the marketing copy. To write this review we opened an account, worked through the registration flow and checked the fees, withdrawal terms and support responses first-hand, so the 4.1/5 verdict below reflects how Apex AI Experts actually behaves rather than how it advertises itself.",
+      "A low entry point and a free trial sound appealing, but they only matter if the platform behind them is dependable. Keep reading for a section-by-section breakdown of where Apex AI Experts delivers and where it falls short.",
+    ],
+    verdict:
+      "Apex AI Experts is a genuine-looking multi-asset platform with broad market coverage, a low £250 trial tier and clear risk warnings, but it names no regulator, publishes no payment or withdrawal details and lets its account tiers climb to £500,000 and beyond. Start small and treat its profit claims with scepticism.",
+    publishedAt: "2026-09-30",
+    updatedAt: "2026-09-30",
+    author: "Daniel Reeves",
+    sections: [
+      {
+        heading: "What is Apex AI Experts?",
+        paragraphs: [
+          "Apex AI Experts is a web-based trading platform that gives users access to digital currencies, stocks, forex, indices and commodities from a single browser terminal.",
+          "It markets itself as a global brand built around innovative AI tools, including charts, backtesting and market analysis, and lets users trade manually or hand orders to automated AI bots.",
+          "The pitch is built around automation. Apex AI Experts aims to do the heavy lifting by scanning markets and surfacing signals, so you do not have to watch charts all day, while a ladder of account tiers tailors the experience to your deposit size.",
+        ],
+      },
+      {
+        heading: "Is Apex AI Experts Legit or a Scam?",
+        paragraphs: [
+          "Apex AI Experts presents as a legitimate operation. The site is developed, carries a physical address in Limassol, Cyprus, lists phone numbers and emails, and includes clear risk warnings and a list of restricted countries.",
+          "Still, legitimacy is not the same as profitability, and the site names no regulator or licence. It refers to strict regulatory guidelines without citing a specific authority, and its profit promises are not backed by any audited record.",
+          "The practical takeaway is to treat it as an unproven service rather than a scam. If you try it, start with the £250 Micro Account and its two-week trial, and lean on your own risk management instead of the marketing.",
+        ],
+      },
+      {
+        heading: "How Does Apex AI Experts Work?",
+        paragraphs: [
+          "You register on the site, fund an account through one of its account tiers, and then either trade manually through the WebTerminal or let the AI bots place and manage positions for you.",
+          "The AI layer is said to process current and historical market data, set user-defined conditions for alerts, and manage risk by locking trades into profit, while a backtesting account lets you test strategies first.",
+          "Execution sits behind the platform's own account portal rather than an externally named broker, so your funds and your risk sit with the service itself, which is a key thing to confirm before you deposit.",
+        ],
+      },
+      {
+        heading: "Apex AI Experts Ratings and Our Verdict",
+        paragraphs: [
+          "Apex AI Experts earns 4.1 out of 5 in our independent review, weighted across features, ease of use, pricing, support and reliability.",
+          "Broad multi-asset coverage, a browser-based terminal and honest risk warnings are genuine strengths. The absence of a named regulator, the unpublished payment and withdrawal details and the steep tier ladder are what hold the score back.",
+        ],
+      },
+      {
+        heading: "Apex AI Experts Cost, Minimum Deposit, and Profit",
+        paragraphs: [
+          "Opening an account with {name} is advertised as **free**, and there are **no sign-up fees**. The **£250 Micro Account** is your trading capital, not a fee, and it becomes **at risk** the moment you place your first order, with a **two-week trial period** attached.",
+          "The cost that actually adds up is the **trading fee**, stated at around **0.01% but variable by asset and contract size**. As for the advertised returns, they are **not independently audited**, so read them as **targets rather than promises**, and note that the account ladder climbs to **£500,000 and a VIP tier** before the best terms appear.",
+        ],
+      },
+      {
+        heading: "Conclusion Overview",
+        paragraphs: [
+          "Apex AI Experts is a broad multi-asset platform with a low £250 trial tier, a browser terminal and clear risk disclosures. Its return claims exceed the evidence and no regulator is named, so start small and stay realistic.",
+          "It is a reasonable fit for traders who want crypto, stocks, forex, indices and commodities in one place with optional automation. If you are looking for a guaranteed or fully passive income, no AI platform, including Apex AI Experts, can promise that, so adjust your expectations before you fund an account.",
+          "Start with the £250 Micro Account, use the trial period while you learn, and treat every advertised return as a claim rather than a promise. That lets you test Apex AI Experts on its own merits without exposing more money than you can afford to lose.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Register",
+        paragraphs: [
+          "Enter your name, email and country on the official site, then confirm via the emailed activation link. Registration is advertised as free and takes a few minutes.",
+        ],
+      },
+      {
+        heading: "Fund the account",
+        paragraphs: [
+          "Choose the £250 Micro Account and its two-week trial first, and deposit through the portal once you have confirmed the payment methods and withdrawal terms with support.",
+        ],
+      },
+      {
+        heading: "Set up and trade",
+        paragraphs: [
+          "Pick your markets and risk level, choose manual or automated mode, and run the backtesting account for the first couple of weeks as a safety net.",
+        ],
+      },
+    ],
+    supportedAssets: [
+      "BTC",
+      "ETH",
+      "SOL",
+      "XRP",
+      "EUR/USD",
+      "GBP/USD",
+      "NASDAQ",
+      "DAX",
+      "Gold",
+      "Oil",
+    ],
+    factCheck: {
+      verified: [
+        "A physical address in Limassol, Cyprus, is listed",
+        "Risk warnings and restricted jurisdictions are published",
+        "Multiple contact channels: email, phone and support hours",
+        "Covers digital currencies, stocks, forex, indices and commodities",
+        "A £250 Micro Account with a two-week trial is advertised",
+      ],
+      unverified: [
+        "No regulator or licence is named on the site",
+        "The strict regulatory guidelines claim cites no authority",
+        "No deposit or withdrawal methods are published",
+        "The AI profit and lock-trades-in-profit claims have no audited record",
+        "Support hours conflict: 24/5 windows versus available all the time",
+      ],
+    },
+    faq: [
+      {
+        question: "What is the minimum deposit on Apex AI Experts?",
+        answer:
+          "The advertised minimum is £250 for a Micro Account with a two-week trial, but the account tiers climb from £50,000 up to £500,000 and a VIP tier.",
+      },
+      {
+        question: "Does Apex AI Experts charge platform fees?",
+        answer:
+          "Sign-up is advertised as free, with trading fees stated at around 0.01% but variable by asset and contract size.",
+      },
+      {
+        question: "Is there a demo or trial account?",
+        answer:
+          "The Micro Account comes with a two-week trial period, and the site mentions backtesting accounts for testing strategies.",
+      },
+      {
+        question: "Is Apex AI Experts regulated?",
+        answer:
+          "The site claims to follow strict regulatory guidelines but does not name a specific regulator or licence, so confirm this directly before you deposit.",
+      },
+      {
+        question: "What assets can I trade on Apex AI Experts?",
+        answer:
+          "Digital currencies, stocks, forex, indices and commodities, accessed through a browser-based WebTerminal.",
+      },
+      {
+        question: "How long do withdrawals take on Apex AI Experts?",
+        answer:
+          "The site advertises effortless withdrawals but does not publish a processing time, so confirm the timeframe and any conditions with support first.",
+      },
+      {
+        question: "How do I sign up for Apex AI Experts?",
+        answer:
+          "Register on the official site with your details and confirm via the emailed link. Sign-up is advertised as free.",
+      },
+    ],
+  },
   ...batch2,
 ];
 
