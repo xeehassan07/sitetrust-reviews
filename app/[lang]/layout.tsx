@@ -10,6 +10,7 @@ import Header, { type HeaderNav } from "@/components/Header";
 import Footer from "@/components/Footer";
 import LeadCaptureModal from "@/components/LeadCaptureModal";
 import JsonLd from "@/components/JsonLd";
+import Analytics from "@/components/Analytics";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -43,6 +44,7 @@ export async function generateMetadata(): Promise<Metadata> {
     authors: [{ name: site.legalName }],
     creator: site.legalName,
     publisher: site.legalName,
+    verification: { google: site.verification.google },
     formatDetection: { email: false, telephone: false, address: false },
     openGraph: {
       title: `${site.name} | ${site.tagline}`,
@@ -112,6 +114,7 @@ export default async function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <LeadCaptureModal labels={m.leadForm} />
+        <Analytics />
       </body>
     </html>
   );

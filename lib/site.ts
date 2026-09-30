@@ -17,6 +17,14 @@ export const site = {
   stats: {
     updated: "September 2026",
   },
+  // Google Analytics 4 measurement ID.
+  analytics: {
+    google: "G-9T7JX8RNWD",
+  },
+  // Google Search Console ownership verification token.
+  verification: {
+    google: "iOjo8EPTNq0SvqtFmTmYNuCTtqtsg_DNiSrINfIieLo",
+  },
   leadForm: {
     // Form handler that receives lead-capture submissions (POST, JSON).
     // Set to "" to fall back to mailto.
