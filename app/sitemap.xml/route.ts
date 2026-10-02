@@ -102,6 +102,7 @@ function renderXml(entries: Entry[]): string {
   const lines: string[] = [];
 
   lines.push('<?xml version="1.0" encoding="UTF-8"?>');
+  lines.push('<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>');
   lines.push(
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
   );
