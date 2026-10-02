@@ -2,7 +2,7 @@ import { site } from "@/lib/site";
 import { reviews } from "@/lib/reviews";
 import { authors } from "@/lib/authors";
 import { comparisonPairs } from "@/lib/comparisons";
-import { locales, localePath, defaultLocale, type Locale } from "@/lib/i18n/config";
+import { locales, localePath, type Locale } from "@/lib/i18n/config";
 
 type Changefreq =
   | "always"
@@ -13,17 +13,11 @@ type Changefreq =
   | "yearly"
   | "never";
 
-interface Alternate {
-  hreflang: string;
-  href: string;
-}
-
 interface Entry {
   loc: string;
   lastModified: Date;
   changefreq: Changefreq;
   priority: number;
-  alternates: Alternate[];
 }
 
 // Fixed "last modified" for pages whose content changes rarely. Using
@@ -43,28 +37,20 @@ function urlFor(locale: Locale, path: string): string {
   return `${site.url}${localePath(locale, path)}`;
 }
 
-/** Build a single sitemap `<url>` per path, with `<loc>` pointing at the
- *  default-locale (English) URL and `<xhtml:link>` alternates for every locale
- *  plus `x-default`, so crawlers map all language versions from one entry. */
-function entry(
+/** Fan a path out into one sitemap `<url>` per locale, so every language URL
+ *  is listed explicitly. */
+function localizedEntries(
   path: string,
   lastModified: Date,
   changefreq: Changefreq,
   priority: number,
-): Entry {
-  const alternates: Alternate[] = locales.map((locale) => ({
-    hreflang: locale,
-    href: urlFor(locale, path),
-  }));
-  alternates.push({ hreflang: "x-default", href: urlFor(defaultLocale, path) });
-
-  return {
-    loc: urlFor(defaultLocale, path),
+): Entry[] {
+  return locales.map((locale) => ({
+    loc: urlFor(locale, path),
     lastModified,
     changefreq,
     priority,
-    alternates,
-  };
+  }));
 }
 
 const STATIC_PAGES: {
@@ -85,20 +71,20 @@ const STATIC_PAGES: {
 ];
 
 function buildEntries(): Entry[] {
-  const staticPages = STATIC_PAGES.map((p) =>
-    entry(p.path, p.lastModified, p.changefreq, p.priority),
+  const staticPages = STATIC_PAGES.flatMap((p) =>
+    localizedEntries(p.path, p.lastModified, p.changefreq, p.priority),
   );
 
-  const authorPages = authors.map((a) =>
-    entry(`/author/${a.slug}`, STATIC_LAST_MODIFIED, "monthly", 0.5),
+  const authorPages = authors.flatMap((a) =>
+    localizedEntries(`/author/${a.slug}`, STATIC_LAST_MODIFIED, "monthly", 0.5),
   );
 
-  const reviewPages = reviews.map((r) =>
-    entry(`/reviews/${r.slug}`, new Date(r.updatedAt), "weekly", 0.8),
+  const reviewPages = reviews.flatMap((r) =>
+    localizedEntries(`/reviews/${r.slug}`, new Date(r.updatedAt), "weekly", 0.8),
   );
 
-  const comparePages = comparisonPairs().map((p) =>
-    entry(
+  const comparePages = comparisonPairs().flatMap((p) =>
+    localizedEntries(
       `/compare/${p.slug}`,
       new Date(Math.max(+new Date(p.a.updatedAt), +new Date(p.b.updatedAt))),
       "monthly",
@@ -120,15 +106,12 @@ function esc(value: string): string {
 }
 
 /** Serialize entries to a flat, unindented sitemap in the standard
- *  `<loc>` / `<lastmod>` / `<changefreq>` / `<priority>` shape, with
- *  `<xhtml:link rel="alternate">` per locale plus `x-default`. */
+ *  `<loc>` / `<lastmod>` / `<changefreq>` / `<priority>` shape. */
 function renderXml(entries: Entry[]): string {
   const lines: string[] = [];
 
   lines.push('<?xml version="1.0" encoding="UTF-8"?>');
-  lines.push(
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
-  );
+  lines.push('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">');
 
   for (const entry of entries) {
     lines.push("<url>");
@@ -136,11 +119,6 @@ function renderXml(entries: Entry[]): string {
     lines.push(`<lastmod>${entry.lastModified.toISOString()}</lastmod>`);
     lines.push(`<changefreq>${entry.changefreq}</changefreq>`);
     lines.push(`<priority>${entry.priority}</priority>`);
-    for (const alt of entry.alternates) {
-      lines.push(
-        `<xhtml:link rel="alternate" hreflang="${esc(alt.hreflang)}" href="${esc(alt.href)}"/>`,
-      );
-    }
     lines.push("</url>");
   }
 
