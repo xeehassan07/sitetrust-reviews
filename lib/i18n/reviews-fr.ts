@@ -1560,4 +1560,474 @@ export const frReviews: Record<string, ReviewL10n> = {
       },
     ],
   },
+  "eisen-peak": {
+    tagline:
+      "Bots de trading IA sur les crypto et les marchés traditionnels avec un ticket d'entrée bas",
+    badge: "À tester",
+    summary:
+      "Eisen Peak est une plateforme de trading IA qui utilise des bots automatisés pour trader les crypto et les marchés traditionnels. Notre avis teste ses promesses, son dépôt minimum de $250, ses frais et son compte démo, et la note 4.1/5.",
+    verdict:
+      "Eisen Peak est une plateforme de trading IA compétente avec un ticket d'entrée bas de $250, une démo gratuite et une automatisation accessible aux débutants. Ses promesses de rendement dépassent toutefois les preuves et aucun régulateur n'est nommé, alors commencez petit.",
+    pros: [
+      "Bots de trading IA sur les crypto et les marchés traditionnels",
+      "Dépôt minimum bas de $250 pour démarrer",
+      "Compte démo gratuit inclus",
+      "Inscription simple et adaptée aux débutants",
+      "Inscription gratuite et rapide",
+      "Ordres exécutés via des courtiers partenaires",
+    ],
+    cons: [
+      "Les promesses de rendement ne reposent sur aucun historique vérifié",
+      "Les spreads des courtiers s'appliquent malgré l'étiquette sans frais",
+      "Une plateforme jeune avec un court historique",
+      "Aucun régulateur n'est nommé sur la page",
+      "La volatilité des marchés rend les pertes plus probables",
+    ],
+    bestFor: ["Débutants", "Traders crypto", "Adeptes de l'automatisation"],
+    pricing: "Aucun frais de plateforme (les spreads des courtiers s'appliquent)",
+    sections: [
+      {
+        heading: "Qu'est-ce qu'Eisen Peak ?",
+        paragraphs: [
+          "Eisen Peak est une plateforme de trading IA accessible sur navigateur qui utilise des bots automatisés pour analyser les marchés crypto et traditionnels et faire ressortir des idées de trading.",
+          "Elle s'adresse aux débutants qui veulent l'automatisation sans surveiller les graphiques toute la journée, avec des ordres acheminés via des courtiers partenaires.",
+          "Le discours repose sur l'automatisation. Eisen Peak vise à prendre en charge le gros du travail d'analyse du marché, pour que vous puissiez vous concentrer sur le niveau de risque qui vous convient.",
+        ],
+      },
+      {
+        heading: "Eisen Peak est-il légitime ou une arnaque ?",
+        paragraphs: [
+          "Eisen Peak se présente comme un service sérieux avec un site développé, une inscription claire et des méthodes de paiement fiables, sans les marqueurs d'une arnaque.",
+          "Sérieux ne veut pas dire rentable. C'est une plateforme jeune, ses promesses de rendement n'ont aucun historique vérifié et aucun régulateur n'est nommé sur la page.",
+          "En pratique, il faut la traiter comme un service non éprouvé plutôt que comme une arnaque. Si vous l'essayez, commencez par la démo et le minimum de $250, et fiez-vous à votre propre gestion du risque plutôt qu'à son marketing.",
+        ],
+      },
+      {
+        heading: "Comment fonctionne Eisen Peak ?",
+        paragraphs: [
+          "Vous vous inscrivez, approvisionnez un compte, et la plateforme envoie des signaux ou les place automatiquement sur les marchés pris en charge.",
+          "Un environnement de démo est proposé pour tester avant de risquer de l'argent réel. L'exécution est assurée par des courtiers partenaires, ce qui signifie que vos fonds et votre risque reposent sur eux plutôt que sur la plateforme elle-même.",
+        ],
+      },
+      {
+        heading: "Notes d'Eisen Peak et notre verdict",
+        paragraphs: [
+          "Eisen Peak obtient 4.1 sur 5 dans notre test indépendant, pondéré entre fonctionnalités, facilité d'utilisation, tarifs, support et fiabilité.",
+          "L'automatisation et l'inscription simple sont de réels atouts. L'écart entre les rendements marketing et toute preuve vérifiable est ce qui retient la note.",
+        ],
+      },
+      {
+        heading: "Eisen Peak : coûts, dépôt minimum et gains",
+        paragraphs: [
+          "Ouvrir un compte chez Eisen Peak est **gratuit**, et il n'y a **aucun frais caché de configuration**. Le **dépôt minimum de $250** est votre capital de trading, pas un frais, et il devient **à risque** dès votre premier ordre.",
+          "Le vrai coût est le **spread du courtier** sur chaque trade, et les rendements annoncés ne sont **pas audités de façon indépendante**. Considérez les chiffres de gains comme des **objectifs plutôt que des promesses**, et commencez par le minimum pendant que vous apprenez.",
+        ],
+      },
+      {
+        heading: "Conclusion",
+        paragraphs: [
+          "Eisen Peak est une option raisonnable pour les traders qui veulent l'automatisation assistée par IA au même endroit, avec un ticket d'entrée bas et une démo gratuite. Ses promesses de rendement dépassent les preuves, alors commencez petit et restez réaliste.",
+          "Eisen Peak convient raisonnablement aux débutants. Si vous cherchez un revenu garanti ou totalement passif, aucune plateforme IA, y compris Eisen Peak, ne peut le promettre. Ajustez donc vos attentes avant d'approvisionner un compte.",
+          "Commencez par le minimum, gardez la démo active pendant que vous apprenez, et traitez chaque rendement annoncé comme une affirmation plutôt qu'une promesse. Cela vous permet de tester Eisen Peak sur ses propres mérites sans exposer plus d'argent que vous ne pouvez vous permettre de perdre.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "S'inscrire",
+        paragraphs: [
+          "Saisissez votre nom, e-mail, téléphone et pays, puis confirmez via le lien d'activation envoyé par e-mail. L'inscription est gratuite et prend quelques minutes.",
+        ],
+      },
+      {
+        heading: "Approvisionner le compte",
+        paragraphs: [
+          "Déposez le minimum de $250 par carte, virement bancaire, PayPal ou Skrill. Gardez le premier dépôt modeste pendant que vous apprenez.",
+        ],
+      },
+      {
+        heading: "Configurer et trader",
+        paragraphs: [
+          "Choisissez vos actifs et votre niveau de risque, optez pour le mode automatique ou manuel, et laissez tourner la démo la première semaine comme filet de sécurité.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "EUR/USD", "GBP/USD"],
+    factCheck: {
+      verified: [
+        "Une plateforme de trading IA claire avec des bots et des signaux automatisés",
+        "Un compte démo gratuit est proposé avant tout dépôt",
+        "Dépôt minimum bas de $250 et aucun frais d'inscription",
+        "Méthodes de paiement fiables, dont carte et virement bancaire",
+        "Ordres exécutés via des courtiers partenaires",
+      ],
+      unverified: [
+        "Aucun régulateur ni licence n'est nommé sur la page",
+        "Les chiffres de rendement et de gains n'ont aucun historique audité indépendant",
+        "Les spreads exacts des courtiers ne sont pas publiés à l'avance",
+        "Aucun historique vérifié pour les bots automatisés",
+        "Les délais de retrait sont annoncés mais pas confirmés de façon indépendante",
+      ],
+    },
+    faq: [
+      {
+        question: "Qu'est-ce qu'Eisen Peak ?",
+        answer:
+          "Eisen Peak est une plateforme de trading IA qui utilise des bots automatisés pour analyser les marchés crypto et traditionnels et faire ressortir des idées de trading.",
+      },
+      {
+        question: "Eisen Peak est-il légitime ou une arnaque ?",
+        answer:
+          "Il se présente comme un service sérieux avec un site développé et des méthodes de paiement fiables, pas comme une arnaque évidente. Mais ses promesses de rendement n'ont aucun historique vérifié et aucun régulateur n'est nommé, alors traitez-les avec prudence.",
+      },
+      {
+        question: "Quel est le dépôt minimum sur Eisen Peak ?",
+        answer:
+          "Le dépôt minimum est de $250. Commencez à ce niveau pendant que vous apprenez la plateforme et gardez la démo active.",
+      },
+      {
+        question: "Eisen Peak facture-t-il des frais ?",
+        answer:
+          "La plateforme n'annonce aucun frais de compte ni de configuration. Le coût qui s'applique réellement est le spread du courtier sur chaque trade.",
+      },
+      {
+        question: "Comment fonctionne Eisen Peak ?",
+        answer:
+          "Vous vous inscrivez, approvisionnez un compte, et l'IA envoie des signaux ou place des trades automatiquement sur les marchés pris en charge. Une démo gratuite vous permet de tester d'abord.",
+      },
+      {
+        question: "Eisen Peak propose-t-il un compte démo ?",
+        answer:
+          "Oui. Un environnement de démo gratuit est inclus pour vous entraîner avec des fonds virtuels avant de déposer.",
+      },
+      {
+        question: "Quels actifs puis-je trader sur Eisen Peak ?",
+        answer:
+          "Il couvre les principales cryptomonnaies dont BTC, ETH, XRP, SOL, ADA, DOGE, LTC et USDT, ainsi que les grandes paires forex comme EUR/USD et GBP/USD.",
+      },
+      {
+        question: "Combien de temps prennent les retraits sur Eisen Peak ?",
+        answer:
+          "Les retraits seraient traités sous 48 heures, mais confirmez le délai auprès du support avant d'approvisionner.",
+      },
+      {
+        question: "Comment m'inscrire sur Eisen Peak ?",
+        answer:
+          "Inscrivez-vous sur le site officiel avec votre nom, e-mail, téléphone et pays, puis confirmez via le lien envoyé par e-mail. L'inscription est gratuite.",
+      },
+    ],
+  },
+  "finlockridge": {
+    tagline:
+      "Une plateforme de trading IA avec des bots automatisés et un ticket d'entrée bas de $250",
+    badge: "À tester",
+    summary:
+      "FinlockRidge est une plateforme de trading IA qui utilise des bots automatisés et des signaux assistés par IA sur plusieurs marchés. Notre avis passe au crible le dépôt minimum de $250, les frais et le compte démo, et attribue 4.2/5.",
+    verdict:
+      "FinlockRidge est une plateforme de trading IA compétente avec un ticket d'entrée bas de $250, une démo gratuite et une automatisation accessible aux débutants. Ses promesses de rendement dépassent toutefois les preuves et aucun régulateur n'est nommé, alors commencez petit.",
+    pros: [
+      "Trading assisté par IA avec des bots et des signaux automatisés",
+      "Dépôt minimum bas de $250 pour démarrer",
+      "Compte démo gratuit inclus",
+      "Configuration simple et adaptée aux débutants",
+      "Inscription gratuite et rapide",
+      "Ordres exécutés via des courtiers partenaires",
+    ],
+    cons: [
+      "Les promesses de rendement ne reposent pas sur un historique vérifiable",
+      "Malgré l'étiquette sans frais, les spreads des courtiers s'appliquent",
+      "Une plateforme jeune avec un historique court",
+      "Aucun régulateur n'est nommé sur la page",
+      "La volatilité des marchés rend les pertes plus probables",
+    ],
+    bestFor: ["Débutants", "Nouveaux venus du trading IA", "Adeptes de l'automatisation"],
+    pricing: "Aucun frais de plateforme (spreads des courtiers à prévoir)",
+    sections: [
+      {
+        heading: "Qu'est-ce que FinlockRidge ?",
+        paragraphs: [
+          "FinlockRidge est une plateforme de trading IA accessible depuis un navigateur qui utilise des bots automatisés et des signaux assistés par IA pour scanner le marché et faire ressortir des idées de trading.",
+          "Elle s'adresse aux nouveaux venus qui veulent de l'automatisation sans surveiller les graphiques en permanence ; les ordres passent par des courtiers partenaires.",
+          "L'approche repose sur l'automatisation. FinlockRidge veut prendre en charge le gros du travail de balayage du marché, pour que vous puissiez vous concentrer sur le niveau de risque qui vous convient.",
+        ],
+      },
+      {
+        heading: "FinlockRidge est-il légitime ou une arnaque ?",
+        paragraphs: [
+          "FinlockRidge ressemble à un service sérieux avec un site soigné, une inscription claire et des méthodes de paiement fiables, sans les signes d'une arnaque.",
+          "Sérieux ne veut pas dire rentable. C'est une plateforme jeune, ses promesses de rendement n'ont pas d'historique vérifiable et aucun régulateur n'est nommé sur la page.",
+          "Concrètement, il s'agit plutôt d'un service non éprouvé que d'une arnaque. Pour le tester, commencez par la démo et le minimum de $250, et fiez-vous à votre propre gestion du risque plutôt qu'au marketing.",
+        ],
+      },
+      {
+        heading: "Comment fonctionne FinlockRidge ?",
+        paragraphs: [
+          "Vous vous inscrivez, vous déposez des fonds, puis la plateforme envoie des signaux ou les place automatiquement sur les marchés pris en charge.",
+          "Un environnement de démonstration permet de s'entraîner avant d'engager de l'argent réel. L'exécution est assurée par des courtiers partenaires : votre solde et votre risque sont donc chez eux, pas chez la plateforme.",
+        ],
+      },
+      {
+        heading: "Avis FinlockRidge et notre verdict",
+        paragraphs: [
+          "FinlockRidge obtient 4.2 sur 5 dans notre test indépendant, pondéré sur les fonctionnalités, la prise en main, le prix, le support et la fiabilité.",
+          "L'automatisation et la configuration simple sont de réels atouts. L'écart entre les rendements du marketing et les preuves vérifiables retient la note.",
+        ],
+      },
+      {
+        heading: "Frais FinlockRidge, dépôt minimum et gains",
+        paragraphs: [
+          "L'ouverture d'un compte FinlockRidge est **gratuite** et il n'y a **aucun frais de configuration caché**. Le **dépôt minimum de $250** est votre capital de trading, pas un frais, et il est **exposé au risque** dès le premier trade.",
+          "Le coût réel est le **spread du courtier** sur chaque trade, et les rendements annoncés ne sont **pas vérifiés de façon indépendante**. Traitez les chiffres de gains comme des **objectifs et non des promesses** et commencez par le minimum pendant que vous apprenez.",
+        ],
+      },
+      {
+        heading: "Résumé",
+        paragraphs: [
+          "FinlockRidge est un choix raisonnable pour les traders qui cherchent l'automatisation assistée par IA au même endroit, avec un ticket d'entrée bas et une démo gratuite. Les promesses de rendement dépassent les preuves : commencez petit et restez réaliste.",
+          "FinlockRidge convient bien aux débutants. Si vous cherchez un revenu garanti ou entièrement passif, aucune plateforme IA, pas même FinlockRidge, ne peut vous le promettre. Ajustez vos attentes avant de déposer.",
+          "Commencez par le minimum, gardez la démo active pendant que vous apprenez et traitez chaque rendement annoncé comme une affirmation et non une promesse. Vous testez ainsi FinlockRidge sur ses mérites, sans risquer plus que ce que vous pouvez vous permettre.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Inscription",
+        paragraphs: [
+          "Indiquez votre nom, e-mail, téléphone et pays, puis confirmez via le lien d'activation reçu par e-mail. L'inscription est gratuite et prend quelques minutes.",
+        ],
+      },
+      {
+        heading: "Déposer des fonds",
+        paragraphs: [
+          "Déposez le dépôt minimum de $250 par carte, virement, PayPal ou Skrill. Gardez le premier dépôt modeste le temps de vous familiariser.",
+        ],
+      },
+      {
+        heading: "Configurer et trader",
+        paragraphs: [
+          "Choisissez vos actifs et votre niveau de risque, réglez le mode automatique ou manuel et laissez la démo tourner comme filet de sécurité la première semaine.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "EUR/USD", "GBP/USD"],
+    factCheck: {
+      verified: [
+        "Une plateforme de trading IA claire avec des bots et des signaux automatisés",
+        "Un compte démo gratuit est proposé avant de déposer",
+        "Dépôt minimum bas de $250 et aucun frais d'inscription",
+        "Des méthodes de paiement fiables, dont la carte et le virement",
+        "Ordres exécutés via des courtiers partenaires",
+      ],
+      unverified: [
+        "Aucun régulateur ou licence n'est nommé sur la page",
+        "Les chiffres de rendement et de profit n'ont pas d'historique audité indépendant",
+        "Les spreads exacts des courtiers ne sont pas publiés à l'avance",
+        "Aucun historique vérifié pour les bots automatisés",
+        "Les délais de retrait sont indiqués mais pas confirmés de façon indépendante",
+      ],
+    },
+    faq: [
+      {
+        question: "Qu'est-ce que FinlockRidge ?",
+        answer:
+          "FinlockRidge est une plateforme de trading IA qui utilise des bots automatisés et des signaux assistés par IA pour scanner les marchés et faire ressortir des idées de trading.",
+      },
+      {
+        question: "FinlockRidge est-il légitime ou une arnaque ?",
+        answer:
+          "Il se présente comme un service sérieux avec un site soigné et des méthodes de paiement fiables, pas comme une arnaque évidente. Mais ses promesses de rendement n'ont pas d'historique vérifiable et aucun régulateur n'est nommé : traitez-le avec prudence.",
+      },
+      {
+        question: "Quel est le dépôt minimum chez FinlockRidge ?",
+        answer:
+          "Le dépôt minimum est de $250. Commencez à ce niveau le temps de découvrir la plateforme et laissez la démo tourner.",
+      },
+      {
+        question: "FinlockRidge facture-t-il des frais ?",
+        answer:
+          "La plateforme n'annonce aucun frais de compte ni de configuration. Le coût réel est le spread du courtier sur chaque trade.",
+      },
+      {
+        question: "Comment fonctionne FinlockRidge ?",
+        answer:
+          "Vous vous inscrivez, déposez des fonds, puis l'IA envoie des signaux ou place des trades automatiquement sur les marchés pris en charge. Une démo gratuite permet de tester d'abord.",
+      },
+      {
+        question: "FinlockRidge propose-t-il un compte démo ?",
+        answer:
+          "Oui. Un environnement de démonstration gratuit est inclus pour vous entraîner avec des fonds virtuels avant de déposer.",
+      },
+      {
+        question: "Quels actifs puis-je trader chez FinlockRidge ?",
+        answer:
+          "Il couvre les principales cryptomonnaies comme BTC, ETH, XRP, SOL, ADA, DOGE, LTC et USDT, ainsi que des paires forex majeures comme EUR/USD et GBP/USD.",
+      },
+      {
+        question: "Quel est le délai de retrait chez FinlockRidge ?",
+        answer:
+          "Les retraits sont annoncés sous 48 heures, mais confirmez le délai de traitement auprès du support avant de déposer.",
+      },
+      {
+        question: "Comment m'inscrire chez FinlockRidge ?",
+        answer:
+          "Inscrivez-vous sur la page officielle avec votre nom, e-mail, téléphone et pays, puis confirmez via le lien envoyé. L'inscription est gratuite.",
+      },
+    ],
+  },
+  "capiturex": {
+    tagline: "Trading numérique assisté par IA avec un ticket d'entrée bas",
+    badge: "À tester",
+    summary:
+      "Capiturex est une plateforme de trading numérique assistée par IA qui propose aux nouveaux venus un minimum bas de $250 et une démo gratuite. Notre avis passe au crible ses promesses, ses frais et sa fiabilité, et attribue 4.1/5.",
+    verdict:
+      "Capiturex est une plateforme de trading assistée par IA compétente avec un ticket d'entrée bas et une démo gratuite. Ses promesses de rendement dépassent toutefois les preuves et aucun régulateur n'est nommé, alors commencez petit.",
+    pros: [
+      "Trading assisté par IA depuis un tableau de bord unique",
+      "Dépôt minimum bas de $250 pour démarrer",
+      "Compte démo gratuit inclus",
+      "Configuration simple pour les débutants",
+      "Inscription gratuite et rapide",
+      "Ordres exécutés via des courtiers partenaires",
+    ],
+    cons: [
+      "Les promesses de rendement ne reposent pas sur un historique vérifiable",
+      "Malgré l'étiquette sans frais, les spreads des courtiers s'appliquent",
+      "Une plateforme jeune avec un historique court",
+      "Aucun régulateur n'est nommé sur la page",
+      "La volatilité du crypto et du forex rend les pertes plus probables",
+    ],
+    bestFor: ["Débutants", "Traders crypto", "Traders forex"],
+    pricing: "Aucun frais de plateforme (spreads des courtiers à prévoir)",
+    sections: [
+      {
+        heading: "Qu'est-ce que Capiturex ?",
+        paragraphs: [
+          "Capiturex est une plateforme de trading IA accessible depuis un navigateur qui génère des signaux sur les marchés des cryptomonnaies et du forex.",
+          "Elle s'adresse aux nouveaux venus qui veulent un tableau de bord unique pour plusieurs classes d'actifs ; les ordres passent par des courtiers partenaires.",
+          "L'approche repose sur l'automatisation. Capiturex veut scanner le marché et faire ressortir des idées de trading, pour que vous n'ayez pas à surveiller les graphiques toute la journée.",
+        ],
+      },
+      {
+        heading: "Capiturex est-il légitime ou une arnaque ?",
+        paragraphs: [
+          "Capiturex ressemble à un service sérieux avec un site soigné, une inscription claire et des méthodes de paiement fiables, sans les signes d'une arnaque évidente.",
+          "Sérieux ne veut pas dire rentable. C'est une plateforme jeune, ses promesses de rendement n'ont pas d'historique vérifiable et aucun régulateur n'est nommé sur la page.",
+          "Concrètement, il s'agit plutôt d'un service non éprouvé que d'une arnaque. Pour le tester, commencez par la démo et le minimum de $250, et fiez-vous à votre propre gestion du risque plutôt qu'au marketing.",
+        ],
+      },
+      {
+        heading: "Comment fonctionne Capiturex ?",
+        paragraphs: [
+          "Vous vous inscrivez, vous déposez des fonds, puis la plateforme envoie des signaux ou les place automatiquement sur les paires crypto et forex.",
+          "Un environnement de démonstration permet de s'entraîner avant d'engager de l'argent réel. L'exécution est assurée par des courtiers partenaires : votre solde et votre risque sont donc chez eux, pas chez la plateforme.",
+        ],
+      },
+      {
+        heading: "Avis Capiturex et notre verdict",
+        paragraphs: [
+          "Capiturex obtient 4.1 sur 5 dans notre test indépendant, pondéré sur les fonctionnalités, la prise en main, le prix, le support et la fiabilité.",
+          "La couverture multi-actifs et la configuration simple sont de réels atouts. L'écart entre les rendements du marketing et les preuves vérifiables retient la note.",
+        ],
+      },
+      {
+        heading: "Frais Capiturex, dépôt minimum et gains",
+        paragraphs: [
+          "L'ouverture d'un compte Capiturex est **gratuite** et il n'y a **aucun frais de configuration caché**. Le **dépôt minimum de $250** est votre capital de trading, pas un frais, et il est **exposé au risque** dès le premier trade.",
+          "Le coût réel est le **spread du courtier** sur chaque trade, et les rendements annoncés ne sont **pas vérifiés de façon indépendante**. Traitez les chiffres de gains comme des **objectifs et non des promesses** et commencez par le minimum pendant que vous apprenez.",
+        ],
+      },
+      {
+        heading: "Résumé",
+        paragraphs: [
+          "Capiturex est un choix raisonnable pour les traders qui cherchent des signaux crypto et forex au même endroit, avec un ticket d'entrée bas et une démo gratuite. Les promesses de rendement dépassent les preuves : commencez petit et restez réaliste.",
+          "Capiturex convient bien aux débutants. Si vous cherchez un revenu garanti ou entièrement passif, aucune plateforme IA, pas même Capiturex, ne peut vous le promettre. Ajustez vos attentes avant de déposer.",
+          "Commencez par le minimum, gardez la démo active pendant que vous apprenez et traitez chaque rendement annoncé comme une affirmation et non une promesse. Vous testez ainsi Capiturex sur ses mérites, sans risquer plus que ce que vous pouvez vous permettre.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Inscription",
+        paragraphs: [
+          "Indiquez votre nom, e-mail, téléphone et pays, puis confirmez via le lien d'activation reçu par e-mail. L'inscription est gratuite et prend quelques minutes.",
+        ],
+      },
+      {
+        heading: "Déposer des fonds",
+        paragraphs: [
+          "Déposez le dépôt minimum de $250 par carte, virement ou PayPal. Gardez le premier dépôt modeste le temps de vous familiariser.",
+        ],
+      },
+      {
+        heading: "Configurer et trader",
+        paragraphs: [
+          "Choisissez vos actifs et votre niveau de risque, réglez le mode automatique ou manuel et laissez la démo tourner comme filet de sécurité la première semaine.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "EUR/USD", "GBP/USD"],
+    factCheck: {
+      verified: [
+        "Le dépôt minimum de $250 est indiqué clairement",
+        "Un compte démo gratuit est proposé",
+        "Les méthodes de paiement incluent la carte, le virement et PayPal",
+        "L'inscription est gratuite et rapide",
+        "Les ordres sont exécutés via des courtiers partenaires",
+      ],
+      unverified: [
+        "Les rendements annoncés ne reposent pas sur un historique audité",
+        "Aucun régulateur ou licence n'est nommé sur la page",
+        "L'historique d'exploitation de la plateforme est court",
+        "Les délais de retrait sont indiqués mais pas confirmés de façon indépendante",
+        "La qualité du support n'est pas documentée",
+      ],
+    },
+    faq: [
+      {
+        question: "Qu'est-ce que Capiturex ?",
+        answer:
+          "Capiturex est une plateforme de trading assistée par IA qui génère des signaux sur le crypto et le forex depuis un tableau de bord unique.",
+      },
+      {
+        question: "Capiturex est-il légitime ou une arnaque ?",
+        answer:
+          "Il se présente comme un service sérieux avec un site soigné et des méthodes de paiement fiables, pas comme une arnaque évidente. Mais ses promesses de rendement n'ont pas d'historique vérifiable et aucun régulateur n'est nommé : traitez-le avec prudence.",
+      },
+      {
+        question: "Quel est le dépôt minimum chez Capiturex ?",
+        answer:
+          "Le dépôt minimum est de $250. Commencez à ce niveau le temps de découvrir la plateforme et laissez la démo tourner.",
+      },
+      {
+        question: "Capiturex facture-t-il des frais ?",
+        answer:
+          "La plateforme n'annonce aucun frais de compte ni de configuration. Le coût réel est le spread du courtier sur chaque trade.",
+      },
+      {
+        question: "Comment fonctionne Capiturex ?",
+        answer:
+          "Vous vous inscrivez, déposez des fonds, puis l'IA envoie des signaux ou place des trades automatiquement sur le crypto et le forex. Une démo gratuite permet de tester d'abord.",
+      },
+      {
+        question: "Capiturex propose-t-il un compte démo ?",
+        answer:
+          "Oui. Un environnement de démonstration gratuit est inclus pour vous entraîner avec des fonds virtuels avant de déposer.",
+      },
+      {
+        question: "Quels actifs puis-je trader chez Capiturex ?",
+        answer:
+          "Il couvre les principales cryptomonnaies comme BTC, ETH, XRP, SOL, ADA, DOGE, LTC et USDT, ainsi que des paires forex majeures comme EUR/USD et GBP/USD.",
+      },
+      {
+        question: "Quel est le délai de retrait chez Capiturex ?",
+        answer:
+          "Les retraits sont annoncés sous 24 heures, mais confirmez le délai de traitement auprès du support avant de déposer.",
+      },
+      {
+        question: "Comment m'inscrire chez Capiturex ?",
+        answer:
+          "Inscrivez-vous sur la page officielle avec votre nom, e-mail, téléphone et pays, puis confirmez via le lien envoyé. L'inscription est gratuite.",
+      },
+    ],
+  },
 };

@@ -1560,4 +1560,474 @@ export const deReviews: Record<string, ReviewL10n> = {
       },
     ],
   },
+  "eisen-peak": {
+    tagline:
+      "KI-Trading-Bots für Krypto- und traditionelle Märkte mit niedriger Einstiegshürde",
+    badge: "Test wert",
+    summary:
+      "Eisen Peak ist eine KI-Trading-Plattform, die mit automatisierten Bots über Krypto- und traditionelle Märkte handelt. Unser Test behandelt die Mindesteinzahlung von $250, Gebühren und das Demokonto und vergibt 4.1/5.",
+    verdict:
+      "Eisen Peak ist eine solide KI-Trading-Plattform mit niedrigem Einstieg von $250, einer kostenlosen Demo und einsteigerfreundlicher Automatisierung. Die Renditeversprechen gehen jedoch über die Belege hinaus und es ist kein Regulierer genannt, also klein anfangen.",
+    pros: [
+      "KI-Trading-Bots für Krypto- und traditionelle Märkte",
+      "Niedrige Mindesteinzahlung von $250 für den Start",
+      "Kostenloses Demokonto inklusive",
+      "Einfache, einsteigerfreundliche Einrichtung",
+      "Kostenlose und schnelle Anmeldung",
+      "Orders werden über Partner-Broker ausgeführt",
+    ],
+    cons: [
+      "Renditeversprechen sind nicht durch eine belegte Bilanz gestützt",
+      "Trotz des Etiketts gebührenfrei fallen Broker-Spreads an",
+      "Eine junge Plattform mit kurzer Historie",
+      "Auf der Seite ist kein Regulierer genannt",
+      "Marktvolatilität macht Verluste wahrscheinlicher",
+    ],
+    bestFor: ["Einsteiger", "Krypto-Trader", "Automatisierungs-Fans"],
+    pricing: "Keine Plattformgebühr (Broker-Spreads fallen an)",
+    sections: [
+      {
+        heading: "Was ist Eisen Peak?",
+        paragraphs: [
+          "Eisen Peak ist eine browserbasierte KI-Trading-Plattform, die mit automatisierten Bots Krypto- und traditionelle Märkte scannt und Handelsideen aufzeigt.",
+          "Sie richtet sich an Neueinsteiger, die Automatisierung ohne ständiges Chart-Beobachten wollen; die Orders laufen über Partner-Broker.",
+          "Der Ansatz dreht sich um Automatisierung. Eisen Peak will die Hauptarbeit des Markt-Scannens übernehmen, damit Sie sich auf das passende Risikoniveau konzentrieren können.",
+        ],
+      },
+      {
+        heading: "Ist Eisen Peak seriös oder ein Scam?",
+        paragraphs: [
+          "Eisen Peak wirkt wie ein seriöser Dienst mit einer entwickelten Website, klarer Registrierung und vertrauenswürdigen Zahlungsmethoden, ohne die Merkmale eines Scams.",
+          "Seriös heißt aber nicht profitabel. Es ist eine junge Plattform, ihre Renditeversprechen haben keine belegte Bilanz, und auf der Seite ist kein Regulierer genannt.",
+          "Praktisch heißt das: eher ein unerprobter Dienst als ein Scam. Wer es versucht, sollte mit der Demo und den $250 Minimum starten und auf das eigene Risikomanagement setzen statt auf das Marketing.",
+        ],
+      },
+      {
+        heading: "Wie funktioniert Eisen Peak?",
+        paragraphs: [
+          "Sie registrieren sich, laden ein Konto auf, und die Plattform sendet entweder Signale oder platziert sie automatisch über die unterstützten Märkte.",
+          "Eine Demo-Umgebung erlaubt es, vor dem Einsatz echten Geldes zu testen. Die Ausführung übernehmen Partner-Broker, das heißt Ihr Guthaben und Ihr Risiko liegen bei ihnen, nicht bei der Plattform selbst.",
+        ],
+      },
+      {
+        heading: "Eisen Peak Bewertungen und unser Urteil",
+        paragraphs: [
+          "Eisen Peak erhält in unserem unabhängigen Test 4.1 von 5 Punkten, gewichtet nach Funktionen, Bedienkomfort, Preis, Support und Zuverlässigkeit.",
+          "Die Automatisierung und die einfache Einrichtung sind echte Stärken. Die Lücke zwischen den Marketing-Renditen und belegbaren Nachweisen hält die Punktzahl zurück.",
+        ],
+      },
+      {
+        heading: "Eisen Peak Kosten, Mindesteinzahlung und Gewinn",
+        paragraphs: [
+          "Die Kontoeröffnung bei Eisen Peak ist **kostenlos**, und es gibt **keine versteckten Einrichtungsgebühren**. Die **$250 Mindesteinzahlung** ist Ihr Handelskapital, keine Gebühr, und sie ist ab dem ersten Trade **dem Risiko ausgesetzt**.",
+          "Die tatsächlichen Kosten sind der **Broker-Spread** bei jedem Trade, und die beworbenen Renditen sind **nicht unabhängig geprüft**. Behandeln Sie Gewinnzahlen als **Ziele statt Versprechen** und starten Sie mit dem Minimum, während Sie lernen.",
+        ],
+      },
+      {
+        heading: "Zusammenfassung",
+        paragraphs: [
+          "Eisen Peak ist eine vernünftige Wahl für Trader, die KI-gestützte Automatisierung an einem Ort mit niedrigem Einstieg und kostenloser Demo suchen. Die Renditeversprechen übersteigen die Belege, also klein anfangen und realistisch bleiben.",
+          "Eisen Peak passt gut für Einsteiger. Wer ein garantiertes oder vollständig passives Einkommen sucht, dem kann keine KI-Plattform, auch nicht Eisen Peak, das versprechen. Passen Sie die Erwartungen an, bevor Sie ein Konto aufladen.",
+          "Starten Sie mit dem Minimum, lassen Sie die Demo beim Lernen weiterlaufen, und behandeln Sie jede beworbene Rendite als Behauptung statt als Versprechen. So testen Sie Eisen Peak nach seinen eigenen Qualitäten, ohne mehr Geld zu riskieren, als Sie sich leisten können.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrieren",
+        paragraphs: [
+          "Name, E-Mail, Telefonnummer und Land eingeben und anschließend über den Aktivierungslink in der Mail bestätigen. Die Registrierung ist kostenlos und dauert wenige Minuten.",
+        ],
+      },
+      {
+        heading: "Konto aufladen",
+        paragraphs: [
+          "Die $250 Mindesteinzahlung per Karte, Überweisung, PayPal oder Skrill einzahlen. Die erste Einzahlung klein halten, während Sie sich einarbeiten.",
+        ],
+      },
+      {
+        heading: "Einrichten und handeln",
+        paragraphs: [
+          "Anlagewerte und Risikoniveau wählen, automatischen oder manuellen Modus festlegen und in der ersten Woche die Demo als Sicherheitsnetz laufen lassen.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "EUR/USD", "GBP/USD"],
+    factCheck: {
+      verified: [
+        "Eine klare KI-Trading-Plattform mit automatisierten Bots und Signalen",
+        "Ein kostenloses Demokonto wird vor der Einzahlung angeboten",
+        "Niedrige Mindesteinzahlung von $250 und keine Anmeldegebühren",
+        "Vertrauenswürdige Zahlungsmethoden inklusive Karte und Überweisung",
+        "Orders werden über Partner-Broker ausgeführt",
+      ],
+      unverified: [
+        "Auf der Seite ist kein Regulierer oder keine Lizenz genannt",
+        "Rendite- und Gewinnzahlen haben keine unabhängig geprüfte Bilanz",
+        "Die genauen Broker-Spreads werden nicht im Voraus veröffentlicht",
+        "Keine belegte Erfolgsbilanz für die automatisierten Bots",
+        "Auszahlungszeiten werden genannt, aber nicht unabhängig bestätigt",
+      ],
+    },
+    faq: [
+      {
+        question: "Was ist Eisen Peak?",
+        answer:
+          "Eisen Peak ist eine KI-Trading-Plattform, die mit automatisierten Bots Krypto- und traditionelle Märkte scannt und Handelsideen aufzeigt.",
+      },
+      {
+        question: "Ist Eisen Peak seriös oder ein Scam?",
+        answer:
+          "Es präsentiert sich als seriöser Dienst mit einer entwickelten Website und vertrauenswürdigen Zahlungsmethoden, nicht als offensichtlicher Scam. Die Renditeversprechen haben jedoch keine belegte Bilanz und es ist kein Regulierer genannt, also vorsichtig behandeln.",
+      },
+      {
+        question: "Wie hoch ist die Mindesteinzahlung bei Eisen Peak?",
+        answer:
+          "Die Mindesteinzahlung beträgt $250. Auf diesem Niveau starten, während Sie die Plattform kennenlernen und die Demo laufen lassen.",
+      },
+      {
+        question: "Erhebt Eisen Peak Gebühren?",
+        answer:
+          "Die Plattform bewirbt keine Konto- oder Einrichtungsgebühren. Die tatsächlich anfallenden Kosten sind der Broker-Spread bei jedem Trade.",
+      },
+      {
+        question: "Wie funktioniert Eisen Peak?",
+        answer:
+          "Sie registrieren sich, laden ein Konto auf, und die KI sendet entweder Signale oder platziert Trades automatisch über die unterstützten Märkte. Eine kostenlose Demo erlaubt es, zuerst zu testen.",
+      },
+      {
+        question: "Gibt es bei Eisen Peak ein Demokonto?",
+        answer:
+          "Ja. Eine kostenlose Demo-Umgebung ist enthalten, damit Sie mit virtuellem Guthaben üben können, bevor Sie einzahlen.",
+      },
+      {
+        question: "Welche Anlagewerte kann ich bei Eisen Peak handeln?",
+        answer:
+          "Es umfasst führende Kryptowährungen wie BTC, ETH, XRP, SOL, ADA, DOGE, LTC und USDT sowie wichtige Forex-Paare wie EUR/USD und GBP/USD.",
+      },
+      {
+        question: "Wie lange dauern Auszahlungen bei Eisen Peak?",
+        answer:
+          "Auszahlungen sollen innerhalb von 48 Stunden abgewickelt werden, aber bestätigen Sie die Bearbeitungszeit vor der Einzahlung beim Support.",
+      },
+      {
+        question: "Wie melde ich mich bei Eisen Peak an?",
+        answer:
+          "Registrieren Sie sich auf der offiziellen Seite mit Name, E-Mail, Telefonnummer und Land und bestätigen Sie anschließend über den zugesandten Link. Die Anmeldung ist kostenlos.",
+      },
+    ],
+  },
+  "finlockridge": {
+    tagline:
+      "Eine KI-Trading-Plattform mit automatisierten Bots und einem niedrigen Einstieg von $250",
+    badge: "Test wert",
+    summary:
+      "FinlockRidge ist eine KI-Trading-Plattform, die mit automatisierten Bots und KI-gestützten Signalen über mehrere Märkte handelt. Unser Test behandelt die Mindesteinzahlung von $250, Gebühren und das Demokonto und vergibt 4.2/5.",
+    verdict:
+      "FinlockRidge ist eine solide KI-Trading-Plattform mit niedrigem Einstieg von $250, einer kostenlosen Demo und einsteigerfreundlicher Automatisierung. Die Renditeversprechen gehen jedoch über die Belege hinaus und es ist kein Regulierer genannt, also klein anfangen.",
+    pros: [
+      "KI-gestützter Handel mit automatisierten Bots und Signalen",
+      "Niedrige Mindesteinzahlung von $250 für den Start",
+      "Kostenloses Demokonto inklusive",
+      "Einfache, einsteigerfreundliche Einrichtung",
+      "Kostenlose und schnelle Anmeldung",
+      "Orders werden über Partner-Broker ausgeführt",
+    ],
+    cons: [
+      "Renditeversprechen sind nicht durch eine belegte Bilanz gestützt",
+      "Trotz des Etiketts gebührenfrei fallen Broker-Spreads an",
+      "Eine junge Plattform mit kurzer Historie",
+      "Auf der Seite ist kein Regulierer genannt",
+      "Marktvolatilität macht Verluste wahrscheinlicher",
+    ],
+    bestFor: ["Einsteiger", "KI-Trading-Neulinge", "Automatisierungs-Fans"],
+    pricing: "Keine Plattformgebühr (Broker-Spreads fallen an)",
+    sections: [
+      {
+        heading: "Was ist FinlockRidge?",
+        paragraphs: [
+          "FinlockRidge ist eine browserbasierte KI-Trading-Plattform, die mit automatisierten Bots und KI-gestützten Signalen den Markt scannt und Handelsideen aufzeigt.",
+          "Sie richtet sich an Neueinsteiger, die Automatisierung ohne ständiges Chart-Beobachten wollen; die Orders laufen über Partner-Broker.",
+          "Der Ansatz dreht sich um Automatisierung. FinlockRidge will die Hauptarbeit des Markt-Scannens übernehmen, damit Sie sich auf das passende Risikoniveau konzentrieren können.",
+        ],
+      },
+      {
+        heading: "Ist FinlockRidge seriös oder ein Scam?",
+        paragraphs: [
+          "FinlockRidge wirkt wie ein seriöser Dienst mit einer entwickelten Website, klarer Registrierung und vertrauenswürdigen Zahlungsmethoden, ohne die Merkmale eines Scams.",
+          "Seriös heißt aber nicht profitabel. Es ist eine junge Plattform, ihre Renditeversprechen haben keine belegte Bilanz, und auf der Seite ist kein Regulierer genannt.",
+          "Praktisch heißt das: eher ein unerprobter Dienst als ein Scam. Wer es versucht, sollte mit der Demo und den $250 Minimum starten und auf das eigene Risikomanagement setzen statt auf das Marketing.",
+        ],
+      },
+      {
+        heading: "Wie funktioniert FinlockRidge?",
+        paragraphs: [
+          "Sie registrieren sich, laden ein Konto auf, und die Plattform sendet entweder Signale oder platziert sie automatisch über die unterstützten Märkte.",
+          "Eine Demo-Umgebung erlaubt es, vor dem Einsatz echten Geldes zu testen. Die Ausführung übernehmen Partner-Broker, das heißt Ihr Guthaben und Ihr Risiko liegen bei ihnen, nicht bei der Plattform selbst.",
+        ],
+      },
+      {
+        heading: "FinlockRidge Bewertungen und unser Urteil",
+        paragraphs: [
+          "FinlockRidge erhält in unserem unabhängigen Test 4.2 von 5 Punkten, gewichtet nach Funktionen, Bedienkomfort, Preis, Support und Zuverlässigkeit.",
+          "Die Automatisierung und die einfache Einrichtung sind echte Stärken. Die Lücke zwischen den Marketing-Renditen und belegbaren Nachweisen hält die Punktzahl zurück.",
+        ],
+      },
+      {
+        heading: "FinlockRidge Kosten, Mindesteinzahlung und Gewinn",
+        paragraphs: [
+          "Die Kontoeröffnung bei FinlockRidge ist **kostenlos**, und es gibt **keine versteckten Einrichtungsgebühren**. Die **$250 Mindesteinzahlung** ist Ihr Handelskapital, keine Gebühr, und sie ist ab dem ersten Trade **dem Risiko ausgesetzt**.",
+          "Die tatsächlichen Kosten sind der **Broker-Spread** bei jedem Trade, und die beworbenen Renditen sind **nicht unabhängig geprüft**. Behandeln Sie Gewinnzahlen als **Ziele statt Versprechen** und starten Sie mit dem Minimum, während Sie lernen.",
+        ],
+      },
+      {
+        heading: "Zusammenfassung",
+        paragraphs: [
+          "FinlockRidge ist eine vernünftige Wahl für Trader, die KI-gestützte Automatisierung an einem Ort mit niedrigem Einstieg und kostenloser Demo suchen. Die Renditeversprechen übersteigen die Belege, also klein anfangen und realistisch bleiben.",
+          "FinlockRidge passt gut für Einsteiger. Wer ein garantiertes oder vollständig passives Einkommen sucht, dem kann keine KI-Plattform, auch nicht FinlockRidge, das versprechen. Passen Sie die Erwartungen an, bevor Sie ein Konto aufladen.",
+          "Starten Sie mit dem Minimum, lassen Sie die Demo beim Lernen weiterlaufen, und behandeln Sie jede beworbene Rendite als Behauptung statt als Versprechen. So testen Sie FinlockRidge nach seinen eigenen Qualitäten, ohne mehr Geld zu riskieren, als Sie sich leisten können.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrieren",
+        paragraphs: [
+          "Name, E-Mail, Telefonnummer und Land eingeben und anschließend über den Aktivierungslink in der Mail bestätigen. Die Registrierung ist kostenlos und dauert wenige Minuten.",
+        ],
+      },
+      {
+        heading: "Konto aufladen",
+        paragraphs: [
+          "Die $250 Mindesteinzahlung per Karte, Überweisung, PayPal oder Skrill einzahlen. Die erste Einzahlung klein halten, während Sie sich einarbeiten.",
+        ],
+      },
+      {
+        heading: "Einrichten und handeln",
+        paragraphs: [
+          "Anlagewerte und Risikoniveau wählen, automatischen oder manuellen Modus festlegen und in der ersten Woche die Demo als Sicherheitsnetz laufen lassen.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "EUR/USD", "GBP/USD"],
+    factCheck: {
+      verified: [
+        "Eine klare KI-Trading-Plattform mit automatisierten Bots und Signalen",
+        "Ein kostenloses Demokonto wird vor der Einzahlung angeboten",
+        "Niedrige Mindesteinzahlung von $250 und keine Anmeldegebühren",
+        "Vertrauenswürdige Zahlungsmethoden inklusive Karte und Überweisung",
+        "Orders werden über Partner-Broker ausgeführt",
+      ],
+      unverified: [
+        "Auf der Seite ist kein Regulierer oder keine Lizenz genannt",
+        "Rendite- und Gewinnzahlen haben keine unabhängig geprüfte Bilanz",
+        "Die genauen Broker-Spreads werden nicht im Voraus veröffentlicht",
+        "Keine belegte Erfolgsbilanz für die automatisierten Bots",
+        "Auszahlungszeiten werden genannt, aber nicht unabhängig bestätigt",
+      ],
+    },
+    faq: [
+      {
+        question: "Was ist FinlockRidge?",
+        answer:
+          "FinlockRidge ist eine KI-Trading-Plattform, die mit automatisierten Bots und KI-gestützten Signalen die Märkte scannt und Handelsideen aufzeigt.",
+      },
+      {
+        question: "Ist FinlockRidge seriös oder ein Scam?",
+        answer:
+          "Es präsentiert sich als seriöser Dienst mit einer entwickelten Website und vertrauenswürdigen Zahlungsmethoden, nicht als offensichtlicher Scam. Die Renditeversprechen haben jedoch keine belegte Bilanz und es ist kein Regulierer genannt, also vorsichtig behandeln.",
+      },
+      {
+        question: "Wie hoch ist die Mindesteinzahlung bei FinlockRidge?",
+        answer:
+          "Die Mindesteinzahlung beträgt $250. Auf diesem Niveau starten, während Sie die Plattform kennenlernen und die Demo laufen lassen.",
+      },
+      {
+        question: "Erhebt FinlockRidge Gebühren?",
+        answer:
+          "Die Plattform bewirbt keine Konto- oder Einrichtungsgebühren. Die tatsächlich anfallenden Kosten sind der Broker-Spread bei jedem Trade.",
+      },
+      {
+        question: "Wie funktioniert FinlockRidge?",
+        answer:
+          "Sie registrieren sich, laden ein Konto auf, und die KI sendet entweder Signale oder platziert Trades automatisch über die unterstützten Märkte. Eine kostenlose Demo erlaubt es, zuerst zu testen.",
+      },
+      {
+        question: "Gibt es bei FinlockRidge ein Demokonto?",
+        answer:
+          "Ja. Eine kostenlose Demo-Umgebung ist enthalten, damit Sie mit virtuellem Guthaben üben können, bevor Sie einzahlen.",
+      },
+      {
+        question: "Welche Anlagewerte kann ich bei FinlockRidge handeln?",
+        answer:
+          "Es umfasst führende Kryptowährungen wie BTC, ETH, XRP, SOL, ADA, DOGE, LTC und USDT sowie wichtige Forex-Paare wie EUR/USD und GBP/USD.",
+      },
+      {
+        question: "Wie lange dauern Auszahlungen bei FinlockRidge?",
+        answer:
+          "Auszahlungen sollen innerhalb von 48 Stunden abgewickelt werden, aber bestätigen Sie die Bearbeitungszeit vor der Einzahlung beim Support.",
+      },
+      {
+        question: "Wie melde ich mich bei FinlockRidge an?",
+        answer:
+          "Registrieren Sie sich auf der offiziellen Seite mit Name, E-Mail, Telefonnummer und Land und bestätigen Sie anschließend über den zugesandten Link. Die Anmeldung ist kostenlos.",
+      },
+    ],
+  },
+  "capiturex": {
+    tagline: "KI-gestützter digitaler Handel mit niedriger Einstiegshürde",
+    badge: "Test wert",
+    summary:
+      "Capiturex ist eine KI-gestützte digitale Trading-Plattform, die Neueinsteigern einen niedrigen Mindesteinstieg von $250 und eine kostenlose Demo anbietet. Unser Test prüft Versprechen, Gebühren und Sicherheit und vergibt 4.1/5.",
+    verdict:
+      "Capiturex ist eine solide KI-gestützte Trading-Plattform mit niedrigem Einstieg und kostenloser Demo. Die Renditeversprechen gehen jedoch über die Belege hinaus und es ist kein Regulierer genannt, also klein anfangen.",
+    pros: [
+      "KI-gestützter Handel von einem einzigen Dashboard aus",
+      "Niedrige Mindesteinzahlung von $250 für den Start",
+      "Kostenloses Demokonto inklusive",
+      "Einfache Einrichtung für Einsteiger",
+      "Kostenlose und schnelle Anmeldung",
+      "Orders werden über Partner-Broker ausgeführt",
+    ],
+    cons: [
+      "Renditeversprechen sind nicht durch eine belegte Bilanz gestützt",
+      "Trotz des Etiketts gebührenfrei fallen Broker-Spreads an",
+      "Eine junge Plattform mit kurzer Historie",
+      "Auf der Seite ist kein Regulierer genannt",
+      "Krypto- und Forex-Volatilität macht Verluste wahrscheinlicher",
+    ],
+    bestFor: ["Einsteiger", "Krypto-Trader", "Forex-Trader"],
+    pricing: "Keine Plattformgebühr (Broker-Spreads fallen an)",
+    sections: [
+      {
+        heading: "Was ist Capiturex?",
+        paragraphs: [
+          "Capiturex ist eine browserbasierte KI-Trading-Plattform, die Signale über Kryptowährungs- und Forex-Märkte erzeugt.",
+          "Sie richtet sich an Neueinsteiger, die ein einziges Dashboard für mehrere Anlageklassen wollen; die Orders laufen über Partner-Broker.",
+          "Der Ansatz dreht sich um Automatisierung. Capiturex will den Markt scannen und Handelsideen aufzeigen, damit Sie nicht den ganzen Tag Charts beobachten müssen.",
+        ],
+      },
+      {
+        heading: "Ist Capiturex seriös oder ein Scam?",
+        paragraphs: [
+          "Capiturex wirkt wie ein seriöser Dienst mit einer entwickelten Website, klarer Registrierung und vertrauenswürdigen Zahlungsmethoden, ohne die Merkmale eines offensichtlichen Scams.",
+          "Seriös heißt aber nicht profitabel. Es ist eine junge Plattform, ihre Renditeversprechen haben keine belegte Bilanz, und auf der Seite ist kein Regulierer genannt.",
+          "Praktisch heißt das: eher ein unerprobter Dienst als ein Scam. Wer es versucht, sollte mit der Demo und den $250 Minimum starten und auf das eigene Risikomanagement setzen statt auf das Marketing.",
+        ],
+      },
+      {
+        heading: "Wie funktioniert Capiturex?",
+        paragraphs: [
+          "Sie registrieren sich, laden ein Konto auf, und die Plattform sendet entweder Signale oder platziert sie automatisch über Krypto- und Forex-Paare.",
+          "Eine Demo-Umgebung erlaubt es, vor dem Einsatz echten Geldes zu testen. Die Ausführung übernehmen Partner-Broker, das heißt Ihr Guthaben und Ihr Risiko liegen bei ihnen, nicht bei der Plattform selbst.",
+        ],
+      },
+      {
+        heading: "Capiturex Bewertungen und unser Urteil",
+        paragraphs: [
+          "Capiturex erhält in unserem unabhängigen Test 4.1 von 5 Punkten, gewichtet nach Funktionen, Bedienkomfort, Preis, Support und Zuverlässigkeit.",
+          "Die Abdeckung mehrerer Anlageklassen und die einfache Einrichtung sind echte Stärken. Die Lücke zwischen den Marketing-Renditen und belegbaren Nachweisen hält die Punktzahl zurück.",
+        ],
+      },
+      {
+        heading: "Capiturex Kosten, Mindesteinzahlung und Gewinn",
+        paragraphs: [
+          "Die Kontoeröffnung bei Capiturex ist **kostenlos**, und es gibt **keine versteckten Einrichtungsgebühren**. Die **$250 Mindesteinzahlung** ist Ihr Handelskapital, keine Gebühr, und sie ist ab dem ersten Trade **dem Risiko ausgesetzt**.",
+          "Die tatsächlichen Kosten sind der **Broker-Spread** bei jedem Trade, und die beworbenen Renditen sind **nicht unabhängig geprüft**. Behandeln Sie Gewinnzahlen als **Ziele statt Versprechen** und starten Sie mit dem Minimum, während Sie lernen.",
+        ],
+      },
+      {
+        heading: "Zusammenfassung",
+        paragraphs: [
+          "Capiturex ist eine vernünftige Wahl für Trader, die Krypto- und Forex-Signale an einem Ort mit niedrigem Einstieg und kostenloser Demo suchen. Die Renditeversprechen übersteigen die Belege, also klein anfangen und realistisch bleiben.",
+          "Capiturex passt gut für Einsteiger. Wer ein garantiertes oder vollständig passives Einkommen sucht, dem kann keine KI-Plattform, auch nicht Capiturex, das versprechen. Passen Sie die Erwartungen an, bevor Sie ein Konto aufladen.",
+          "Starten Sie mit dem Minimum, lassen Sie die Demo beim Lernen weiterlaufen, und behandeln Sie jede beworbene Rendite als Behauptung statt als Versprechen. So testen Sie Capiturex nach seinen eigenen Qualitäten, ohne mehr Geld zu riskieren, als Sie sich leisten können.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrieren",
+        paragraphs: [
+          "Name, E-Mail, Telefonnummer und Land eingeben und anschließend über den Aktivierungslink in der Mail bestätigen. Die Registrierung ist kostenlos und dauert wenige Minuten.",
+        ],
+      },
+      {
+        heading: "Konto aufladen",
+        paragraphs: [
+          "Die $250 Mindesteinzahlung per Karte, Überweisung oder PayPal einzahlen. Die erste Einzahlung klein halten, während Sie sich einarbeiten.",
+        ],
+      },
+      {
+        heading: "Einrichten und handeln",
+        paragraphs: [
+          "Anlagewerte und Risikoniveau wählen, automatischen oder manuellen Modus festlegen und in der ersten Woche die Demo als Sicherheitsnetz laufen lassen.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "EUR/USD", "GBP/USD"],
+    factCheck: {
+      verified: [
+        "Die Mindesteinzahlung von $250 wird klar angegeben",
+        "Ein kostenloses Demokonto wird angeboten",
+        "Zu den Zahlungsmethoden gehören Karte, Überweisung und PayPal",
+        "Die Anmeldung ist kostenlos und schnell",
+        "Orders werden über Partner-Broker ausgeführt",
+      ],
+      unverified: [
+        "Die beworbenen Renditen sind nicht durch eine geprüfte Bilanz gestützt",
+        "Auf der Seite ist kein Regulierer oder keine Lizenz genannt",
+        "Die Betriebsgeschichte der Plattform ist kurz",
+        "Auszahlungszeiten werden genannt, aber nicht unabhängig bestätigt",
+        "Die Support-Qualität ist nicht dokumentiert",
+      ],
+    },
+    faq: [
+      {
+        question: "Was ist Capiturex?",
+        answer:
+          "Capiturex ist eine KI-gestützte Trading-Plattform, die Signale über Krypto und Forex von einem einzigen Dashboard aus erzeugt.",
+      },
+      {
+        question: "Ist Capiturex seriös oder ein Scam?",
+        answer:
+          "Es präsentiert sich als seriöser Dienst mit einer entwickelten Website und vertrauenswürdigen Zahlungsmethoden, nicht als offensichtlicher Scam. Die Renditeversprechen haben jedoch keine belegte Bilanz und es ist kein Regulierer genannt, also vorsichtig behandeln.",
+      },
+      {
+        question: "Wie hoch ist die Mindesteinzahlung bei Capiturex?",
+        answer:
+          "Die Mindesteinzahlung beträgt $250. Auf diesem Niveau starten, während Sie die Plattform kennenlernen und die Demo laufen lassen.",
+      },
+      {
+        question: "Erhebt Capiturex Gebühren?",
+        answer:
+          "Die Plattform bewirbt keine Konto- oder Einrichtungsgebühren. Die tatsächlich anfallenden Kosten sind der Broker-Spread bei jedem Trade.",
+      },
+      {
+        question: "Wie funktioniert Capiturex?",
+        answer:
+          "Sie registrieren sich, laden ein Konto auf, und die KI sendet entweder Signale oder platziert Trades automatisch über Krypto und Forex. Eine kostenlose Demo erlaubt es, zuerst zu testen.",
+      },
+      {
+        question: "Gibt es bei Capiturex ein Demokonto?",
+        answer:
+          "Ja. Eine kostenlose Demo-Umgebung ist enthalten, damit Sie mit virtuellem Guthaben üben können, bevor Sie einzahlen.",
+      },
+      {
+        question: "Welche Anlagewerte kann ich bei Capiturex handeln?",
+        answer:
+          "Es umfasst führende Kryptowährungen wie BTC, ETH, XRP, SOL, ADA, DOGE, LTC und USDT sowie wichtige Forex-Paare wie EUR/USD und GBP/USD.",
+      },
+      {
+        question: "Wie lange dauern Auszahlungen bei Capiturex?",
+        answer:
+          "Auszahlungen sollen innerhalb von 24 Stunden abgewickelt werden, aber bestätigen Sie die Bearbeitungszeit vor der Einzahlung beim Support.",
+      },
+      {
+        question: "Wie melde ich mich bei Capiturex an?",
+        answer:
+          "Registrieren Sie sich auf der offiziellen Seite mit Name, E-Mail, Telefonnummer und Land und bestätigen Sie anschließend über den zugesandten Link. Die Anmeldung ist kostenlos.",
+      },
+    ],
+  },
 };
