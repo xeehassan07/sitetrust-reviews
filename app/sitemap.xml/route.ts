@@ -32,20 +32,22 @@ function urlFor(locale: Locale, path: string): string {
   return `${site.url}${localePath(locale, path)}`;
 }
 
-/** Build one sitemap `<url>` entry carrying an `<xhtml:link>` alternate per
- *  locale plus an `x-default`, so crawlers see every language version from a
- *  single entry. `<loc>` points at the x-default (English) URL. */
-function localizedEntry(path: string, lastModified: Date): Entry {
+/** Fan a path out into one sitemap `<url>` per locale, keeping the flat
+ *  per-URL structure. Each entry carries the same full `<xhtml:link>` alternate
+ *  set (every locale plus `x-default`) so crawlers can still map the language
+ *  versions together. */
+function localizedEntries(path: string, lastModified: Date): Entry[] {
   const alternates: Alternate[] = locales.map((locale) => ({
     hreflang: locale,
     href: urlFor(locale, path),
   }));
   alternates.push({ hreflang: "x-default", href: urlFor(defaultLocale, path) });
-  return {
-    loc: urlFor(defaultLocale, path),
+
+  return locales.map((locale) => ({
+    loc: urlFor(locale, path),
     lastModified,
     alternates,
-  };
+  }));
 }
 
 const STATIC_PAGES: { path: string; lastModified: Date }[] = [
@@ -61,20 +63,20 @@ const STATIC_PAGES: { path: string; lastModified: Date }[] = [
 ];
 
 function buildEntries(): Entry[] {
-  const staticPages = STATIC_PAGES.map((p) =>
-    localizedEntry(p.path, p.lastModified),
+  const staticPages = STATIC_PAGES.flatMap((p) =>
+    localizedEntries(p.path, p.lastModified),
   );
 
-  const authorPages = authors.map((a) =>
-    localizedEntry(`/author/${a.slug}`, STATIC_LAST_MODIFIED),
+  const authorPages = authors.flatMap((a) =>
+    localizedEntries(`/author/${a.slug}`, STATIC_LAST_MODIFIED),
   );
 
-  const reviewPages = reviews.map((r) =>
-    localizedEntry(`/reviews/${r.slug}`, new Date(r.updatedAt)),
+  const reviewPages = reviews.flatMap((r) =>
+    localizedEntries(`/reviews/${r.slug}`, new Date(r.updatedAt)),
   );
 
-  const comparePages = comparisonPairs().map((p) =>
-    localizedEntry(
+  const comparePages = comparisonPairs().flatMap((p) =>
+    localizedEntries(
       `/compare/${p.slug}`,
       new Date(Math.max(+new Date(p.a.updatedAt), +new Date(p.b.updatedAt))),
     ),
@@ -93,8 +95,8 @@ function esc(value: string): string {
     .replace(/'/g, "&apos;");
 }
 
-/** Serialize entries to a sitemap where each content path is a single `<url>`
- *  with `<lastmod>` and `<xhtml:link rel="alternate">` for every locale plus
+/** Serialize entries to a flat sitemap: one `<url>` per locale URL, each with
+ *  `<lastmod>` and `<xhtml:link rel="alternate">` for every locale plus
  *  `x-default`, matching Google's localized-sitemap format. */
 function renderXml(entries: Entry[]): string {
   const lines: string[] = [];
