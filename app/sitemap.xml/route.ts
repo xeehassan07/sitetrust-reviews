@@ -2,7 +2,7 @@ import { site } from "@/lib/site";
 import { reviews } from "@/lib/reviews";
 import { authors } from "@/lib/authors";
 import { comparisonPairs } from "@/lib/comparisons";
-import { locales, localePath, type Locale } from "@/lib/i18n/config";
+import { locales, localePath, defaultLocale, type Locale } from "@/lib/i18n/config";
 
 type Changefreq =
   | "always"
@@ -13,11 +13,17 @@ type Changefreq =
   | "yearly"
   | "never";
 
+interface Alternate {
+  hreflang: string;
+  href: string;
+}
+
 interface Entry {
   loc: string;
   lastModified: Date;
   changefreq: Changefreq;
   priority: number;
+  alternates: Alternate[];
 }
 
 // Fixed "last modified" for pages whose content changes rarely. Using
@@ -37,18 +43,27 @@ function urlFor(locale: Locale, path: string): string {
   return `${site.url}${localePath(locale, path)}`;
 }
 
-/** Fan a path out into one sitemap `<url>` per locale. */
+/** Fan a path out into one sitemap `<url>` per locale. Each entry carries the
+ *  same full `<xhtml:link>` alternate set (every locale plus `x-default`) so
+ *  crawlers can map the language versions together. */
 function localizedEntries(
   path: string,
   lastModified: Date,
   changefreq: Changefreq,
   priority: number,
 ): Entry[] {
+  const alternates: Alternate[] = locales.map((locale) => ({
+    hreflang: locale,
+    href: urlFor(locale, path),
+  }));
+  alternates.push({ hreflang: "x-default", href: urlFor(defaultLocale, path) });
+
   return locales.map((locale) => ({
     loc: urlFor(locale, path),
     lastModified,
     changefreq,
     priority,
+    alternates,
   }));
 }
 
@@ -105,12 +120,15 @@ function esc(value: string): string {
 }
 
 /** Serialize entries to a flat, unindented sitemap in the standard
- *  `<loc>` / `<lastmod>` / `<changefreq>` / `<priority>` shape. */
+ *  `<loc>` / `<lastmod>` / `<changefreq>` / `<priority>` shape, with
+ *  `<xhtml:link rel="alternate">` per locale plus `x-default`. */
 function renderXml(entries: Entry[]): string {
   const lines: string[] = [];
 
   lines.push('<?xml version="1.0" encoding="UTF-8"?>');
-  lines.push('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">');
+  lines.push(
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+  );
 
   for (const entry of entries) {
     lines.push("<url>");
@@ -118,6 +136,11 @@ function renderXml(entries: Entry[]): string {
     lines.push(`<lastmod>${entry.lastModified.toISOString()}</lastmod>`);
     lines.push(`<changefreq>${entry.changefreq}</changefreq>`);
     lines.push(`<priority>${entry.priority}</priority>`);
+    for (const alt of entry.alternates) {
+      lines.push(
+        `<xhtml:link rel="alternate" hreflang="${esc(alt.hreflang)}" href="${esc(alt.href)}"/>`,
+      );
+    }
     lines.push("</url>");
   }
 
