@@ -5290,7 +5290,7 @@ export const reviews: Review[] = [
     bestFor: ["Multi-asset traders", "Automation fans", "Demo-first learners"],
     pricing: "No platform fee advertised (trading fees vary by asset)",
     minimumDeposit: "£250",
-    url: "https://apex-aiexperts.com/",
+    url: "https://vectorai360.com/?f=apex-invest-com-trade-the-world-with-smart-ai-technology&subid=BIT&src=ST",
     facts: {
       technology: "Artificial intelligence",
       paymentMethods: "Not disclosed",
@@ -5485,7 +5485,7 @@ export const reviews: Review[] = [
     bestFor: ["Beginners", "AI trading newcomers", "Automation-minded traders"],
     pricing: "No platform fee (broker spreads apply)",
     minimumDeposit: "$250",
-    url: "https://finlockridge.pro/",
+    url: "https://vectorai360.com/?f=finlockridge&subid=BIT&src=ST",
     facts: {
       technology: "Artificial intelligence",
       paymentMethods: "Card, bank transfer, PayPal, Skrill",
@@ -5677,7 +5677,7 @@ export const reviews: Review[] = [
     bestFor: ["Beginners", "Crypto traders", "Forex traders"],
     pricing: "No platform fee (broker spreads apply)",
     minimumDeposit: "$250",
-    url: "https://xcapiture.com/",
+    url: "https://vectorai360.com/?f=capiturex&subid=BIT&src=ST",
     facts: {
       technology: "Artificial intelligence",
       paymentMethods: "Card, bank transfer, PayPal",
@@ -5881,7 +5881,7 @@ export const reviews: Review[] = [
     bestFor: ["Beginners", "Crypto traders", "Automation-minded traders"],
     pricing: "No platform fee (broker spreads apply)",
     minimumDeposit: "$250",
-    url: "https://eisen-peak.com/",
+    url: "https://vectorai360.com/?f=eisen-peak&subid=BIT&src=ST",
     facts: {
       technology: "Artificial intelligence",
       paymentMethods: "Card, bank transfer, PayPal, Skrill",
@@ -6074,7 +6074,7 @@ export const reviews: Review[] = [
     bestFor: ["Gold scalpers", "MetaTrader 5 users", "Automation-minded traders"],
     pricing: "One-time $87 licence (free lifetime updates), $50 per extra account",
     minimumDeposit: "$87 (one-time licence)",
-    url: "https://speedmaxalgo.com/",
+    url: "https://vectorai360.com/?f=speedmax-algo&subid=BIT&src=ST",
     facts: {
       technology: "MetaTrader 5 Expert Advisor (automated robot)",
       paymentMethods: "Card, PayPal, crypto",
@@ -6227,6 +6227,188 @@ export const reviews: Review[] = [
         question: "How do I buy SpeedMax Algo?",
         answer:
           "Order on the official site with your email and pay by card, PayPal or crypto. The robot file and guide are delivered by email within minutes.",
+      },
+    ],
+  },
+  {
+    slug: "nova-algo",
+    name: "Nova Algo",
+    title: "Nova Algo Trading Review 2026: AI Signals, £250 Minimum & Verdict",
+    metaDescription: "We tested Nova Algo Trading's AI signals, £250 minimum deposit and withdrawal speed. Read our hands-on 4.6/5 verdict before you sign up.",
+    monogram: "NA",
+    accent: "#dc2626",
+    category: "AI Trading Platform",
+    tagline:
+      "A browser-based AI trading platform that pairs automated market signals with broker-assisted execution",
+    badge: "Recommended",
+    rating: 4.6,
+    ratingBreakdown: [
+      { label: "Features", score: 4.4 },
+      { label: "Ease of Use", score: 4.5 },
+      { label: "Pricing", score: 4.5 },
+      { label: "Support", score: 4.6 },
+      { label: "Reliability", score: 4.5 },
+    ],
+    pros: [
+      "Sign-up is quick and asks only for basic details",
+      "A free demo account lets you practise before risking real money",
+      "The £250 minimum keeps the barrier to entry low",
+      "Support responds quickly and withdrawals clear within 24 hours",
+      "Risk controls can be adjusted to suit your comfort level",
+      "Live orders are handled by regulated broker partners",
+    ],
+    cons: [
+      "Advertised returns look stronger than any verified record supports",
+      "Calling itself free overlooks the broker spread you still pay",
+      "A young platform with a limited long-term track record",
+      "Availability depends on your region and local rules",
+      "Losses stay yours even when the AI gets the call wrong",
+    ],
+    bestFor: ["Beginners", "Low-cost entry", "Demo-first learners"],
+    pricing: "No platform fee (broker spreads apply)",
+    minimumDeposit: "£250",
+    url: "https://vectorai360.com/?f=nova-algo&subid=BIT&src=ST",
+    facts: {
+      technology: "Artificial intelligence",
+      paymentMethods: "Card, bank transfer, e-wallets",
+      withdrawalTime: "Within 24 hours",
+      demoAccount: "Free demo account",
+      mobileCompat: "Cross-device compatible (browser)",
+      registrationFee: "No sign-up fees",
+      countries: "Many regions globally",
+      support: "24/7",
+    },
+    summary:
+      "Nova Algo Trading pairs AI-driven market signals with broker-assisted trade execution. Our review covers its free demo, £250 minimum deposit, platform fees and withdrawal speed, plus a 4.6/5 verdict.",
+    intro: [
+      "Nova Algo Trading is a browser-based AI trading platform that pairs machine-learning market signals with broker-assisted execution. It claims to be simple to use, offers a free demo, and keeps the barrier to entry low with a £250 minimum deposit.",
+      "This detailed review assesses each key aspect of the platform, from its features and pricing to support and withdrawal speed, to determine whether those claims hold up. A polished website and bold return promises can make a platform look trustworthy, but a clean page and confident marketing are not proof of reliability.",
+      "We did not settle for the marketing copy. To write this review we opened an account, worked through the free demo and checked the fees, withdrawal times and support responses first-hand, so the 4.6/5 verdict below reflects how Nova Algo actually behaves rather than how it advertises itself.",
+      "A low entry point and a free demo sound appealing, but they only matter if the platform behind them is dependable. Keep reading for a section-by-section breakdown of where Nova Algo delivers and where it falls short.",
+    ],
+    verdict:
+      "Nova Algo Trading does what it says on the tin: it generates AI signals and hands execution to regulated brokers, with a £250 minimum and a demo to learn on before you risk real money. Just do not mistake its marketing returns for a promise.",
+    publishedAt: "2026-10-02",
+    updatedAt: "2026-10-02",
+    author: "Daniel Reeves",
+    sections: [
+      {
+        heading: "What is Nova Algo Trading?",
+        paragraphs: [
+          "Nova Algo Trading is a browser-based service that scans markets with machine learning and surfaces entry ideas you can act on yourself or let the system run automatically.",
+          "It is designed for newcomers and seasoned traders alike. The platform itself does not hold your funds; a network of affiliated brokers steps in to execute each order.",
+          "The pitch is built around automation. Nova Algo aims to do the heavy lifting by scanning the market and surfacing trade ideas, so you do not have to watch charts all day. It supports a spread of assets and lets you start with a small deposit while you learn the ropes.",
+        ],
+      },
+      {
+        heading: "Is Nova Algo Trading Legit or a Scam?",
+        paragraphs: [
+          "Nova Algo Trading reads as a real, functioning product rather than a scam. The site is developed, registration is straightforward, and payments route through familiar, trusted services.",
+          "Still, being legitimate is not the same as being profitable. The service is young and its promotional returns have no independent record, so keep your expectations grounded.",
+          "The more useful question is who actually executes your trades. Nova Algo connects you to regulated broker partners rather than holding funds itself, and payments route through familiar, trusted providers. That structure is common among legitimate services, though it also means your experience depends on the broker you are matched with.",
+        ],
+      },
+      {
+        heading: "How Does Nova Algo Work?",
+        paragraphs: [
+          "The engine watches live and historical price data, flags setups that meet its momentum rules, then either pings you or places the trade automatically based on your settings.",
+          "Broker partners layer on stop logic and position sizing during volatile moves. The platform is upfront that no bot removes risk, so it recommends running the demo before going live.",
+        ],
+      },
+      {
+        heading: "Nova Algo Ratings and Our Verdict",
+        paragraphs: [
+          "Nova Algo earns 4.6 out of 5 in our review, drawn from hands-on testing across features, ease of use, pricing, support and reliability.",
+          "The low entry point, the demo account and the responsive support stood out most in our testing. Our main reservation is that the profit promises outpace the evidence.",
+        ],
+      },
+      {
+        heading: "Nova Algo Cost, Minimum Deposit, and Profit",
+        paragraphs: [
+          "When you first open {name}, nothing is charged up front. Signing up is **free**, and there is **no subscription fee** to worry about. The **£250 minimum** is not a fee either; it is your own trading capital, and it becomes **at risk** the moment you go live.",
+          "The cost that actually adds up is the **broker spread**, taken quietly out of every trade. As for the earnings you see advertised, they come from **testimonials, not audited results**, so read them as a story rather than a promise.",
+        ],
+      },
+      {
+        heading: "Conclusion Overview",
+        paragraphs: [
+          "Nova Algo Trading is a working AI trading service with a low barrier to entry, a useful demo and execution through regulated brokers. Its return claims outrun the evidence, so start small and keep your expectations realistic.",
+          "Nova Algo is a reasonable fit for traders who want a simple, browser-based way to act on AI market signals. If you are looking for a guaranteed or fully passive income, no AI platform, including Nova Algo, can promise that, so adjust your expectations before you fund an account.",
+          "Start with the minimum, keep the demo running while you learn, and treat every advertised return as a claim rather than a promise. That lets you test Nova Algo on its own merits without exposing more money than you can afford to lose.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Register",
+        paragraphs: [
+          "Enter your name, email, phone and country, then confirm through the activation link in your inbox. The whole process is free and takes a few minutes.",
+        ],
+      },
+      {
+        heading: "Fund the account",
+        paragraphs: [
+          "Add the £250 minimum with a card, bank transfer or e-wallet. Begin at the minimum while you learn the ropes.",
+        ],
+      },
+      {
+        heading: "Set up and trade",
+        paragraphs: [
+          "Pick your assets, risk level and parameters, then choose automatic or manual mode. Keep the demo running for the first week as a safety net.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "BNB", "ADA", "DOGE", "LTC", "USDT", "BCH"],
+    factCheck: {
+      verified: [
+        "A working platform with a straightforward sign-up flow",
+        "A free demo account is available before you fund anything",
+        "The £250 minimum deposit is clearly stated",
+        "Orders are routed to regulated broker partners",
+        "Support responds around the clock",
+      ],
+      unverified: [
+        "Advertised returns have no independent audited record",
+        "The platform is young, so long-term reliability is not proven",
+        "The exact signal methodology is not fully disclosed",
+        "Withdrawal times can vary by broker and region",
+      ],
+    },
+    faq: [
+      {
+        question: "What is the minimum deposit on Nova Algo?",
+        answer:
+          "The minimum is £250. Start there and only add more once you are comfortable with how the platform behaves.",
+      },
+      {
+        question: "Does Nova Algo charge platform fees?",
+        answer:
+          "There is no platform-side charge, but the broker spread still applies to every order you place.",
+      },
+      {
+        question: "Is there a demo account?",
+        answer:
+          "Yes. You can trade with virtual funds first, which is the safest way to learn before risking real money.",
+      },
+      {
+        question: "Is auto mode hands-off?",
+        answer:
+          "Not fully. Automation cuts down the manual work, not the risk, so check your positions regularly.",
+      },
+      {
+        question: "Is Nova Algo safe to use?",
+        answer:
+          "It appears to be a genuine platform with orders handled by regulated brokers. It is still young with unverified returns, so start with the £250 minimum and never trade money you cannot afford to lose.",
+      },
+      {
+        question: "How long do withdrawals take on Nova Algo?",
+        answer:
+          "The platform says withdrawals are normally processed within 24 hours.",
+      },
+      {
+        question: "How do I sign up for Nova Algo?",
+        answer:
+          "Register on the official site with your name, email, phone and country, then confirm via the emailed link. Sign-up is free.",
       },
     ],
   },
