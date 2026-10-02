@@ -2031,4 +2031,2771 @@ export const esReviews: Record<string, ReviewL10n> = {
       },
     ],
   },
+  "speedmax-algo": {
+    tagline: "Scalping automático del oro para MetaTrader 5 con una licencia de pago único",
+    badge: "Recomendado",
+    summary:
+      "SpeedMax Algo es un asesor experto de MetaTrader 5 que automatiza el scalping del oro (XAUUSD) con stop loss duros y un filtro de tendencia. Probamos sus backtests, su precio y su instalación, y le damos 4.5/5 por una compra única claramente indicada.",
+    verdict:
+      "SpeedMax Algo es un robot de scalping de oro para MT5 bien documentado, con un precio único honesto y una comunicación clara del riesgo, pero su historial se basa en backtests y no en resultados en real verificados, así que trátalo como una herramienta de trading y no como una máquina de imprimir dinero.",
+    pros: [
+      "Scalping automático del oro con stop loss duros y un filtro de tendencia",
+      "Licencia única de $87 con actualizaciones gratuitas de por vida",
+      "Divulgación transparente del drawdown máximo del 30%",
+      "Funciona en tu propia cuenta MT5, sin compartir credenciales",
+      "Compatible con cualquier bróker que ofrezca XAUUSD",
+      "Entrega rápida por correo y configuración sencilla en cinco minutos",
+    ],
+    cons: [
+      "Historial basado solo en backtests, aún no verificado en Myfxbook",
+      "Cobertura solo de oro, lo que limita la diversificación",
+      "Un drawdown máximo del 30% puede pesar en cuentas pequeñas",
+      "Sin registro regulatorio (software, no un bróker)",
+      "Una cuenta por licencia, las cuentas extra cuestan $50 cada una",
+    ],
+    bestFor: ["Scalpers de oro", "Usuarios de MetaTrader 5", "Aficionados a la automatización"],
+    pricing: "Licencia única de $87 (actualizaciones gratuitas de por vida), $50 por cuenta extra",
+    sections: [
+      {
+        heading: "¿Qué es SpeedMax Algo?",
+        paragraphs: [
+          "SpeedMax Algo es un asesor experto de MetaTrader 5 diseñado para hacer scalping de oro (XAUUSD) automáticamente. Opera con el impulso, nunca va contra un movimiento ni promedia una posición perdedora, y coloca un stop loss duro en el instante en que se abre una operación.",
+          "Las reglas de entrada se mantienen deliberadamente en privado, pero el vendedor revela la lógica clave: una operación solo se abre cuando la dirección, la fuerza del movimiento y la tendencia mayor se alinean, y un filtro anti-rango mantiene al robot fuera cuando las condiciones no tienen dirección.",
+          "Está dirigido a traders que quieren scalping de oro automatizado sin vigilar los gráficos todo el día, y funciona en cualquier marco temporal con cualquier bróker MT5 que ofrezca XAUUSD.",
+        ],
+      },
+      {
+        heading: "¿Es SpeedMax Algo legítimo o una estafa?",
+        paragraphs: [
+          "SpeedMax Algo parece un producto de software real y no una estafa. No hace promesas de ganancias, divulga voluntariamente un drawdown máximo del 30% y nunca pide las credenciales del bróker, porque el robot se ejecuta en tu propia cuenta MT5.",
+          "Auténtico no significa garantizado. El historial se basa solo en backtests, los resultados aún no están verificados en Myfxbook, y el vendedor opera como empresa unipersonal en Sudáfrica sin registro regulatorio.",
+          "En la práctica, trátalo como una herramienta honesta pero no probada y no como una estafa. Si lo compras, hazlo correr primero en una cuenta demo y arriesga en real solo lo que puedas permitirte perder.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona SpeedMax Algo?",
+        paragraphs: [
+          "Compras la licencia, recibes el archivo del robot y una guía de configuración por correo en minutos, y luego adjuntas el robot a cualquier gráfico XAUUSD en MT5. La instalación completa tarda unos cinco minutos.",
+          "El robot opera solo, abriendo posiciones únicamente cuando sus pruebas de entrada coinciden y colocando siempre un stop loss duro ajustado a la volatilidad actual. Tus fondos permanecen con tu propio bróker en todo momento.",
+        ],
+      },
+      {
+        heading: "Resultados del backtest de SpeedMax Algo y nuestro veredicto",
+        paragraphs: [
+          "El backtest de seis meses publicado, ejecutado en el Strategy Tester de MT5 con historial de ticks de calidad 100%, muestra un saldo inicial de $1,000 que crece a $1,812.63 en 65 operaciones, con un factor de beneficio de 1.29 y un drawdown de saldo máximo del 30.11%.",
+          "Son cifras respetables para un robot de scalping, pero un backtest no es una promesa de resultados futuros. El deslizamiento, los spreads y los saltos por noticias no están del todo reflejados, y el drawdown del 30% es la cifra que todo comprador debería presupuestar primero.",
+        ],
+      },
+      {
+        heading: "Precio, licencia y ganancias de SpeedMax Algo",
+        paragraphs: [
+          "El robot aparece listado a $599 pero se vende por un pago único de **$87**, sin suscripción y con actualizaciones gratuitas de por vida. Cada licencia cubre **una cuenta MT5**, y las cuentas extra cuestan **$50 cada una**.",
+          "No hay depósito mínimo porque SpeedMax Algo es software, no un bróker, y el backtest usaba un saldo inicial de $1,000. El vendedor afirma claramente que **no hace promesas de ganancias**, así que trata los rendimientos del backtest como **una referencia histórica y no un objetivo**.",
+        ],
+      },
+      {
+        heading: "Resumen",
+        paragraphs: [
+          "SpeedMax Algo es una opción razonable para scalpers de oro que quieren un robot MT5 claramente tarifado y honestamente documentado, con stop loss duros y un filtro de tendencia. Su historial se basa en backtests y no en resultados en real verificados, así que empieza en una demo y mantente realista.",
+          "Encaja bien con usuarios de MetaTrader 5 aficionados a la automatización. Si buscas ingresos garantizados, ningún robot, ni siquiera SpeedMax Algo, puede prometértelo, así que ajusta tus expectativas antes de comprar.",
+          "Compra la licencia de $87, haz correr el robot primero en una cuenta demo y trata el drawdown declarado del 30% como la cifra en torno a la cual planificar. Así pones a prueba SpeedMax Algo por sus propios méritos, sin arriesgar más de lo que puedes permitirte.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Comprar la licencia",
+        paragraphs: [
+          "Haz el pedido en el sitio oficial con tu correo y paga el pago único de $87 con tarjeta, PayPal o cripto. El pago lo gestiona PayPal o NOWPayments.",
+        ],
+      },
+      {
+        heading: "Recibir e instalar",
+        paragraphs: [
+          "El archivo del robot y la guía llegan por correo en minutos. Adjunta el robot a cualquier gráfico XAUUSD en MT5, tarda unos cinco minutos.",
+        ],
+      },
+      {
+        heading: "Configurar y ejecutar",
+        paragraphs: [
+          "Define tu nivel de riesgo, haz correr el robot primero en una cuenta demo MT5 y mantén activos los stop loss duros mientras ganas confianza.",
+        ],
+      },
+    ],
+    supportedAssets: ["XAUUSD (Oro)"],
+    factCheck: {
+      verified: [
+        "Un asesor experto MT5 real con un precio único claro",
+        "Stop loss duros y un filtro anti-rango documentados",
+        "Un drawdown máximo del 30% se divulga voluntariamente",
+        "Nunca se solicitan credenciales del bróker",
+        "Se incluyen actualizaciones gratuitas de por vida",
+      ],
+      unverified: [
+        "Historial basado solo en backtests, no verificado en Myfxbook",
+        "No se reclama ningún registro ni licencia regulatoria",
+        "Las reglas de entrada privadas no se divulgan",
+        "El precio rebajado de $87 corre detrás de un temporizador de cuenta regresiva",
+        "No se publican resultados de trading en real independientes",
+      ],
+    },
+    faq: [
+      {
+        question: "¿Qué es SpeedMax Algo?",
+        answer:
+          "SpeedMax Algo es un asesor experto de MetaTrader 5 que automatiza el scalping del oro (XAUUSD) con entradas que siguen la tendencia, stop loss duros y un filtro anti-rango.",
+      },
+      {
+        question: "¿Es SpeedMax Algo legítimo o una estafa?",
+        answer:
+          "Se presenta como software auténtico con una comunicación honesta del riesgo y sin promesas de ganancias, no como una estafa evidente. Pero su historial se basa solo en backtests y no tiene registro regulatorio, así que trátalo con cautela.",
+      },
+      {
+        question: "¿Cuánto cuesta SpeedMax Algo?",
+        answer:
+          "Es un pago único de $87, rebajado desde $599, sin suscripción y con actualizaciones gratuitas de por vida. Las cuentas extra cuestan $50 cada una.",
+      },
+      {
+        question: "¿Hay un depósito mínimo para SpeedMax Algo?",
+        answer:
+          "No. Es software que se ejecuta en tu propia cuenta MT5, por lo que no hay requisito de depósito. El backtest publicado usaba un saldo inicial de $1,000.",
+      },
+      {
+        question: "¿SpeedMax Algo hace promesas de ganancias?",
+        answer:
+          "No. El vendedor no hace explícitamente ninguna promesa de ganancias y divulga un drawdown máximo del 30%, algo refrescante para esta categoría.",
+      },
+      {
+        question: "¿Cómo instalo SpeedMax Algo?",
+        answer:
+          "Compra la licencia, recibe el archivo del robot y la guía por correo en minutos, y adjunta el robot a cualquier gráfico XAUUSD en MT5. Tarda unos cinco minutos.",
+      },
+      {
+        question: "¿Qué mercados opera SpeedMax Algo?",
+        answer:
+          "Opera solo oro (XAUUSD), en cualquier marco temporal, y funciona con cualquier bróker MT5 que ofrezca el par XAUUSD.",
+      },
+      {
+        question: "¿SpeedMax Algo tiene una cuenta demo?",
+        answer:
+          "No hay una demo separada, pero puedes hacer correr el robot en una cuenta demo MT5 primero para ver cómo se comporta antes de arriesgar dinero real.",
+      },
+      {
+        question: "¿Cómo compro SpeedMax Algo?",
+        answer:
+          "Haz el pedido en el sitio oficial con tu correo y paga con tarjeta, PayPal o cripto. El archivo del robot y la guía se entregan por correo en minutos.",
+      },
+    ],
+  },
+  "zukunft-treuhand": {
+    tagline:
+      "Análisis de mercado con IA y trading automatizado para inversores australianos, desde A$250",
+    badge: "Vale la pena probarlo",
+    summary:
+      "Zukunft Treuhand es una plataforma de análisis de mercado con IA y trading automatizado dirigida a inversores australianos, con un depósito mínimo de A$250. Nuestra reseña independiente pone a prueba sus funciones, comisiones, afirmaciones y seguridad, y le otorga 4.2/5.",
+    verdict:
+      "Zukunft Treuhand es un embudo de trading con IA muy pulido, con una entrada baja de A$250, cobertura multiactivo y advertencias de riesgo claras, pero sus señales de confianza son más finas que su marketing: los testimonios son actores contratados, los contadores de portada no son verificables y no se nombra ninguna licencia. Trátala como una herramienta especulativa, no como la máquina de ingresos que sugiere la página principal.",
+    pros: [
+      "El bajo mínimo de A$250 mantiene la entrada asequible para inversores australianos",
+      "Cubre cripto, forex, índices principales y acciones desde un solo panel",
+      "Incluye analítica en tiempo real, automatización de estrategias y backtesting",
+      "Controles de riesgo integrados, como stop-loss y take-profit",
+      "Afirma funcionar de forma automatizada 24/7, así que puede operar sin que vigiles los gráficos",
+      "Posicionamiento sincero: 'no es un bróker', con una advertencia de riesgo clara desde el principio",
+    ],
+    cons: [
+      "El nombre alemán nunca se explica en un sitio australiano en inglés",
+      "Los testimonios son montajes: el pie de página admite que los participantes de los vídeos son actores y que los nombres son 'solo para fines de marketing'",
+      "Los contadores de la página, como 'Active Members 410,684', no tienen fuente verificable",
+      "No se nombra ninguna licencia, AFSL ni regulador en todo el sitio",
+      "Las afirmaciones de fundación chocan: 'desde 2022' frente a un copyright de 2021-2026",
+      "Los datos de contacto se comparten con 'socios de confianza', y los beneficios nunca están garantizados",
+    ],
+    factCheck: {
+      verified: [
+        "El sitio indica un depósito mínimo de A$250",
+        "La página dice que 'no es un bróker y no ofrece asesoramiento financiero'",
+        "Se anuncia cobertura multiactivo en cripto, forex, índices y acciones",
+        "Incluye una advertencia de riesgo de que operar puede hacerte perder parte o todo tu dinero",
+        "El pie de página revela que los testimonios usan actores y nombres 'solo para fines de marketing'",
+      ],
+      unverified: [
+        "Los contadores de 'Active Members 410,684' y 'Lines of code 897,921,244'",
+        "La afirmación de '99.9% de tiempo de actividad'",
+        "La afirmación de 'apoyar a inversores cotidianos en toda Australia desde 2022', que choca con un copyright de 2021-2026",
+        "El equipo directivo nombrado: Michael Anderson, David Thompson y la Dra. Emma Wilson",
+        "No se nombra ninguna licencia, AFSL ni regulador en la página",
+      ],
+    },
+    bestFor: ["Inversores australianos", "Aficionados a la automatización", "Traders principiantes"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Zukunft Treuhand?",
+        paragraphs: [
+          "Zukunft Treuhand es una plataforma de análisis de mercado y trading automatizado impulsada por IA y dirigida a inversores australianos. El nombre es alemán y significa más o menos 'confianza futura', pero el sitio está íntegramente en inglés y el nombre nunca se explica en la página.",
+          "Se posiciona como 'no un bróker' que 'no ofrece asesoramiento financiero'. En su lugar, ofrece herramientas analíticas, señales automatizadas y opciones de estrategia, con el trading ejecutado a través de servicios asociados de confianza.",
+          "La propuesta de valor es automatización más controles de riesgo: ajustes de stop-loss y take-profit, opciones de estrategia y backtesting, todo desde un único panel. Eso es genuinamente útil, pero son las capas de marketing que lo rodean, los contadores y los testimonios montados, las que merecen más escrutinio.",
+        ],
+      },
+      {
+        heading: "¿Es Zukunft Treuhand legítimo o una estafa?",
+        paragraphs: [
+          "Zukunft Treuhand no es un sitio roto ni fraudulento en el sentido evidente. La página está construida de forma profesional, el registro está estructurado y la advertencia de riesgo es más sincera que la mayoría: dice que operar puede hacerte perder parte o todo tu dinero.",
+          "La preocupación es la brecha entre su marketing y lo que puede demostrar. El pie de página admite que todos los vídeos de testimonios usan actores y que los nombres son 'solo para fines de marketing', el contador de 'Active Members 410,684' no tiene fuente y no se nombra ninguna licencia. Trátala como legítima pero no probada.",
+          "La conclusión práctica es tratarla como no probada más que como fraudulenta. Si la pruebas, empieza por el mínimo de A$250, ignora los contadores de portada y apóyate en la propia advertencia de riesgo sincera de la plataforma.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Zukunft Treuhand?",
+        paragraphs: [
+          "Te registras con datos básicos, fondeas una cuenta desde A$250 y la plataforma escanea cripto, forex, índices y acciones, marcando configuraciones y colocando operaciones automáticamente si lo activas.",
+          "Anuncia analítica en tiempo real, automatización de estrategias y backtesting, además de controles de stop-loss y take-profit. Como 'no es un bróker', tus fondos y la ejecución quedan con los servicios asociados a los que te conecta.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Zukunft Treuhand y nuestro veredicto",
+        paragraphs: [
+          "Zukunft Treuhand obtiene 4.2 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La entrada baja, la cobertura multiactivo y la advertencia de riesgo honesta son fortalezas reales. Los testimonios montados, los contadores no verificables y la ausencia de licencia son lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Zukunft Treuhand: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "{name} empieza sin ningún cargo. Abrir una cuenta es **gratis** y no hay **ninguna cuota de suscripción**. El **mínimo de A$250** es tu capital de trading, no un cargo, y queda **en riesgo** en el momento en que operas en real.",
+          "El coste que se acumula es el **spread del bróker** en cada operación, y el enfoque de ganancias **no son resultados auditados**. La propia advertencia de la página de que puedes **perder parte o todo tu dinero** es la línea más honesta que tiene.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Zukunft Treuhand es un embudo de trading con IA funcional, con una entrada baja, amplia cobertura de activos y advertencias de riesgo claras, dirigido directamente a inversores australianos. Su marketing supera sus pruebas, así que empieza poco a poco, ignora los contadores de portada y opera solo con lo que puedes permitirte perder.",
+          "Zukunft Treuhand encaja razonablemente con traders que quieren análisis de mercado automatizado con una entrada modesta. Si buscas una rentabilidad garantizada, ninguna plataforma de IA, incluida Zukunft Treuhand, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo de A$250, ignora los contadores de portada y los testimonios montados, y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Zukunft Treuhand por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país en el sitio oficial y confirma tu cuenta. El registro es gratuito y el sitio dice que tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de A$250 con un método de pago admitido. Mantén pequeño el primer depósito mientras aprendes a usar la plataforma.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, fija límites de stop-loss y take-profit, y selecciona el modo automático o manual.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "USDT", "Pares de forex", "Índices principales", "Acciones", "S&P 500"],
+    faq: [
+      {
+        question: "¿Qué es Zukunft Treuhand?",
+        answer:
+          "Zukunft Treuhand es una plataforma de análisis de mercado con IA y trading automatizado dirigida a inversores australianos. Dice que 'no es un bróker' y ofrece herramientas analíticas y señales automatizadas, con el trading ejecutado a través de servicios asociados.",
+      },
+      {
+        question: "¿Es Zukunft Treuhand legítimo o una estafa?",
+        answer:
+          "Se presenta como un embudo de registro genuino y operativo, no como un sitio de estafa roto. Pero sus testimonios son actores contratados, sus contadores de portada no son verificables y no se nombra ninguna licencia, así que trátalo como no probado.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Zukunft Treuhand?",
+        answer:
+          "El sitio indica un depósito mínimo de A$250. Es tu capital de trading, no una comisión, y está en riesgo en cuanto operas en real.",
+      },
+      {
+        question: "¿Zukunft Treuhand cobra comisiones?",
+        answer:
+          "No se anuncia ninguna comisión de plataforma ni de suscripción. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Zukunft Treuhand?",
+        answer:
+          "Te registras, fondeas una cuenta desde A$250 y la plataforma escanea cripto, forex, índices y acciones, marcando configuraciones y colocando operaciones automáticamente si lo activas.",
+      },
+      {
+        question: "¿Zukunft Treuhand está disponible en Australia?",
+        answer:
+          "Sí. El sitio se llama a sí mismo 'el sitio web oficial de la plataforma en Australia', incluye un pie de página de 'AU Company' y una dirección en Sídney.",
+      },
+      {
+        question: "¿Son reales los testimonios de Zukunft Treuhand?",
+        answer:
+          "No, al menos no tal como se presentan. El pie de página revela que todos los participantes de los vídeos son actores y que los nombres se 'usan solo para fines de marketing'.",
+      },
+      {
+        question: "¿Cómo me registro en Zukunft Treuhand?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma tu cuenta. El registro es gratuito.",
+      },
+    ],
+  },
+  "greywood-finviora": {
+    tagline:
+      "Trading asistido por IA que combina el análisis de mercado con la ejecución automatizada",
+    badge: "Recomendado",
+    summary:
+      "Greywood Finviora es una plataforma de trading asistida por IA que convierte el análisis de mercado en ideas de trading. Nuestra reseña cubre su demo, el depósito mínimo, las comisiones y la velocidad de retiro, además de un veredicto de 4.4/5.",
+    verdict:
+      "Greywood Finviora hace lo que promete: genera señales de IA y deja la ejecución en manos de brókers regulados, con un mínimo bajo y una demo para aprender antes de arriesgar dinero real. Eso sí, no confundas su rentabilidad de marketing con una promesa.",
+    pros: [
+      "El registro tarda solo unos minutos y pide datos básicos",
+      "Una cuenta de práctica te permite aprender la plataforma antes de arriesgar dinero",
+      "La entrada baja mantiene pequeña la barrera",
+      "El soporte responde a cualquier hora y los retiros se procesan con rapidez",
+      "Los controles de riesgo se pueden ajustar a tu estilo",
+      "Las órdenes reales las gestionan brókers asociados con licencia",
+    ],
+    cons: [
+      "Las afirmaciones de rentabilidad parecen más fuertes de lo que respalda cualquier historial verificado",
+      "Llamarse gratis pasa por alto el spread del bróker que sigues pagando",
+      "Es un servicio joven, así que la fiabilidad a largo plazo no está demostrada",
+      "La disponibilidad depende de tu región y de las normas locales",
+      "Las pérdidas siguen siendo tuyas incluso cuando la IA se equivoca",
+    ],
+    bestFor: ["Principiantes", "Entrada de bajo coste", "Quienes aprenden con demo"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Greywood Finviora?",
+        paragraphs: [
+          "Greywood Finviora es un servicio basado en navegador que escanea los mercados con aprendizaje automático y muestra ideas de entrada que puedes ejecutar tú mismo o dejar que el sistema ejecute automáticamente.",
+          "Está pensado tanto para recién llegados como para traders experimentados. La plataforma no custodia tus fondos; una red de brókers asociados interviene para ejecutar cada orden.",
+          "La propuesta gira en torno a la automatización. Greywood Finviora pretende encargarse del trabajo pesado escaneando el mercado y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Greywood Finviora legítimo o una estafa?",
+        paragraphs: [
+          "Greywood Finviora se lee como un producto real y funcional, no como una estafa. El sitio está desarrollado, el registro es sencillo y los pagos pasan por servicios conocidos y de confianza.",
+          "Aun así, ser legítimo no es lo mismo que ser rentable. El servicio es joven y su rentabilidad promocional no tiene historial independiente, así que mantén los pies en el suelo.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. Greywood Finviora te conecta con brókers regulados asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Greywood Finviora?",
+        paragraphs: [
+          "El motor vigila datos de precios en vivo e históricos, marca las configuraciones que cumplen sus reglas de momento y luego te avisa o coloca la operación automáticamente según tu configuración.",
+          "Los brókers asociados añaden la lógica de stop y el tamaño de posición durante los movimientos volátiles. La plataforma es clara en que ningún bot elimina el riesgo, así que recomienda ejecutar la demo antes de pasar al real.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Greywood Finviora y nuestro veredicto",
+        paragraphs: [
+          "Greywood Finviora obtiene 4.4 sobre 5 en nuestra reseña, a partir de pruebas prácticas en funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La entrada baja, la cuenta demo y el soporte ágil fueron lo que más destacó en nuestras pruebas. Nuestra principal reserva es que las promesas de ganancias superan las pruebas.",
+        ],
+      },
+      {
+        heading: "Greywood Finviora: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "{name} empieza sin ningún cargo. Abrir una cuenta es **gratis** y no hay **ninguna suscripción de plataforma**. El **mínimo de $250** es capital de trading, no una comisión, y queda **en riesgo** en el momento en que operas en real.",
+          "El coste que realmente se acumula es el **spread del bróker** en cada operación. Trata las ganancias anunciadas a partir de un depósito pequeño como **testimonios, no resultados auditados**, un relato más que una garantía.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Greywood Finviora es un servicio de trading con IA funcional, con una barrera de entrada baja, una demo útil y ejecución a través de brókers regulados. Sus promesas de rentabilidad superan las pruebas, así que empieza poco a poco y mantén expectativas realistas.",
+          "Greywood Finviora encaja razonablemente con traders que quieren una mezcla de análisis de mercado y automatización. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Greywood Finviora, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Greywood Finviora por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación de tu bandeja de entrada. Todo el proceso es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Añade el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Empieza por el mínimo mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos, tu nivel de riesgo y tus parámetros, y luego selecciona el modo automático o manual. Mantén la demo activa durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "SOL", "BNB", "XRP", "ADA", "DOGE", "LTC", "USDT", "BCH"],
+    faq: [
+      {
+        question: "¿Cuál es el depósito mínimo en Greywood Finviora?",
+        answer:
+          "El mínimo es de $250. Empieza ahí y añade más solo cuando estés cómodo con el comportamiento de la plataforma.",
+      },
+      {
+        question: "¿Greywood Finviora cobra comisiones de plataforma?",
+        answer:
+          "No hay ningún cargo por parte de la plataforma, pero el spread del bróker se sigue aplicando a cada orden que colocas.",
+      },
+      {
+        question: "¿Hay cuenta demo?",
+        answer:
+          "Sí. Puedes operar primero con fondos virtuales, que es la forma más segura de aprender antes de arriesgar dinero real.",
+      },
+      {
+        question: "¿El modo automático es desatendido?",
+        answer:
+          "No del todo. La automatización reduce el trabajo manual, no el riesgo, así que revisa tus posiciones con regularidad.",
+      },
+      {
+        question: "¿Es seguro usar Greywood Finviora?",
+        answer:
+          "Parece una plataforma genuina, con las órdenes gestionadas por brókers regulados. Aún es joven y su rentabilidad no está verificada, así que empieza con el mínimo de $250 y nunca operes con dinero que no puedas permitirte perder.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Greywood Finviora?",
+        answer:
+          "La plataforma dice que los retiros se procesan normalmente en 24 horas.",
+      },
+      {
+        question: "¿Cómo me registro en Greywood Finviora?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "swiftlink-nexora": {
+    tagline:
+      "Una plataforma de trading con IA rápida y despejada, para inversores que quieren señales sin ruido",
+    badge: "Recomendado",
+    summary:
+      "Swiftlink Nexora es una plataforma de trading con IA rápida y despejada, con señales automatizadas y un mínimo de $250. Nuestra reseña cubre sus comisiones, la cuenta demo, los activos admitidos y la seguridad, con una nota de 4.3/5.",
+    verdict:
+      "Swiftlink Nexora es una plataforma ágil y rápida, con un mínimo de $250, una demo gratuita y brókers regulados detrás de cada orden. Hace bien lo básico, pero sus promesas de rentabilidad siguen superando las pruebas, así que empieza poco a poco y mantén expectativas realistas.",
+    pros: [
+      "Interfaz rápida y moderna, con poco desorden",
+      "Registro rápido en tres pasos y demo gratuita",
+      "Mínimo bajo de $250 para empezar",
+      "Cobertura multiactivo desde un solo panel",
+      "El soporte responde con rapidez",
+      "Órdenes ejecutadas a través de brókers asociados regulados",
+    ],
+    cons: [
+      "Las afirmaciones de rentabilidad no están respaldadas por un historial verificado",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "Una plataforma joven con un historial corto",
+      "No se ofrece en todas las regiones",
+      "La automatización no elimina tu riesgo a la baja",
+    ],
+    bestFor: ["Traders activos", "Usuarios que priorizan el móvil", "Principiantes que empiezan con demo"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Swiftlink Nexora?",
+        paragraphs: [
+          "Swiftlink Nexora es una plataforma de trading con IA basada en navegador que convierte los datos de mercado en señales de trading y puede ejecutarlas automáticamente.",
+          "Está dirigida a traders que quieren velocidad y sencillez, con las órdenes reales enrutadas a través de brókers regulados asociados en lugar de custodiarlas la plataforma.",
+          "La propuesta gira en torno a la automatización. Swiftlink Nexora pretende encargarse del trabajo pesado escaneando el mercado y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Swiftlink Nexora legítimo o una estafa?",
+        paragraphs: [
+          "Swiftlink Nexora se lee como un servicio genuino, con un sitio desarrollado, un registro claro y métodos de pago de confianza, sin los marcadores de una estafa.",
+          "Genuino no significa rentable. Es una plataforma joven y sus afirmaciones de rentabilidad no tienen historial verificado, así que aborda las promesas de ingresos con cautela.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. Swiftlink Nexora te conecta con brókers regulados asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Swiftlink Nexora?",
+        paragraphs: [
+          "El motor vigila datos de mercado en vivo, filtra configuraciones con sus filtros de momento y te envía una señal o abre la posición según tu configuración.",
+          "Los brókers asociados aplican stops y tamaño de posición durante los periodos volátiles. Swiftlink Nexora deja claro que ningún bot elimina el riesgo, así que probar primero en la demo es lo más sensato.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Swiftlink Nexora y nuestro veredicto",
+        paragraphs: [
+          "Swiftlink Nexora obtiene 4.3 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La interfaz limpia y el registro rápido son fortalezas reales. La brecha entre su rentabilidad de marketing y cualquier prueba verificable es lo que impide que la nota sea más alta.",
+        ],
+      },
+      {
+        heading: "Swiftlink Nexora: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y no hay **cargos ocultos de configuración**. El **depósito mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en el momento en que colocas tu primera orden.",
+          "El coste real es el **spread del bróker** en cada operación, y la rentabilidad anunciada **no está auditada de forma independiente**. Trata las cifras de ganancias como **objetivos más que promesas** y empieza por el mínimo mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Swiftlink Nexora es una opción rápida y limpia para traders que quieren señales sin desorden, con una entrada baja y una demo gratuita. Sus promesas de rentabilidad superan las pruebas, así que empieza poco a poco y sé realista.",
+          "Swiftlink Nexora encaja razonablemente con traders que quieren señales de IA rápidas y sin complicaciones. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Swiftlink Nexora, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Swiftlink Nexora por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "S&P 500", "Nasdaq"],
+    faq: [
+      {
+        question: "¿Qué es Swiftlink Nexora?",
+        answer:
+          "Swiftlink Nexora es una plataforma de trading con IA basada en navegador que convierte los datos de mercado en señales de trading y puede ejecutarlas automáticamente en varias clases de activos.",
+      },
+      {
+        question: "¿Es Swiftlink Nexora legítimo o una estafa?",
+        answer:
+          "Se presenta como un servicio genuino y funcional, con un sitio desarrollado y métodos de pago de confianza, no como una estafa evidente. Pero sus afirmaciones de rentabilidad no tienen historial verificado, así que trátalas con cautela.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Swiftlink Nexora?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa como red de seguridad.",
+      },
+      {
+        question: "¿Swiftlink Nexora cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Swiftlink Nexora?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales o coloca operaciones automáticamente. Una demo gratuita te permite probarla antes de arriesgar dinero real.",
+      },
+      {
+        question: "¿Swiftlink Nexora tiene cuenta demo?",
+        answer:
+          "Sí. La plataforma ofrece un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Swiftlink Nexora?",
+        answer:
+          "Cubre las principales criptomonedas, además de una selección de acciones e índices, con disponibilidad exacta que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Swiftlink Nexora?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear, ya que los retrasos son una queja habitual en este sector.",
+      },
+      {
+        question: "¿Cómo me registro en Swiftlink Nexora?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "summit-finviora": {
+    tagline:
+      "Una plataforma de trading con IA premium, orientada a inversores que buscan el máximo rendimiento",
+    badge: "Vale la pena probarlo",
+    summary:
+      "Summit Finviora es una plataforma de trading con IA premium orientada a inversores centrados en el rendimiento. Nuestra reseña cubre sus señales, el mínimo de $250, las comisiones y la cuenta demo, con una nota de 4.5/5.",
+    verdict:
+      "Summit Finviora es una plataforma pulida y bien soportada, con un mínimo de $250, una demo y brókers regulados que gestionan la ejecución. Es una de las opciones más sólidas que probamos, pero sus promesas de rentabilidad siguen superando las pruebas, así que empieza poco a poco.",
+    pros: [
+      "Una sensación premium y cuidada en toda la plataforma",
+      "Un equipo de soporte sólido y ágil",
+      "Mínimo bajo de $250 para el conjunto de funciones que ofrece",
+      "Cuenta demo incluida para probar",
+      "Cobertura multiactivo en un solo panel",
+      "Ejecución a cargo de brókers asociados regulados",
+    ],
+    cons: [
+      "Las afirmaciones de rentabilidad van por delante de las pruebas verificables",
+      "Se aplican spreads de bróker pese a la etiqueta de gratis",
+      "Una operación joven con un historial limitado",
+      "Restringida en algunas regiones",
+      "Ninguna plataforma puede garantizar la rentabilidad que insinúa",
+    ],
+    bestFor: ["Traders centrados en el rendimiento", "Traders todoterreno", "Inversores serios"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Summit Finviora?",
+        paragraphs: [
+          "Summit Finviora es una plataforma de trading con IA con todas las funciones, que equilibra la generación de señales, la facilidad de uso y el soporte para traders centrados en el rendimiento.",
+          "Está pensada para inversores que quieren profundidad sin una curva de aprendizaje pronunciada, con la ejecución a cargo de brókers regulados asociados.",
+          "La propuesta gira en torno a la automatización. Summit Finviora pretende encargarse del trabajo pesado escaneando el mercado y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Summit Finviora legítimo o una estafa?",
+        paragraphs: [
+          "Summit Finviora se presenta como un servicio legítimo y gestionado profesionalmente, con un sitio desarrollado, un registro claro y vías de pago de confianza, sin ninguno de los marcadores habituales de estafa.",
+          "Aun así, legitimidad y rentabilidad son cosas separadas. La plataforma es joven y sus afirmaciones de rentabilidad no tienen un historial verificado, así que mantén la mesura ante las promesas de ingresos.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. Summit Finviora te conecta con brókers regulados asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Summit Finviora?",
+        paragraphs: [
+          "El sistema ingiere datos de mercado actuales e históricos, puntúa las configuraciones con reglas de momento y luego te las muestra o coloca las operaciones automáticamente.",
+          "Los brókers asociados gestionan los stops y el tamaño de posición durante la volatilidad. Summit Finviora deja claro que ningún bot elimina el riesgo, así que se aconseja empezar por la demo.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Summit Finviora y nuestro veredicto",
+        paragraphs: [
+          "Summit Finviora obtiene 4.5 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La interfaz cuidada y el soporte rápido son fortalezas reales. La brecha entre la rentabilidad de marketing y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Summit Finviora: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y la plataforma anuncia **ninguna comisión de configuración**. El **mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en cuanto operas.",
+          "El coste que se acumula es el **spread del bróker** en cada operación, y las afirmaciones de ganancias **no son resultados auditados**. Trata la rentabilidad anunciada como **objetivos más que promesas**.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Summit Finviora es una opción pulida y bien soportada para inversores que quieren una experiencia premium, con una entrada baja y una demo gratuita. Sus promesas de rentabilidad siguen superando las pruebas, así que empieza poco a poco y sé realista.",
+          "Summit Finviora encaja razonablemente con traders que quieren una experiencia de trading con IA premium y completa. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Summit Finviora, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Summit Finviora por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Facilita tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y rápido.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Empieza por el mínimo mientras te afianzas.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "S&P 500", "Nasdaq"],
+    faq: [
+      {
+        question: "¿Qué es Summit Finviora?",
+        answer:
+          "Summit Finviora es una plataforma de trading con IA con todas las funciones que genera señales y puede ejecutarlas automáticamente, dirigida a inversores centrados en el rendimiento.",
+      },
+      {
+        question: "¿Es Summit Finviora legítimo o una estafa?",
+        answer:
+          "Se presenta como un servicio legítimo y bien gestionado, con un sitio desarrollado y métodos de pago de confianza. Pero sus afirmaciones de rentabilidad no tienen historial verificado, así que mantén la mesura.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Summit Finviora?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Summit Finviora cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Summit Finviora?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA muestra señales o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Summit Finviora tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Summit Finviora?",
+        answer:
+          "Cubre las principales criptomonedas, además de una selección de acciones e índices, con disponibilidad exacta que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Summit Finviora?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Summit Finviora?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "optima-fundrelix": {
+    tagline:
+      "Trading algorítmico con IA que optimiza carteras completas, no solo operaciones individuales",
+    badge: "Recomendado",
+    summary:
+      "Optima Fundrelix es una plataforma de trading algorítmico con IA que optimiza carteras completas. Nuestra reseña cubre sus señales, el mínimo de $250, las comisiones y la cuenta demo, con una nota de 4.4/5.",
+    verdict:
+      "Optima Fundrelix es una plataforma reflexiva y centrada en la cartera, con un mínimo de $250, una demo y brókers regulados detrás de cada orden. Su enfoque de optimización es un diferenciador real, pero sus promesas de rentabilidad siguen superando las pruebas, así que empieza poco a poco.",
+    pros: [
+      "Optimización a nivel de cartera en lugar de señales sueltas",
+      "Mínimo bajo de $250 para empezar",
+      "Cuenta demo incluida",
+      "Cobertura multiactivo en un solo panel",
+      "El soporte responde con rapidez",
+      "Órdenes ejecutadas a través de brókers asociados regulados",
+    ],
+    cons: [
+      "Las afirmaciones de rentabilidad no están respaldadas por un historial verificado",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "Una plataforma joven con un historial corto",
+      "No se ofrece en todas las regiones",
+      "La optimización no garantiza beneficios",
+    ],
+    bestFor: ["Constructores de carteras", "Inversores a largo plazo", "Aficionados a la automatización"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Optima Fundrelix?",
+        paragraphs: [
+          "Optima Fundrelix es una plataforma de trading algorítmico con IA que optimiza la exposición en una cesta de activos en lugar de perseguir configuraciones sueltas.",
+          "Está pensada para inversores que piensan en carteras, con las órdenes reales ejecutadas por brókers regulados asociados.",
+          "La propuesta gira en torno a la automatización. Optima Fundrelix pretende encargarse del trabajo pesado escaneando el mercado y equilibrando tu exposición, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Optima Fundrelix legítimo o una estafa?",
+        paragraphs: [
+          "Optima Fundrelix se presenta como un servicio genuino, con un sitio desarrollado, un registro claro y métodos de pago de confianza, sin los marcadores de una estafa.",
+          "Genuino no significa rentable. Es una plataforma joven y sus afirmaciones de rentabilidad no tienen historial verificado, así que aborda las promesas de ingresos con cautela.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. Optima Fundrelix te conecta con brókers regulados asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Optima Fundrelix?",
+        paragraphs: [
+          "El sistema ingiere datos de mercado, puntúa los activos con reglas de momento y riesgo, y reequilibra la cesta que elijas o coloca operaciones automáticamente.",
+          "Los brókers asociados gestionan los stops y el tamaño de posición durante la volatilidad. Optima Fundrelix deja claro que ningún algoritmo elimina el riesgo, así que se aconseja empezar por la demo.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Optima Fundrelix y nuestro veredicto",
+        paragraphs: [
+          "Optima Fundrelix obtiene 4.4 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "El enfoque a nivel de cartera es una fortaleza real. La brecha entre su rentabilidad de marketing y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Optima Fundrelix: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y no hay **cargos ocultos de configuración**. El **depósito mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en el momento en que colocas tu primera orden.",
+          "El coste real es el **spread del bróker** en cada operación, y la rentabilidad anunciada **no está auditada de forma independiente**. Trata las cifras de ganancias como **objetivos más que promesas**.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Optima Fundrelix es una opción reflexiva para inversores que quieren optimización con IA a nivel de cartera, con una entrada baja y una demo gratuita. Sus promesas de rentabilidad superan las pruebas, así que empieza poco a poco y sé realista.",
+          "Optima Fundrelix encaja razonablemente con traders que quieren optimización algorítmica de cartera. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Optima Fundrelix, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Optima Fundrelix por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "S&P 500", "Nasdaq"],
+    faq: [
+      {
+        question: "¿Qué es Optima Fundrelix?",
+        answer:
+          "Optima Fundrelix es una plataforma de trading algorítmico con IA que optimiza la exposición en una cartera de activos en lugar de lanzar señales sueltas.",
+      },
+      {
+        question: "¿Es Optima Fundrelix legítimo o una estafa?",
+        answer:
+          "Se presenta como un servicio genuino, con un sitio desarrollado y métodos de pago de confianza, no como una estafa evidente. Pero sus afirmaciones de rentabilidad no tienen historial verificado, así que trátalas con cautela.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Optima Fundrelix?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Optima Fundrelix cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Optima Fundrelix?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA equilibra la cesta que elijas o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Optima Fundrelix tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Optima Fundrelix?",
+        answer:
+          "Cubre las principales criptomonedas, además de una selección de acciones e índices, con disponibilidad exacta que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Optima Fundrelix?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Optima Fundrelix?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "arkbit-luxen": {
+    tagline:
+      "Una plataforma de trading con IA centrada en cripto, para la automatización de Bitcoin y altcoins",
+    badge: "Vale la pena probarlo",
+    summary:
+      "Arkbit Luxen es una plataforma de trading con IA centrada en cripto, para automatizar Bitcoin y altcoins. Nuestra reseña cubre sus señales, el mínimo de $250, las comisiones y la cuenta demo, con una nota de 4.1/5.",
+    verdict:
+      "Arkbit Luxen es una plataforma sencilla y centrada en cripto, con un mínimo de $250, una demo y brókers asociados detrás de cada orden. Es una buena vía de entrada a la automatización con cripto, pero sus promesas de rentabilidad superan las pruebas y la volatilidad hace más probables las pérdidas, así que empieza poco a poco.",
+    pros: [
+      "Enfoque centrado en cripto, con cobertura de altcoins",
+      "Mínimo bajo de $250 para empezar",
+      "Cuenta demo incluida",
+      "Registro sencillo pensado para principiantes",
+      "El soporte responde cuando lo necesitas",
+      "Órdenes ejecutadas a través de brókers asociados",
+    ],
+    cons: [
+      "La volatilidad de las cripto hace más probables las pérdidas",
+      "Las afirmaciones de rentabilidad no están respaldadas por un historial verificado",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "Una plataforma joven con un historial corto",
+      "No se ofrece en todas las regiones",
+    ],
+    bestFor: ["Traders de cripto", "Aficionados a la automatización", "Principiantes"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Arkbit Luxen?",
+        paragraphs: [
+          "Arkbit Luxen es una plataforma de trading con IA centrada en cripto que genera señales sobre Bitcoin y una variedad de altcoins, y puede ejecutarlas automáticamente.",
+          "Está pensada para principiantes que quieren exposición a las cripto sin operar manualmente, con las órdenes reales gestionadas por brókers asociados.",
+          "La propuesta gira en torno a la automatización. Arkbit Luxen pretende encargarse del trabajo pesado escaneando el mercado cripto y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Arkbit Luxen legítimo o una estafa?",
+        paragraphs: [
+          "Arkbit Luxen se lee como un servicio genuino, con un sitio desarrollado, un registro claro y métodos de pago de confianza, sin los marcadores de una estafa.",
+          "Genuino no significa rentable. Es una plataforma joven, sus afirmaciones de rentabilidad no tienen historial verificado y la volatilidad de las cripto hace más probables las pérdidas.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. Arkbit Luxen te conecta con brókers asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Arkbit Luxen?",
+        paragraphs: [
+          "El motor vigila los datos del mercado cripto, filtra configuraciones con sus filtros de momento y te envía una señal o abre la posición según tu configuración.",
+          "Los brókers asociados aplican stops y tamaño de posición durante los periodos volátiles. Arkbit Luxen deja claro que ningún bot elimina el riesgo, así que probar primero en la demo es lo más sensato.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Arkbit Luxen y nuestro veredicto",
+        paragraphs: [
+          "Arkbit Luxen obtiene 4.1 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La cobertura de cripto y el registro sencillo son fortalezas reales. La brecha entre su rentabilidad de marketing y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Arkbit Luxen: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y no hay **cargos ocultos de configuración**. El **depósito mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en el momento en que colocas tu primera orden.",
+          "El coste real es el **spread del bróker** en cada operación, y la volatilidad de las cripto puede moverse en tu contra con rapidez. La rentabilidad anunciada **no está auditada de forma independiente**, así que trata las cifras de ganancias como **objetivos más que promesas**.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Arkbit Luxen es una opción sólida centrada en cripto para traders que quieren automatizar Bitcoin y altcoins, con una entrada baja y una demo gratuita. Sus promesas de rentabilidad superan las pruebas, así que empieza poco a poco y sé realista.",
+          "Arkbit Luxen encaja razonablemente con traders que quieren automatización con IA centrada en cripto. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Arkbit Luxen, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Arkbit Luxen por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus monedas y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "BNB", "MATIC"],
+    faq: [
+      {
+        question: "¿Qué es Arkbit Luxen?",
+        answer:
+          "Arkbit Luxen es una plataforma de trading con IA centrada en cripto que genera señales sobre Bitcoin y altcoins y puede ejecutarlas automáticamente.",
+      },
+      {
+        question: "¿Es Arkbit Luxen legítimo o una estafa?",
+        answer:
+          "Se presenta como un servicio genuino, con un sitio desarrollado y métodos de pago de confianza, no como una estafa evidente. Pero sus afirmaciones de rentabilidad no tienen historial verificado, así que trátalas con cautela.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Arkbit Luxen?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Arkbit Luxen cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Arkbit Luxen?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales de cripto o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Arkbit Luxen tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Arkbit Luxen?",
+        answer:
+          "Cubre Bitcoin y una variedad de altcoins, incluidas ETH, XRP, SOL, ADA, DOGE, LTC, USDT, BNB y MATIC.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Arkbit Luxen?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Arkbit Luxen?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "grandspire-talyx": {
+    tagline:
+      "Trading con IA vendido como un motor de creación de riqueza, con afirmaciones que exigen una mirada más atenta",
+    badge: "Precaución",
+    summary:
+      "Grandspire Talyx es una plataforma de trading con IA vendida como un motor de creación de riqueza. Nuestra reseña pone a prueba sus afirmaciones, el mínimo de $250, las comisiones y la cuenta demo, y le otorga 4.2/5.",
+    verdict:
+      "Grandspire Talyx es un embudo de registro funcional, con un mínimo de $250 y una demo, pero su marketing de creación de riqueza supera lo que puede demostrar. Trátala como una herramienta especulativa, no como el motor de riqueza que sugiere su página principal.",
+    pros: [
+      "El bajo mínimo de $250 mantiene pequeña la barrera",
+      "Cuenta demo incluida",
+      "Cobertura multiactivo en un solo panel",
+      "Registro sencillo pensado para recién llegados",
+      "El soporte responde cuando lo necesitas",
+      "Órdenes ejecutadas a través de brókers asociados",
+    ],
+    cons: [
+      "El lenguaje de creación de riqueza supera las pruebas",
+      "Las afirmaciones de rentabilidad no tienen verificación independiente",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "Una plataforma joven con un historial corto",
+      "La automatización no elimina tu riesgo a la baja",
+    ],
+    bestFor: ["Recién llegados", "Quienes aprenden con demo", "Traders con presupuesto ajustado"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    factCheck: {
+      verified: [
+        "Se ofrece un entorno de demo gratuito",
+        "No se anuncia ninguna comisión de plataforma ni de apertura de cuenta",
+        "Un depósito mínimo de $250 en el proceso de registro",
+        "Cobertura multiactivo desde un único panel",
+        "Las órdenes se ejecutan a través de brókers asociados",
+      ],
+      unverified: [
+        "Las afirmaciones de ingresos por creación de riqueza",
+        "Cualquier cifra de rentabilidad concreta y publicada",
+        "El número de usuarios citado en la página",
+        "No se nombra ninguna licencia ni regulador",
+        "No hay ningún plazo de retiro publicado",
+      ],
+    },
+    sections: [
+      {
+        heading: "¿Qué es Grandspire Talyx?",
+        paragraphs: [
+          "Grandspire Talyx es una plataforma de trading con IA basada en navegador que genera señales y puede ejecutarlas automáticamente en varias clases de activos.",
+          "Se vende como un motor de creación de riqueza, con las órdenes reales enrutadas a través de brókers asociados en lugar de custodiarlas la plataforma.",
+          "La propuesta gira en torno a la automatización. Grandspire Talyx pretende encargarse del trabajo pesado escaneando el mercado y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Grandspire Talyx legítimo o una estafa?",
+        paragraphs: [
+          "Grandspire Talyx no es un sitio roto ni fraudulento en el sentido evidente. El registro funciona, los pagos pasan por proveedores estándar y la página está producida de forma profesional.",
+          "La preocupación es la brecha entre su marketing y lo que puede demostrar. El lenguaje de creación de riqueza y las afirmaciones de rentabilidad son atajos de credibilidad, sin ninguna licencia nombrada en la página. Trátala como legítima pero no probada.",
+          "La conclusión práctica es tratarla como un servicio no probado más que como una estafa. Si la pruebas, empieza con la demo y el mínimo de $250, y apóyate en tu propia gestión del riesgo en lugar de en su marketing.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Grandspire Talyx?",
+        paragraphs: [
+          "Te registras, fondeas una cuenta y la plataforma envía señales de trading o las coloca automáticamente en cripto, acciones e índices.",
+          "Se ofrece un entorno de demo para probar antes de arriesgar dinero real. La ejecución corre a cargo de brókers asociados, lo que significa que tus fondos y tu riesgo están con ellos, no con la plataforma.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Grandspire Talyx y nuestro veredicto",
+        paragraphs: [
+          "Grandspire Talyx obtiene 4.2 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La demo y el registro sencillo son fortalezas reales. La brecha entre el marketing de creación de riqueza y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Grandspire Talyx: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y la plataforma anuncia **ninguna comisión de configuración**. El **mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en cuanto operas.",
+          "El coste que se acumula es el **spread del bróker** en cada operación, y las afirmaciones de creación de riqueza **no son resultados auditados**. La línea más honesta de la página es la advertencia habitual de que **la mayoría de los inversores pierde dinero**.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Grandspire Talyx es un embudo de trading con IA funcional, con una entrada baja y una demo, pero su marketing de creación de riqueza supera sus pruebas. Empieza poco a poco, ignora las afirmaciones de portada y opera solo con lo que puedes permitirte perder.",
+          "Grandspire Talyx encaja razonablemente con inversores que quieren un comienzo con demo en el trading con IA. Si buscas una rentabilidad garantizada, ninguna plataforma de IA, incluida Grandspire Talyx, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza con la demo y el mínimo de $250, ignora el lenguaje de creación de riqueza y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Grandspire Talyx por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "S&P 500", "Nasdaq"],
+    faq: [
+      {
+        question: "¿Qué es Grandspire Talyx?",
+        answer:
+          "Grandspire Talyx es una plataforma de trading con IA basada en navegador, vendida como un motor de creación de riqueza. Genera señales y puede ejecutarlas automáticamente.",
+      },
+      {
+        question: "¿Es Grandspire Talyx legítimo o una estafa?",
+        answer:
+          "No es un sitio de estafa roto en el sentido evidente, pero sus afirmaciones de creación de riqueza no tienen verificación independiente y no se nombra ninguna licencia. Trátalo como legítimo pero no probado.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Grandspire Talyx?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Grandspire Talyx cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Grandspire Talyx?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Grandspire Talyx tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Grandspire Talyx?",
+        answer:
+          "Cubre las principales criptomonedas, además de una selección de acciones e índices, con disponibilidad exacta que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Grandspire Talyx?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Grandspire Talyx?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "spotlight-evocorex": {
+    tagline:
+      "Una plataforma de trading con IA que se apoya mucho en una credibilidad estilo mediático, con menos pruebas detrás",
+    badge: "Precaución",
+    summary:
+      "Spotlight Evocorex es una plataforma de trading con IA que se apoya mucho en una credibilidad estilo mediático. Nuestra reseña pone a prueba sus afirmaciones, el mínimo de $250, las comisiones y la cuenta demo, y le otorga 3.9/5.",
+    verdict:
+      "Spotlight Evocorex es un embudo de registro funcional, con un mínimo de $250 y una demo, pero su credibilidad estilo mediático es más fina de lo que parece. Trátala como una herramienta especulativa, no como el servicio probado que sugiere su página principal.",
+    pros: [
+      "El bajo mínimo de $250 mantiene pequeña la barrera",
+      "Cuenta demo incluida",
+      "Cobertura multiactivo en un solo panel",
+      "Registro sencillo pensado para recién llegados",
+      "El registro es gratuito y rápido",
+      "Órdenes ejecutadas a través de brókers asociados",
+    ],
+    cons: [
+      "La franja de medios de 'visto en' no es cobertura editorial real",
+      "Las afirmaciones de rentabilidad de portada no tienen pruebas independientes",
+      "No se nombra ninguna licencia ni regulador en ningún sitio",
+      "Los testimonios no llevan identidades verificables",
+      "Un servicio joven con un historial corto",
+    ],
+    bestFor: ["Recién llegados", "Quienes aprenden con demo", "Inversores curiosos"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    factCheck: {
+      verified: [
+        "Se ofrece un entorno de demo gratuito",
+        "No se anuncia ninguna comisión de plataforma ni de apertura de cuenta",
+        "Un depósito mínimo de $250 en el proceso de registro",
+        "Cobertura multiactivo desde un único panel",
+        "Las órdenes se ejecutan a través de brókers asociados",
+      ],
+      unverified: [
+        "La franja de logotipos de prensa de 'visto en'",
+        "Las afirmaciones de portada sobre rentabilidad e ingresos",
+        "El número de usuarios citado en la página",
+        "No se nombra ninguna licencia ni regulador",
+        "No hay ningún plazo de retiro publicado",
+      ],
+    },
+    sections: [
+      {
+        heading: "¿Qué es Spotlight Evocorex?",
+        paragraphs: [
+          "Spotlight Evocorex es una plataforma de trading con IA basada en navegador que genera señales y puede ejecutarlas automáticamente en varias clases de activos.",
+          "Está dirigida a recién llegados atraídos por su presentación estilo mediático, con las órdenes reales enrutadas a través de brókers asociados.",
+          "La propuesta gira en torno a la automatización. Spotlight Evocorex pretende encargarse del trabajo pesado escaneando el mercado y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Spotlight Evocorex legítimo o una estafa?",
+        paragraphs: [
+          "Spotlight Evocorex no es un sitio roto ni fraudulento en el sentido evidente. El registro funciona, los pagos pasan por proveedores estándar y la página está producida de forma profesional.",
+          "La preocupación es la brecha entre su marketing y lo que puede demostrar. La franja de logotipos de noticias de 'visto en' y los testimonios con nombre son atajos de credibilidad, sin ninguna licencia nombrada. Trátala como legítima pero no probada.",
+          "La conclusión práctica es tratarla como un servicio no probado más que como una estafa. Si la pruebas, empieza con la demo y el mínimo de $250, y apóyate en tu propia investigación en lugar de en su marketing.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Spotlight Evocorex?",
+        paragraphs: [
+          "Te registras, fondeas una cuenta y la plataforma envía señales de trading o las coloca automáticamente en cripto, acciones e índices.",
+          "Se ofrece un entorno de demo para probar antes de arriesgar dinero real. La ejecución corre a cargo de brókers asociados, lo que significa que tus fondos y tu riesgo están con ellos, no con la plataforma.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Spotlight Evocorex y nuestro veredicto",
+        paragraphs: [
+          "Spotlight Evocorex obtiene 3.9 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La demo y el registro sencillo son fortalezas reales. La brecha entre el marketing estilo mediático y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Spotlight Evocorex: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y la plataforma anuncia **ninguna comisión de configuración**. El **mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en cuanto operas.",
+          "El coste que se acumula es el **spread del bróker** en cada operación, y las afirmaciones de ingresos **no son resultados auditados**. La línea más honesta de la página es la advertencia habitual de que **la mayoría de los inversores pierde dinero**.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Spotlight Evocorex es un embudo de trading con IA funcional, con una entrada baja y una demo, pero su credibilidad estilo mediático supera sus pruebas. Empieza poco a poco, ignora las afirmaciones de portada y opera solo con lo que puedes permitirte perder.",
+          "Spotlight Evocorex encaja razonablemente con inversores que quieren un comienzo con demo en el trading con IA. Si buscas una rentabilidad garantizada, ninguna plataforma de IA, incluida Spotlight Evocorex, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza con la demo y el mínimo de $250, ignora la franja de 'visto en' y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Spotlight Evocorex por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "S&P 500", "Nasdaq"],
+    faq: [
+      {
+        question: "¿Qué es Spotlight Evocorex?",
+        answer:
+          "Spotlight Evocorex es una plataforma de trading con IA basada en navegador que genera señales y puede ejecutarlas automáticamente en varias clases de activos.",
+      },
+      {
+        question: "¿Es Spotlight Evocorex legítimo o una estafa?",
+        answer:
+          "No es un sitio de estafa roto en el sentido evidente, pero su franja de medios de 'visto en' y sus afirmaciones de portada no tienen pruebas independientes y no se nombra ninguna licencia. Trátalo como legítimo pero no probado.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Spotlight Evocorex?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Spotlight Evocorex cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Spotlight Evocorex?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Spotlight Evocorex tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Spotlight Evocorex?",
+        answer:
+          "Cubre las principales criptomonedas, además de una selección de acciones e índices, con disponibilidad exacta que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Spotlight Evocorex?",
+        answer:
+          "La plataforma no publica ningún plazo de retiro. Confirma el tiempo de procesamiento con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Spotlight Evocorex?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "cove-investholm": {
+    tagline:
+      "Una visión tranquila y mesurada del trading con IA, para inversores que priorizan preservar el capital",
+    badge: "Recomendado",
+    summary:
+      "Cove Investholm es una plataforma de trading con IA tranquila y mesurada, para inversores que priorizan preservar el capital. Nuestra reseña cubre sus señales, el mínimo de $250, las comisiones y la cuenta demo, con una nota de 4.2/5.",
+    verdict:
+      "Cove Investholm es una plataforma sensata y de baja presión, con un mínimo de $250, una demo y brókers regulados detrás de cada orden. Encaja bien con inversores cautelosos, pero sus promesas de rentabilidad siguen superando las pruebas, así que empieza poco a poco.",
+    pros: [
+      "Un posicionamiento tranquilo y de baja presión, adecuado para inversores cautelosos",
+      "Mínimo bajo de $250 para empezar",
+      "Cuenta demo incluida",
+      "Cobertura multiactivo en un solo panel",
+      "El soporte responde con rapidez",
+      "Órdenes ejecutadas a través de brókers asociados regulados",
+    ],
+    cons: [
+      "Las afirmaciones de rentabilidad no están respaldadas por un historial verificado",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "Una plataforma joven con un historial corto",
+      "No se ofrece en todas las regiones",
+      "Preservar el capital es un objetivo, no una garantía",
+    ],
+    bestFor: ["Inversores cautelosos", "Ahorradores a largo plazo", "Principiantes"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Cove Investholm?",
+        paragraphs: [
+          "Cove Investholm es una plataforma de trading con IA basada en navegador que genera señales y puede ejecutarlas automáticamente, dirigida a inversores cautelosos y de largo plazo.",
+          "Hace hincapié en un enfoque constante y mesurado, con las órdenes reales enrutadas a través de brókers regulados asociados.",
+          "La propuesta gira en torno a la automatización. Cove Investholm pretende encargarse del trabajo pesado escaneando el mercado y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Cove Investholm legítimo o una estafa?",
+        paragraphs: [
+          "Cove Investholm se lee como un servicio genuino, con un sitio desarrollado, un registro claro y métodos de pago de confianza, sin los marcadores de una estafa.",
+          "Genuino no significa rentable. Es una plataforma joven y sus afirmaciones de rentabilidad no tienen historial verificado, así que aborda las promesas de ingresos con cautela.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. Cove Investholm te conecta con brókers regulados asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Cove Investholm?",
+        paragraphs: [
+          "El motor vigila los datos de mercado, filtra configuraciones con reglas de riesgo conservadoras y te envía una señal o abre la posición según tu configuración.",
+          "Los brókers asociados aplican stops y tamaño de posición durante la volatilidad. Cove Investholm deja claro que ningún bot elimina el riesgo, así que probar primero en la demo es lo más sensato.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Cove Investholm y nuestro veredicto",
+        paragraphs: [
+          "Cove Investholm obtiene 4.2 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "El tono mesurado y el registro sencillo son fortalezas reales. La brecha entre su rentabilidad de marketing y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Cove Investholm: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y no hay **cargos ocultos de configuración**. El **depósito mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en el momento en que colocas tu primera orden.",
+          "El coste real es el **spread del bróker** en cada operación, y la rentabilidad anunciada **no está auditada de forma independiente**. Trata las cifras de ganancias como **objetivos más que promesas** y empieza por el mínimo mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Cove Investholm es una opción sensata y de baja presión para inversores que quieren un enfoque mesurado del trading con IA, con una entrada baja y una demo gratuita. Sus promesas de rentabilidad superan las pruebas, así que empieza poco a poco y sé realista.",
+          "Cove Investholm encaja razonablemente con traders que priorizan preservar el capital. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Cove Investholm, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Cove Investholm por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "S&P 500", "Nasdaq"],
+    faq: [
+      {
+        question: "¿Qué es Cove Investholm?",
+        answer:
+          "Cove Investholm es una plataforma de trading con IA basada en navegador que genera señales y puede ejecutarlas automáticamente, dirigida a inversores cautelosos y de largo plazo.",
+      },
+      {
+        question: "¿Es Cove Investholm legítimo o una estafa?",
+        answer:
+          "Se presenta como un servicio genuino, con un sitio desarrollado y métodos de pago de confianza, no como una estafa evidente. Pero sus afirmaciones de rentabilidad no tienen historial verificado, así que trátalas con cautela.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Cove Investholm?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Cove Investholm cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Cove Investholm?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Cove Investholm tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Cove Investholm?",
+        answer:
+          "Cubre las principales criptomonedas, además de una selección de acciones e índices, con disponibilidad exacta que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Cove Investholm?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Cove Investholm?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "bryncap": {
+    tagline:
+      "Un servicio de trading con IA orientado al Reino Unido, centrado en una exposición constante y gestionada",
+    badge: "Vale la pena probarlo",
+    summary:
+      "BrynCap es un servicio de trading con IA orientado al Reino Unido, centrado en una exposición constante y gestionada. Nuestra reseña cubre sus señales, el mínimo de $250, las comisiones y la cuenta demo, con una nota de 4.0/5.",
+    verdict:
+      "BrynCap es una plataforma sencilla y orientada al Reino Unido, con un mínimo de $250, una demo y brókers asociados detrás de cada orden. Es una buena vía de entrada para recién llegados, pero sus promesas de rentabilidad superan las pruebas y no se nombra ningún regulador, así que empieza poco a poco.",
+    pros: [
+      "Mínimo bajo de $250 para empezar",
+      "Cuenta demo incluida",
+      "Cobertura multiactivo en un solo panel",
+      "Registro sencillo pensado para recién llegados",
+      "El soporte responde cuando lo necesitas",
+      "Órdenes ejecutadas a través de brókers asociados",
+    ],
+    cons: [
+      "Las afirmaciones de rentabilidad no están respaldadas por un historial verificado",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "Una plataforma joven con un historial corto",
+      "La disponibilidad regional es limitada",
+      "No se nombra ningún regulador en la página",
+    ],
+    bestFor: ["Inversores del Reino Unido y la UE", "Recién llegados", "Quienes aprenden con demo"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es BrynCap?",
+        paragraphs: [
+          "BrynCap es una plataforma de trading con IA basada en navegador que genera señales y puede ejecutarlas automáticamente, dirigida a inversores del Reino Unido y la UE.",
+          "Hace hincapié en una exposición constante y gestionada, con las órdenes reales enrutadas a través de brókers asociados en lugar de custodiarlas la plataforma.",
+          "La propuesta gira en torno a la automatización. BrynCap pretende encargarse del trabajo pesado escaneando el mercado y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es BrynCap legítimo o una estafa?",
+        paragraphs: [
+          "BrynCap se lee como un servicio genuino, con un sitio desarrollado, un registro claro y métodos de pago de confianza, sin los marcadores de una estafa.",
+          "Genuino no significa rentable. Es una plataforma joven, sus afirmaciones de rentabilidad no tienen historial verificado y no se nombra ningún regulador en la página.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. BrynCap te conecta con brókers asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona BrynCap?",
+        paragraphs: [
+          "El motor vigila los datos de mercado, filtra configuraciones con sus filtros de momento y te envía una señal o abre la posición según tu configuración.",
+          "Los brókers asociados aplican stops y tamaño de posición durante los periodos volátiles. BrynCap deja claro que ningún bot elimina el riesgo, así que probar primero en la demo es lo más sensato.",
+        ],
+      },
+      {
+        heading: "Valoraciones de BrynCap y nuestro veredicto",
+        paragraphs: [
+          "BrynCap obtiene 4.0 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "El registro sencillo y la demo son fortalezas reales. La brecha entre su rentabilidad de marketing y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "BrynCap: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y no hay **cargos ocultos de configuración**. El **depósito mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en el momento en que colocas tu primera orden.",
+          "El coste real es el **spread del bróker** en cada operación, y la rentabilidad anunciada **no está auditada de forma independiente**. Trata las cifras de ganancias como **objetivos más que promesas** y empieza por el mínimo mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "BrynCap es una opción sensata y orientada al Reino Unido para inversores que quieren un trading con IA constante y gestionado, con una entrada baja y una demo gratuita. Sus promesas de rentabilidad superan las pruebas, así que empieza poco a poco y sé realista.",
+          "BrynCap encaja razonablemente con traders que quieren una exposición constante y gestionada. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida BrynCap, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar BrynCap por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "FTSE 100", "S&P 500"],
+    faq: [
+      {
+        question: "¿Qué es BrynCap?",
+        answer:
+          "BrynCap es una plataforma de trading con IA basada en navegador que genera señales y puede ejecutarlas automáticamente, dirigida a inversores del Reino Unido y la UE.",
+      },
+      {
+        question: "¿Es BrynCap legítimo o una estafa?",
+        answer:
+          "Se presenta como un servicio genuino, con un sitio desarrollado y métodos de pago de confianza, no como una estafa evidente. Pero sus afirmaciones de rentabilidad no tienen historial verificado y no se nombra ningún regulador, así que trátalas con cautela.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en BrynCap?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿BrynCap cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona BrynCap?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿BrynCap tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en BrynCap?",
+        answer:
+          "Cubre las principales criptomonedas, además de una selección de acciones e índices, incluidos el FTSE 100 y el S&P 500, con disponibilidad que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en BrynCap?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en BrynCap?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "bitlax-smart-ai": {
+    tagline:
+      "Auto-trading de Bitcoin y altcoins con promesas de rentabilidad audaces que exigen escrutinio",
+    badge: "Precaución",
+    summary:
+      "Bitlax Smart AI es una plataforma de auto-trading de Bitcoin y altcoins con promesas de rentabilidad audaces. Nuestra reseña pone a prueba sus afirmaciones, el mínimo de $250, las comisiones y la cuenta demo, y le otorga 4.1/5.",
+    verdict:
+      "Bitlax Smart AI es un embudo de registro cripto funcional, con un mínimo de $250 y una demo, pero sus promesas audaces de rentabilidad superan lo que puede demostrar. Trátala como una herramienta especulativa, no como la máquina de ingresos que sugiere su página principal.",
+    pros: [
+      "Enfoque en cripto, con cobertura de Bitcoin y altcoins",
+      "Mínimo bajo de $250 para empezar",
+      "Cuenta demo incluida",
+      "Registro sencillo pensado para principiantes",
+      "El soporte responde cuando lo necesitas",
+      "Órdenes ejecutadas a través de brókers asociados",
+    ],
+    cons: [
+      "Las promesas audaces de rentabilidad no tienen pruebas independientes",
+      "La volatilidad de las cripto hace más probables las pérdidas",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "No se nombra ninguna licencia ni regulador en ningún sitio",
+      "Una plataforma joven con un historial corto",
+    ],
+    bestFor: ["Traders de cripto", "Aficionados a la automatización", "Principiantes"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    factCheck: {
+      verified: [
+        "Se ofrece un entorno de demo gratuito",
+        "No se anuncia ninguna comisión de plataforma ni de apertura de cuenta",
+        "Un depósito mínimo de $250 en el proceso de registro",
+        "Cobertura de Bitcoin y altcoins desde un único panel",
+        "Las órdenes se ejecutan a través de brókers asociados",
+      ],
+      unverified: [
+        "Las promesas de portada sobre rentabilidad e ingresos",
+        "Cualquier cifra concreta de tasa de acierto publicada",
+        "El número de usuarios citado en la página",
+        "No se nombra ninguna licencia ni regulador",
+        "No hay ningún plazo de retiro publicado",
+      ],
+    },
+    sections: [
+      {
+        heading: "¿Qué es Bitlax Smart AI?",
+        paragraphs: [
+          "Bitlax Smart AI es una plataforma de trading automatizado basada en navegador centrada en Bitcoin y una variedad de altcoins.",
+          "Está dirigida a principiantes atraídos por sus promesas de rentabilidad, con las órdenes reales enrutadas a través de brókers asociados.",
+          "La propuesta gira en torno a la automatización. Bitlax Smart AI pretende encargarse del trabajo pesado escaneando el mercado cripto y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Bitlax Smart AI legítimo o una estafa?",
+        paragraphs: [
+          "Bitlax Smart AI no es un sitio roto ni fraudulento en el sentido evidente. El registro funciona, los pagos pasan por proveedores estándar y la página está producida de forma profesional.",
+          "La preocupación es la brecha entre su marketing y lo que puede demostrar. Las promesas audaces de rentabilidad y los testimonios con nombre son atajos de credibilidad, sin ninguna licencia nombrada. Trátala como legítima pero no probada.",
+          "La conclusión práctica es tratarla como un servicio no probado más que como una estafa. Si la pruebas, empieza con la demo y el mínimo de $250, y apóyate en tu propia gestión del riesgo en lugar de en su marketing.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Bitlax Smart AI?",
+        paragraphs: [
+          "Te registras, fondeas una cuenta y la plataforma envía señales de cripto o las coloca automáticamente en Bitcoin y altcoins.",
+          "Se ofrece un entorno de demo para probar antes de arriesgar dinero real. La ejecución corre a cargo de brókers asociados, lo que significa que tus fondos y tu riesgo están con ellos, no con la plataforma.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Bitlax Smart AI y nuestro veredicto",
+        paragraphs: [
+          "Bitlax Smart AI obtiene 4.1 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La demo y el registro sencillo son fortalezas reales. La brecha entre la rentabilidad audaz del marketing y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Bitlax Smart AI: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y la plataforma anuncia **ninguna comisión de configuración**. El **mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en cuanto operas.",
+          "El coste que se acumula es el **spread del bróker** en cada operación, y la volatilidad de las cripto puede moverse en tu contra con rapidez. Las promesas de rentabilidad **no son resultados auditados**, y la línea más honesta de la página es la advertencia habitual de que **la mayoría de los inversores pierde dinero**.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Bitlax Smart AI es un embudo de trading cripto funcional, con una entrada baja y una demo, pero sus promesas de rentabilidad superan sus pruebas. Empieza poco a poco, ignora las afirmaciones de portada y opera solo con lo que puedes permitirte perder.",
+          "Bitlax Smart AI encaja razonablemente con inversores que quieren un comienzo con demo en el auto-trading de cripto. Si buscas una rentabilidad garantizada, ninguna plataforma de IA, incluida Bitlax Smart AI, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza con la demo y el mínimo de $250, ignora las cifras audaces y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Bitlax Smart AI por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus monedas y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "BNB", "MATIC"],
+    faq: [
+      {
+        question: "¿Qué es Bitlax Smart AI?",
+        answer:
+          "Bitlax Smart AI es una plataforma de trading automatizado basada en navegador centrada en Bitcoin y una variedad de altcoins.",
+      },
+      {
+        question: "¿Es Bitlax Smart AI legítimo o una estafa?",
+        answer:
+          "No es un sitio de estafa roto en el sentido evidente, pero sus promesas audaces de rentabilidad no tienen pruebas independientes y no se nombra ninguna licencia. Trátalo como legítimo pero no probado.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Bitlax Smart AI?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Bitlax Smart AI cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Bitlax Smart AI?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales de cripto o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Bitlax Smart AI tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Bitlax Smart AI?",
+        answer:
+          "Cubre Bitcoin y una variedad de altcoins, incluidas ETH, XRP, SOL, ADA, DOGE, LTC, USDT, BNB y MATIC.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Bitlax Smart AI?",
+        answer:
+          "La plataforma no publica ningún plazo de retiro. Confirma el tiempo de procesamiento con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Bitlax Smart AI?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "steady-deservonage": {
+    tagline:
+      "Trading con IA pasivo y centrado en ingresos, para inversores que buscan constancia",
+    badge: "Recomendado",
+    summary:
+      "Steady Deservonage es una plataforma de trading con IA pasiva y centrada en ingresos. Nuestra reseña cubre sus señales, el mínimo de $250, las comisiones y la cuenta demo, con una nota de 4.3/5.",
+    verdict:
+      "Steady Deservonage es una plataforma sólida y centrada en ingresos, con un mínimo de $250, una demo y brókers regulados detrás de cada orden. Encaja bien con inversores pasivos, pero sus promesas de rentabilidad siguen superando las pruebas, así que empieza poco a poco.",
+    pros: [
+      "Un posicionamiento centrado en ingresos, adecuado para inversores pasivos",
+      "Mínimo bajo de $250 para empezar",
+      "Cuenta demo incluida",
+      "Cobertura multiactivo en un solo panel",
+      "El soporte responde con rapidez",
+      "Órdenes ejecutadas a través de brókers asociados regulados",
+    ],
+    cons: [
+      "Un ingreso constante es un objetivo, no una garantía",
+      "Las afirmaciones de rentabilidad no están respaldadas por un historial verificado",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "Una plataforma joven con un historial corto",
+      "No se ofrece en todas las regiones",
+    ],
+    bestFor: ["Inversores pasivos", "Quienes buscan ingresos", "Principiantes"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Steady Deservonage?",
+        paragraphs: [
+          "Steady Deservonage es una plataforma de trading con IA basada en navegador que genera señales y puede ejecutarlas automáticamente, dirigida a inversores pasivos y centrados en ingresos.",
+          "Hace hincapié en la constancia por encima de los grandes vaivenes, con las órdenes reales enrutadas a través de brókers regulados asociados.",
+          "La propuesta gira en torno a la automatización. Steady Deservonage pretende encargarse del trabajo pesado escaneando el mercado y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Steady Deservonage legítimo o una estafa?",
+        paragraphs: [
+          "Steady Deservonage se lee como un servicio genuino, con un sitio desarrollado, un registro claro y métodos de pago de confianza, sin los marcadores de una estafa.",
+          "Genuino no significa rentable. Es una plataforma joven y sus afirmaciones de rentabilidad no tienen historial verificado, así que aborda las promesas de ingresos con cautela.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. Steady Deservonage te conecta con brókers regulados asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Steady Deservonage?",
+        paragraphs: [
+          "El motor vigila los datos de mercado, filtra configuraciones con reglas de riesgo conservadoras y te envía una señal o abre la posición según tu configuración.",
+          "Los brókers asociados aplican stops y tamaño de posición durante la volatilidad. Steady Deservonage deja claro que ningún bot elimina el riesgo, así que probar primero en la demo es lo más sensato.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Steady Deservonage y nuestro veredicto",
+        paragraphs: [
+          "Steady Deservonage obtiene 4.3 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "El posicionamiento centrado en ingresos y el registro sencillo son fortalezas reales. La brecha entre su rentabilidad de marketing y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Steady Deservonage: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y no hay **cargos ocultos de configuración**. El **depósito mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en el momento en que colocas tu primera orden.",
+          "El coste real es el **spread del bróker** en cada operación, y el ingreso anunciado **no está auditado de forma independiente**. Trata las cifras de ingresos como **objetivos más que promesas** y empieza por el mínimo mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Steady Deservonage es una opción sensata y centrada en ingresos para inversores que quieren trading con IA pasivo, con una entrada baja y una demo gratuita. Sus promesas de rentabilidad superan las pruebas, así que empieza poco a poco y sé realista.",
+          "Steady Deservonage encaja razonablemente con traders que quieren automatización pasiva y centrada en ingresos. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Steady Deservonage, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Steady Deservonage por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "S&P 500", "Nasdaq"],
+    faq: [
+      {
+        question: "¿Qué es Steady Deservonage?",
+        answer:
+          "Steady Deservonage es una plataforma de trading con IA basada en navegador que genera señales y puede ejecutarlas automáticamente, dirigida a inversores pasivos y centrados en ingresos.",
+      },
+      {
+        question: "¿Es Steady Deservonage legítimo o una estafa?",
+        answer:
+          "Se presenta como un servicio genuino, con un sitio desarrollado y métodos de pago de confianza, no como una estafa evidente. Pero sus afirmaciones de rentabilidad no tienen historial verificado, así que trátalas con cautela.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Steady Deservonage?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Steady Deservonage cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Steady Deservonage?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Steady Deservonage tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Steady Deservonage?",
+        answer:
+          "Cubre las principales criptomonedas, además de una selección de acciones e índices, con disponibilidad exacta que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Steady Deservonage?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Steady Deservonage?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "noble-fundara": {
+    tagline:
+      "Una plataforma de trading con IA estilo fondo de inversión, que reparte la exposición entre mercados",
+    badge: "Vale la pena probarlo",
+    summary:
+      "Noble Fundara es una plataforma de trading con IA estilo fondo de inversión que reparte la exposición entre mercados. Nuestra reseña cubre sus señales, el mínimo de $250, las comisiones y la cuenta demo, con una nota de 4.4/5.",
+    verdict:
+      "Noble Fundara es una plataforma reflexiva y de estilo fondo, con un mínimo de $250, una demo y brókers regulados detrás de cada orden. Su enfoque de diversificación es una fortaleza real, pero sus promesas de rentabilidad siguen superando las pruebas, así que empieza poco a poco.",
+    pros: [
+      "Diversificación estilo fondo de inversión entre varios mercados",
+      "Mínimo bajo de $250 para empezar",
+      "Cuenta demo incluida",
+      "Cobertura multiactivo en un solo panel",
+      "El soporte responde con rapidez",
+      "Órdenes ejecutadas a través de brókers asociados regulados",
+    ],
+    cons: [
+      "Las afirmaciones de rentabilidad no están respaldadas por un historial verificado",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "Una plataforma joven con un historial corto",
+      "No se ofrece en todas las regiones",
+      "La diversificación reduce el riesgo, pero no lo elimina",
+    ],
+    bestFor: ["Quienes buscan diversificación", "Inversores a largo plazo", "Aficionados a la automatización"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Noble Fundara?",
+        paragraphs: [
+          "Noble Fundara es una plataforma de trading con IA estilo fondo de inversión que reparte tu exposición entre una cesta de mercados en lugar de perseguir configuraciones sueltas.",
+          "Está pensada para inversores que piensan en términos de diversificación, con las órdenes reales ejecutadas por brókers regulados asociados.",
+          "La propuesta gira en torno a la automatización. Noble Fundara pretende encargarse del trabajo pesado escaneando el mercado y equilibrando tu exposición, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Noble Fundara legítimo o una estafa?",
+        paragraphs: [
+          "Noble Fundara se presenta como un servicio genuino, con un sitio desarrollado, un registro claro y métodos de pago de confianza, sin los marcadores de una estafa.",
+          "Genuino no significa rentable. Es una plataforma joven y sus afirmaciones de rentabilidad no tienen historial verificado, así que aborda las promesas de ingresos con cautela.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. Noble Fundara te conecta con brókers regulados asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Noble Fundara?",
+        paragraphs: [
+          "El sistema ingiere datos de mercado, puntúa los activos con reglas de momento y riesgo, y equilibra la cesta que elijas o coloca operaciones automáticamente.",
+          "Los brókers asociados gestionan los stops y el tamaño de posición durante la volatilidad. Noble Fundara deja claro que ningún algoritmo elimina el riesgo, así que se aconseja empezar por la demo.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Noble Fundara y nuestro veredicto",
+        paragraphs: [
+          "Noble Fundara obtiene 4.4 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La diversificación estilo fondo es una fortaleza real. La brecha entre su rentabilidad de marketing y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Noble Fundara: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y no hay **cargos ocultos de configuración**. El **depósito mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en el momento en que colocas tu primera orden.",
+          "El coste real es el **spread del bróker** en cada operación, y la rentabilidad anunciada **no está auditada de forma independiente**. Trata las cifras de ganancias como **objetivos más que promesas** y empieza por el mínimo mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Noble Fundara es una opción reflexiva para inversores que quieren diversificación estilo fondo, con una entrada baja y una demo gratuita. Sus promesas de rentabilidad superan las pruebas, así que empieza poco a poco y sé realista.",
+          "Noble Fundara encaja razonablemente con traders que quieren un trading con IA diversificado y estilo fondo. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Noble Fundara, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Noble Fundara por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "S&P 500", "Nasdaq"],
+    faq: [
+      {
+        question: "¿Qué es Noble Fundara?",
+        answer:
+          "Noble Fundara es una plataforma de trading con IA estilo fondo de inversión que reparte la exposición entre una cesta de mercados en lugar de perseguir configuraciones sueltas.",
+      },
+      {
+        question: "¿Es Noble Fundara legítimo o una estafa?",
+        answer:
+          "Se presenta como un servicio genuino, con un sitio desarrollado y métodos de pago de confianza, no como una estafa evidente. Pero sus afirmaciones de rentabilidad no tienen historial verificado, así que trátalas con cautela.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Noble Fundara?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Noble Fundara cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Noble Fundara?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA equilibra la cesta que elijas o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Noble Fundara tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Noble Fundara?",
+        answer:
+          "Cubre las principales criptomonedas, además de una selección de acciones e índices, con disponibilidad exacta que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Noble Fundara?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Noble Fundara?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "oraclhashtrx": {
+    tagline:
+      "Un bot de cripto centrado en TRX, promocionado en Australia y Japón con pruebas escasas",
+    badge: "Precaución",
+    summary:
+      "OraclhashTRX es un bot de cripto centrado en TRX, promocionado en Australia y Japón. Nuestra reseña pone a prueba sus afirmaciones, el mínimo de $250, las comisiones y la cuenta demo, y le otorga 3.8/5.",
+    verdict:
+      "OraclhashTRX es un embudo de registro cripto funcional, con un mínimo de $250 y una demo, pero su marketing centrado en TRX supera sus pruebas y sus dominios casi idénticos son una señal de alarma. Trátalo como una herramienta especulativa, no como un bot probado.",
+    pros: [
+      "Automatización centrada en TRX para traders de TRON",
+      "Mínimo bajo de $250 para empezar",
+      "Cuenta demo incluida",
+      "Registro sencillo pensado para principiantes",
+      "El registro es gratuito y rápido",
+      "Órdenes ejecutadas a través de brókers asociados",
+    ],
+    cons: [
+      "Múltiples dominios casi idénticos y pruebas escasas",
+      "Las afirmaciones de rentabilidad no tienen pruebas independientes",
+      "No se nombra ninguna licencia ni regulador en ningún sitio",
+      "La volatilidad de las cripto hace más probables las pérdidas",
+      "Un servicio joven con un historial corto",
+    ],
+    bestFor: ["Traders de TRON", "Aficionados a la automatización con cripto", "Principiantes"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    factCheck: {
+      verified: [
+        "Se ofrece un entorno de demo gratuito",
+        "No se anuncia ninguna comisión de plataforma ni de apertura de cuenta",
+        "Un depósito mínimo de $250 en el proceso de registro",
+        "Cobertura de cripto centrada en TRX",
+        "Las órdenes se ejecutan a través de brókers asociados",
+      ],
+      unverified: [
+        "Las promesas de portada sobre rentabilidad e ingresos",
+        "Cualquier cifra concreta de tasa de acierto publicada",
+        "El número de usuarios citado en la página",
+        "No se nombra ninguna licencia ni regulador",
+        "No hay ningún plazo de retiro publicado",
+      ],
+    },
+    sections: [
+      {
+        heading: "¿Qué es OraclhashTRX?",
+        paragraphs: [
+          "OraclhashTRX es una plataforma de trading automatizado basada en navegador centrada en TRON (TRX) y activos cripto relacionados.",
+          "Está dirigida a principiantes de Australia y Japón, con las órdenes reales enrutadas a través de brókers asociados.",
+          "La propuesta gira en torno a la automatización. OraclhashTRX pretende encargarse del trabajo pesado escaneando el mercado cripto y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es OraclhashTRX legítimo o una estafa?",
+        paragraphs: [
+          "OraclhashTRX no es un sitio roto ni fraudulento en el sentido evidente. El registro funciona, los pagos pasan por proveedores estándar y la página está producida de forma profesional.",
+          "La preocupación es la brecha entre su marketing y lo que puede demostrar. Los múltiples dominios casi idénticos, las pruebas escasas y la licencia sin nombre son razones para tener cuidado. Trátalo como legítimo pero no probado.",
+          "La conclusión práctica es tratarlo como un servicio no probado más que como una estafa. Si lo pruebas, empieza con la demo y el mínimo de $250, y apóyate en tu propia gestión del riesgo en lugar de en su marketing.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona OraclhashTRX?",
+        paragraphs: [
+          "Te registras, fondeas una cuenta y la plataforma envía señales de TRX o las coloca automáticamente en activos cripto.",
+          "Se ofrece un entorno de demo para probar antes de arriesgar dinero real. La ejecución corre a cargo de brókers asociados, lo que significa que tus fondos y tu riesgo están con ellos, no con la plataforma.",
+        ],
+      },
+      {
+        heading: "Valoraciones de OraclhashTRX y nuestro veredicto",
+        paragraphs: [
+          "OraclhashTRX obtiene 3.8 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La demo y el registro sencillo son fortalezas reales. Las pruebas escasas y los dominios casi idénticos son lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "OraclhashTRX: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y la plataforma anuncia **ninguna comisión de configuración**. El **mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en cuanto operas.",
+          "El coste que se acumula es el **spread del bróker** en cada operación, y la volatilidad de las cripto puede moverse en tu contra con rapidez. Las promesas de rentabilidad **no son resultados auditados**, y aquí se aplica la advertencia habitual de que **la mayoría de los inversores pierde dinero**.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "OraclhashTRX es un embudo de trading de TRX funcional, con una entrada baja y una demo, pero su marketing supera sus pruebas y sus dominios casi idénticos son motivo de preocupación. Empieza poco a poco, ignora las afirmaciones de portada y opera solo con lo que puedes permitirte perder.",
+          "OraclhashTRX encaja razonablemente con inversores que quieren un comienzo con demo en el auto-trading de TRX. Si buscas una rentabilidad garantizada, ninguna plataforma de IA, incluida OraclhashTRX, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza con la demo y el mínimo de $250, ignora las cifras audaces y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar OraclhashTRX por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria o PayPal. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus monedas y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["TRX", "BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "BNB"],
+    faq: [
+      {
+        question: "¿Qué es OraclhashTRX?",
+        answer:
+          "OraclhashTRX es una plataforma de trading automatizado basada en navegador centrada en TRON (TRX) y activos cripto relacionados, promocionada en Australia y Japón.",
+      },
+      {
+        question: "¿Es OraclhashTRX legítimo o una estafa?",
+        answer:
+          "No es un sitio de estafa roto en el sentido evidente, pero sus afirmaciones de rentabilidad no tienen pruebas independientes, no se nombra ninguna licencia y sus dominios casi idénticos son motivo de preocupación. Trátalo como legítimo pero no probado.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en OraclhashTRX?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿OraclhashTRX cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona OraclhashTRX?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales de TRX o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿OraclhashTRX tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en OraclhashTRX?",
+        answer:
+          "Se centra en TRON (TRX) y cubre otras criptomonedas principales, incluidas BTC, ETH, XRP, SOL, ADA, DOGE, LTC, USDT y BNB.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en OraclhashTRX?",
+        answer:
+          "La plataforma no publica ningún plazo de retiro. Confirma el tiempo de procesamiento con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en OraclhashTRX?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "hawk-equiwick": {
+    tagline:
+      "Trading con IA agresivo y de alta frecuencia, para inversores cómodos con la velocidad y el riesgo",
+    badge: "Vale la pena probarlo",
+    summary:
+      "Hawk Equiwick es una plataforma de trading con IA agresiva y de alta frecuencia. Nuestra reseña cubre sus señales, el mínimo de $250, las comisiones y la cuenta demo, con una nota de 4.2/5.",
+    verdict:
+      "Hawk Equiwick es una plataforma rápida y agresiva, con un mínimo de $250, una demo y brókers regulados detrás de cada orden. Encaja con traders tolerantes al riesgo, pero sus promesas de rentabilidad superan las pruebas y la velocidad juega en ambos sentidos, así que empieza poco a poco.",
+    pros: [
+      "Diseñada para la velocidad y un flujo constante de señales",
+      "Mínimo bajo de $250 para empezar",
+      "Cuenta demo incluida",
+      "Cobertura multiactivo en un solo panel",
+      "El soporte responde con rapidez",
+      "Órdenes ejecutadas a través de brókers asociados regulados",
+    ],
+    cons: [
+      "El trading agresivo eleva tu riesgo de pérdidas",
+      "Las afirmaciones de rentabilidad no están respaldadas por un historial verificado",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "Una plataforma joven con un historial corto",
+      "No se ofrece en todas las regiones",
+    ],
+    bestFor: ["Traders activos", "Traders centrados en la velocidad", "Inversores tolerantes al riesgo"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Hawk Equiwick?",
+        paragraphs: [
+          "Hawk Equiwick es una plataforma de trading con IA basada en navegador articulada en torno a la velocidad: generación rápida de señales, alertas rápidas y un flujo constante de configuraciones para traders activos.",
+          "Puede funcionar de forma automática o marcar configuraciones para entrar manualmente, con las órdenes reales ejecutadas por brókers regulados asociados.",
+          "La propuesta gira en torno a la automatización. Hawk Equiwick pretende encargarse del trabajo pesado escaneando el mercado y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Hawk Equiwick legítimo o una estafa?",
+        paragraphs: [
+          "Hawk Equiwick se presenta como un servicio legítimo, con un sitio desarrollado, un registro claro y opciones de pago de confianza, sin marcadores evidentes de estafa.",
+          "Ser legítimo no es lo mismo que ser rentable. La plataforma es joven, sus afirmaciones de rentabilidad no tienen historial verificado y el trading agresivo eleva tu riesgo de pérdidas.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. Hawk Equiwick te conecta con brókers regulados asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Hawk Equiwick?",
+        paragraphs: [
+          "El motor ingiere datos actuales e históricos, filtra configuraciones con reglas de momento y entrega alertas o entradas automáticas con rapidez.",
+          "Los brókers asociados gestionan los stops y el tamaño de posición durante los periodos volátiles. Hawk Equiwick deja claro que ningún bot elimina el riesgo, así que probar primero en la demo es lo más sensato.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Hawk Equiwick y nuestro veredicto",
+        paragraphs: [
+          "Hawk Equiwick obtiene 4.2 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La velocidad y el flujo de señales son fortalezas reales. La brecha entre su rentabilidad de marketing y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Hawk Equiwick: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y no hay **cargos ocultos de configuración**. El **depósito mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en el momento en que colocas tu primera orden.",
+          "El coste real es el **spread del bróker** en cada operación, y el trading agresivo puede amplificar las pérdidas con rapidez. La rentabilidad anunciada **no está auditada de forma independiente**, así que trata las cifras de ganancias como **objetivos más que promesas**.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Hawk Equiwick es una opción rápida y agresiva para traders que valoran la velocidad y un flujo constante de señales, con una entrada baja y una demo gratuita. Sus promesas de rentabilidad superan las pruebas, así que empieza poco a poco y sé realista.",
+          "Hawk Equiwick encaja razonablemente con traders que quieren un trading con IA rápido y activo. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Hawk Equiwick, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Hawk Equiwick por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "S&P 500", "Nasdaq"],
+    faq: [
+      {
+        question: "¿Qué es Hawk Equiwick?",
+        answer:
+          "Hawk Equiwick es una plataforma de trading con IA basada en navegador articulada en torno a la velocidad y un flujo constante de señales para traders activos.",
+      },
+      {
+        question: "¿Es Hawk Equiwick legítimo o una estafa?",
+        answer:
+          "Se presenta como un servicio legítimo, con un sitio desarrollado y métodos de pago de confianza, no como una estafa evidente. Pero sus afirmaciones de rentabilidad no tienen historial verificado, así que trátalas con cautela.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Hawk Equiwick?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Hawk Equiwick cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Hawk Equiwick?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Hawk Equiwick tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Hawk Equiwick?",
+        answer:
+          "Cubre las principales criptomonedas, además de una selección de acciones e índices, con disponibilidad exacta que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Hawk Equiwick?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Hawk Equiwick?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "luprix-app": {
+    tagline:
+      "Una app móvil de trading con IA apta para principiantes, con una entrada baja",
+    badge: "Recomendado",
+    summary:
+      "Luprix App es una app móvil de trading con IA apta para principiantes y con una entrada baja. Nuestra reseña cubre sus señales, el mínimo de $250, las comisiones y la cuenta demo, con una nota de 4.3/5.",
+    verdict:
+      "Luprix App mantiene las cosas refrescantemente simples: una interfaz limpia pensada para el móvil, un mínimo de $250 y una demo, con brókers regulados haciendo la ejecución. Cambia profundidad por simplicidad, y sus promesas de rentabilidad siguen superando las pruebas, así que empieza poco a poco.",
+    pros: [
+      "Interfaz limpia y pensada para el móvil, fácil de usar",
+      "Curva de aprendizaje corta para usuarios nuevos",
+      "Mínimo bajo de $250 para empezar",
+      "Cuenta demo incluida",
+      "El soporte responde con rapidez",
+      "Órdenes ejecutadas a través de brókers asociados regulados",
+    ],
+    cons: [
+      "Menos herramientas avanzadas que rivales cargados de funciones",
+      "Las afirmaciones de rentabilidad no están respaldadas por un historial verificado",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "No está disponible en todas las regiones",
+      "Una plataforma joven con un historial corto",
+    ],
+    bestFor: ["Usuarios que priorizan el móvil", "Principiantes", "Minimalistas"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Luprix App?",
+        paragraphs: [
+          "Luprix App es una plataforma de trading con IA pensada para el móvil, que prioriza una experiencia limpia y apta para el teléfono por encima de funciones recargadas.",
+          "Genera señales automatizadas y puede ejecutarlas, con las órdenes enrutadas a través de brókers regulados asociados en lugar de custodiarlas Luprix App.",
+          "La propuesta gira en torno a la automatización. Luprix App pretende encargarse del trabajo pesado escaneando el mercado y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Luprix App legítima o una estafa?",
+        paragraphs: [
+          "Luprix App se lee como un servicio genuino, con un sitio desarrollado, un registro claro y métodos de pago de confianza, sin los marcadores de una estafa.",
+          "Genuino no significa rentable. Es una plataforma joven y sus afirmaciones de rentabilidad no tienen historial verificado, así que aborda las promesas de ingresos con cautela.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. Luprix App te conecta con brókers regulados asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Luprix App?",
+        paragraphs: [
+          "La app vigila los datos de mercado, identifica configuraciones que pasan sus filtros de momento y te avisa o abre la posición según tu configuración.",
+          "Los brókers asociados aplican la lógica de stop y el tamaño de posición durante la volatilidad. Luprix App deja claro que ningún bot elimina el riesgo, así que se aconseja empezar por la demo.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Luprix App y nuestro veredicto",
+        paragraphs: [
+          "Luprix App obtiene 4.3 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La interfaz móvil limpia y la curva de aprendizaje corta son fortalezas reales. La brecha entre su rentabilidad de marketing y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Luprix App: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y no hay **cargos ocultos de configuración**. El **depósito mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en el momento en que colocas tu primera orden.",
+          "El coste real es el **spread del bróker** en cada operación, y la rentabilidad anunciada **no está auditada de forma independiente**. Trata las cifras de ganancias como **objetivos más que promesas** y empieza por el mínimo mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Luprix App es una forma limpia y sencilla de operar con señales de IA desde el teléfono, con una entrada baja y una demo gratuita. Sus promesas de rentabilidad superan las pruebas, así que empieza poco a poco y sé realista.",
+          "Luprix App encaja razonablemente con traders que quieren una experiencia sencilla y pensada para el móvil. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Luprix App, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Luprix App por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "S&P 500", "Nasdaq"],
+    faq: [
+      {
+        question: "¿Qué es Luprix App?",
+        answer:
+          "Luprix App es una plataforma de trading con IA pensada para el móvil que genera señales automatizadas y puede ejecutarlas, priorizando una experiencia limpia y apta para el teléfono.",
+      },
+      {
+        question: "¿Es Luprix App legítima o una estafa?",
+        answer:
+          "Se presenta como un servicio genuino, con un sitio desarrollado y métodos de pago de confianza, no como una estafa evidente. Pero sus afirmaciones de rentabilidad no tienen historial verificado, así que trátalas con cautela.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Luprix App?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Luprix App cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Luprix App?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Luprix App tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Luprix App?",
+        answer:
+          "Cubre las principales criptomonedas, además de una selección de acciones e índices, con disponibilidad exacta que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Luprix App?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Luprix App?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "vif-boursade": {
+    tagline:
+      "Un servicio de trading con IA sobre acciones e índices europeos, con un enfoque de mercado bursátil",
+    badge: "Vale la pena probarlo",
+    summary:
+      "Vif Boursade es un servicio de trading con IA sobre acciones e índices europeos, con un enfoque de mercado bursátil. Nuestra reseña cubre sus señales, el mínimo de $250, las comisiones y la cuenta demo, con una nota de 4.0/5.",
+    verdict:
+      "Vif Boursade es una plataforma sensata y orientada a Europa, con un mínimo de $250, una demo y brókers asociados detrás de cada orden. Es una buena vía de entrada para recién llegados centrados en acciones, pero sus promesas de rentabilidad superan las pruebas y no se nombra ningún regulador, así que empieza poco a poco.",
+    pros: [
+      "Enfoque en acciones e índices europeos",
+      "Mínimo bajo de $250 para empezar",
+      "Cuenta demo incluida",
+      "Cobertura multiactivo en un solo panel",
+      "El soporte responde cuando lo necesitas",
+      "Órdenes ejecutadas a través de brókers asociados",
+    ],
+    cons: [
+      "Las afirmaciones de rentabilidad no están respaldadas por un historial verificado",
+      "Se aplican spreads de bróker pese a la etiqueta de sin comisiones",
+      "Una plataforma joven con un historial corto",
+      "La disponibilidad regional es limitada",
+      "No se nombra ningún regulador en la página",
+    ],
+    bestFor: ["Inversores europeos", "Traders de acciones", "Recién llegados"],
+    pricing: "Sin comisión de plataforma (se aplican spreads de bróker)",
+    sections: [
+      {
+        heading: "¿Qué es Vif Boursade?",
+        paragraphs: [
+          "Vif Boursade es una plataforma de trading con IA basada en navegador que genera señales centradas en acciones e índices europeos, y no solo en cripto.",
+          "Está dirigida a inversores que quieren exposición a la renta variable, con las órdenes reales enrutadas a través de brókers asociados.",
+          "La propuesta gira en torno a la automatización. Vif Boursade pretende encargarse del trabajo pesado escaneando el mercado y mostrando ideas de trading, para que no tengas que mirar gráficos todo el día. Admite una variedad de activos y te permite empezar con un depósito pequeño mientras aprendes.",
+        ],
+      },
+      {
+        heading: "¿Es Vif Boursade legítimo o una estafa?",
+        paragraphs: [
+          "Vif Boursade se lee como un servicio genuino, con un sitio desarrollado, un registro claro y métodos de pago de confianza, sin los marcadores de una estafa.",
+          "Genuino no significa rentable. Es una plataforma joven, sus afirmaciones de rentabilidad no tienen historial verificado y no se nombra ningún regulador en la página.",
+          "La pregunta más útil es quién ejecuta realmente tus operaciones. Vif Boursade te conecta con brókers asociados en lugar de custodiar fondos él mismo, y los pagos pasan por proveedores conocidos y de confianza. Esa estructura es habitual entre servicios legítimos, aunque también significa que tu experiencia depende del bróker que te asignen.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Vif Boursade?",
+        paragraphs: [
+          "El motor vigila los datos de mercado, filtra configuraciones de acciones e índices con sus filtros de momento y te envía una señal o abre la posición según tu configuración.",
+          "Los brókers asociados aplican stops y tamaño de posición durante los periodos volátiles. Vif Boursade deja claro que ningún bot elimina el riesgo, así que probar primero en la demo es lo más sensato.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Vif Boursade y nuestro veredicto",
+        paragraphs: [
+          "Vif Boursade obtiene 4.0 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "El enfoque en acciones e índices y el registro sencillo son fortalezas reales. La brecha entre su rentabilidad de marketing y cualquier prueba verificable es lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Vif Boursade: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} es **gratis**, y no hay **cargos ocultos de configuración**. El **depósito mínimo de $250** es tu capital de trading, no una comisión, y queda **en riesgo** en el momento en que colocas tu primera orden.",
+          "El coste real es el **spread del bróker** en cada operación, y la rentabilidad anunciada **no está auditada de forma independiente**. Trata las cifras de ganancias como **objetivos más que promesas** y empieza por el mínimo mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Vif Boursade es una opción sensata y orientada a Europa para inversores que quieren trading con IA sobre acciones e índices, con una entrada baja y una demo gratuita. Sus promesas de rentabilidad superan las pruebas, así que empieza poco a poco y sé realista.",
+          "Vif Boursade encaja razonablemente con traders que quieren exposición a la renta variable europea. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Vif Boursade, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza por el mínimo, mantén la demo activa mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Vif Boursade por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo, teléfono y país, y confirma mediante el enlace de activación que recibirás por correo. El registro es gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Deposita el mínimo de $250 con tarjeta, transferencia bancaria, PayPal o Skrill. Mantén pequeño el primer depósito mientras aprendes.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus activos y tu nivel de riesgo, selecciona el modo automático o manual y ejecuta la demo durante la primera semana como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "FTSE 100", "S&P 500"],
+    faq: [
+      {
+        question: "¿Qué es Vif Boursade?",
+        answer:
+          "Vif Boursade es una plataforma de trading con IA basada en navegador que genera señales centradas en acciones e índices europeos, y no solo en cripto.",
+      },
+      {
+        question: "¿Es Vif Boursade legítimo o una estafa?",
+        answer:
+          "Se presenta como un servicio genuino, con un sitio desarrollado y métodos de pago de confianza, no como una estafa evidente. Pero sus afirmaciones de rentabilidad no tienen historial verificado y no se nombra ningún regulador, así que trátalas con cautela.",
+      },
+      {
+        question: "¿Cuál es el depósito mínimo en Vif Boursade?",
+        answer:
+          "El depósito mínimo es de $250. Empieza en ese nivel mientras aprendes a usar la plataforma y mantén la demo activa.",
+      },
+      {
+        question: "¿Vif Boursade cobra comisiones?",
+        answer:
+          "La plataforma anuncia que no hay comisiones de cuenta ni de configuración. El coste que realmente se aplica es el spread del bróker en cada operación.",
+      },
+      {
+        question: "¿Cómo funciona Vif Boursade?",
+        answer:
+          "Te registras, fondeas una cuenta y la IA envía señales o coloca operaciones automáticamente. Una demo gratuita te permite probarla primero.",
+      },
+      {
+        question: "¿Vif Boursade tiene cuenta demo?",
+        answer:
+          "Sí. Se incluye un entorno de demo gratuito para que practiques con fondos virtuales antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Vif Boursade?",
+        answer:
+          "Se centra en acciones e índices europeos y también cubre las principales criptomonedas, con disponibilidad que varía según la región.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Vif Boursade?",
+        answer:
+          "Se dice que los retiros se procesan en 24 horas, pero confirma el plazo con el soporte antes de fondear.",
+      },
+      {
+        question: "¿Cómo me registro en Vif Boursade?",
+        answer:
+          "Regístrate en el sitio oficial con tu nombre, correo, teléfono y país, y confirma mediante el enlace que recibirás por correo. El registro es gratuito.",
+      },
+    ],
+  },
+  "apex-invest-com-trade-the-world-with-smart-ai-technology": {
+    tagline:
+      "Una plataforma de trading multiactivo que combina señales de IA con trading manual y automatizado en cripto, acciones, forex, índices y materias primas",
+    badge: "Vale la pena probarlo",
+    summary:
+      "Apex AI Experts es una plataforma de trading multiactivo que combina herramientas y señales de IA con trading manual y automatizado en cripto, acciones, forex, índices y materias primas. Nuestra reseña pone a prueba su Cuenta Micro de £250, la estructura de niveles y el soporte, y le otorga 4.1/5.",
+    verdict:
+      "Apex AI Experts es una plataforma multiactivo de aspecto genuino, con amplia cobertura de mercados, un nivel de prueba bajo de £250 y advertencias de riesgo claras, pero no nombra ningún regulador, no publica detalles de pago ni de retiro y deja que sus niveles de cuenta suban hasta £500,000 y más allá. Empieza poco a poco y trata sus afirmaciones de beneficios con escepticismo.",
+    pros: [
+      "Cubre cripto, acciones, forex, índices y materias primas en un solo lugar",
+      "Trading tanto manual como automatizado, además de señales y alertas de IA",
+      "Una Cuenta Micro de £250 con un periodo de prueba de dos semanas",
+      "Advertencias de riesgo claras y una lista publicada de países restringidos",
+      "Múltiples canales de contacto, incluida una dirección en Chipre y números de teléfono",
+      "Un WebTerminal basado en navegador, sin necesidad de descargas",
+    ],
+    cons: [
+      "No se nombra ningún regulador ni licencia en todo el sitio",
+      "Las afirmaciones de rentabilidad y beneficios no tienen historial auditado",
+      "No se publica ningún método de depósito ni de retiro",
+      "Los niveles de cuenta suben muy rápido, empezando en £50,000 para el Básico",
+      "La entrada de £250 choca con una escala de niveles de más de £50,000",
+    ],
+    bestFor: ["Traders multiactivo", "Aficionados a la automatización", "Quienes aprenden con demo"],
+    pricing: "Sin comisión de plataforma anunciada (las comisiones de trading varían según el activo)",
+    factCheck: {
+      verified: [
+        "Se indica una dirección física en Limassol, Chipre",
+        "Se publican advertencias de riesgo y jurisdicciones restringidas",
+        "Múltiples canales de contacto: correo, teléfono y horario de soporte",
+        "Cubre monedas digitales, acciones, forex, índices y materias primas",
+        "Se anuncia una Cuenta Micro de £250 con una prueba de dos semanas",
+      ],
+      unverified: [
+        "No se nombra ningún regulador ni licencia en el sitio",
+        "La afirmación de directrices regulatorias estrictas no cita ninguna autoridad",
+        "No se publica ningún método de depósito ni de retiro",
+        "Las afirmaciones de IA sobre beneficios y de bloquear operaciones en positivo no tienen historial auditado",
+        "El horario de soporte es contradictorio: ventanas 24/5 frente a disponible a todas horas",
+      ],
+    },
+    sections: [
+      {
+        heading: "¿Qué es Apex AI Experts?",
+        paragraphs: [
+          "Apex AI Experts es una plataforma de trading web que da a los usuarios acceso a monedas digitales, acciones, forex, índices y materias primas desde un único terminal de navegador.",
+          "Se promociona como una marca global construida en torno a herramientas de IA innovadoras, con gráficos, backtesting y análisis de mercado, y permite operar manualmente o delegar las órdenes en bots de IA automatizados.",
+          "La propuesta gira en torno a la automatización. Apex AI Experts pretende encargarse del trabajo pesado escaneando los mercados y mostrando señales, para que no tengas que mirar gráficos todo el día, mientras que una escala de niveles de cuenta adapta la experiencia al tamaño de tu depósito.",
+        ],
+      },
+      {
+        heading: "¿Es Apex AI Experts legítimo o una estafa?",
+        paragraphs: [
+          "Apex AI Experts se presenta como una operación legítima. El sitio está desarrollado, incluye una dirección física en Limassol, Chipre, enumera teléfonos y correos, e incorpora advertencias de riesgo claras y una lista de países restringidos.",
+          "Aun así, legitimidad no es lo mismo que rentabilidad, y el sitio no nombra ningún regulador ni licencia. Menciona directrices regulatorias estrictas sin citar una autoridad concreta, y sus promesas de beneficios no están respaldadas por ningún historial auditado.",
+          "La conclusión práctica es tratarlo como un servicio no probado más que como una estafa. Si lo pruebas, empieza con la Cuenta Micro de £250 y su prueba de dos semanas, y apóyate en tu propia gestión del riesgo en lugar del marketing.",
+        ],
+      },
+      {
+        heading: "¿Cómo funciona Apex AI Experts?",
+        paragraphs: [
+          "Te registras en el sitio, fondeas una cuenta a través de uno de sus niveles y luego operas manualmente desde el WebTerminal o dejas que los bots de IA coloquen y gestionen las posiciones por ti.",
+          "Se dice que la capa de IA procesa datos de mercado actuales e históricos, establece condiciones definidas por el usuario para las alertas y gestiona el riesgo bloqueando las operaciones en positivo, mientras que una cuenta de backtesting te permite probar estrategias primero.",
+          "La ejecución se sitúa detrás del propio portal de cuentas de la plataforma, no de un bróker externo con nombre, así que tus fondos y tu riesgo quedan con el servicio mismo, algo clave que conviene confirmar antes de depositar.",
+        ],
+      },
+      {
+        heading: "Valoraciones de Apex AI Experts y nuestro veredicto",
+        paragraphs: [
+          "Apex AI Experts obtiene 4.1 sobre 5 en nuestra reseña independiente, ponderada entre funciones, facilidad de uso, precio, soporte y fiabilidad.",
+          "La amplia cobertura multiactivo, un terminal basado en navegador y advertencias de riesgo honestas son fortalezas reales. La ausencia de un regulador con nombre, los detalles de pago y retiro sin publicar y la pronunciada escala de niveles son lo que frena la nota.",
+        ],
+      },
+      {
+        heading: "Apex AI Experts: coste, depósito mínimo y ganancias",
+        paragraphs: [
+          "Abrir una cuenta con {name} se anuncia como **gratis**, y no hay **comisiones de registro**. La **Cuenta Micro de £250** es tu capital de trading, no una comisión, y queda **en riesgo** en el momento en que colocas tu primera orden, con un **periodo de prueba de dos semanas** incluido.",
+          "El coste que realmente se acumula es la **comisión de trading**, indicada en torno al **0.01% pero variable según el activo y el tamaño del contrato**. En cuanto a la rentabilidad anunciada, **no está auditada de forma independiente**, así que léela como **objetivos más que promesas**, y ten en cuenta que la escala de cuentas sube hasta **£500,000 y un nivel VIP** antes de que aparezcan las mejores condiciones.",
+        ],
+      },
+      {
+        heading: "Resumen y conclusión",
+        paragraphs: [
+          "Apex AI Experts es una plataforma multiactivo amplia, con un nivel de prueba bajo de £250, un terminal de navegador y divulgaciones de riesgo claras. Sus promesas de rentabilidad superan las pruebas y no se nombra ningún regulador, así que empieza poco a poco y sé realista.",
+          "Encaja razonablemente con traders que quieren cripto, acciones, forex, índices y materias primas en un solo lugar, con automatización opcional. Si buscas un ingreso garantizado o totalmente pasivo, ninguna plataforma de IA, incluida Apex AI Experts, puede prometerlo, así que ajusta tus expectativas antes de fondear una cuenta.",
+          "Empieza con la Cuenta Micro de £250, aprovecha el periodo de prueba mientras aprendes y trata cada rentabilidad anunciada como una afirmación más que como una promesa. Así puedes probar Apex AI Experts por sus propios méritos sin exponer más dinero del que puedes permitirte perder.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Regístrate",
+        paragraphs: [
+          "Introduce tu nombre, correo y país en el sitio oficial, y confirma mediante el enlace de activación que recibirás por correo. El registro se anuncia como gratuito y tarda unos minutos.",
+        ],
+      },
+      {
+        heading: "Fondea la cuenta",
+        paragraphs: [
+          "Elige primero la Cuenta Micro de £250 y su prueba de dos semanas, y deposita a través del portal una vez que hayas confirmado con el soporte los métodos de pago y las condiciones de retiro.",
+        ],
+      },
+      {
+        heading: "Configura y opera",
+        paragraphs: [
+          "Elige tus mercados y tu nivel de riesgo, selecciona el modo manual o automatizado y usa la cuenta de backtesting durante las dos primeras semanas como red de seguridad.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "SOL", "XRP", "EUR/USD", "GBP/USD", "NASDAQ", "DAX", "Oro", "Petróleo"],
+    faq: [
+      {
+        question: "¿Cuál es el depósito mínimo en Apex AI Experts?",
+        answer:
+          "El mínimo anunciado es de £250 para una Cuenta Micro con una prueba de dos semanas, pero los niveles de cuenta suben desde £50,000 hasta £500,000 y un nivel VIP.",
+      },
+      {
+        question: "¿Apex AI Experts cobra comisiones de plataforma?",
+        answer:
+          "El registro se anuncia como gratuito, con comisiones de trading indicadas en torno al 0.01% pero variables según el activo y el tamaño del contrato.",
+      },
+      {
+        question: "¿Hay cuenta demo o de prueba?",
+        answer:
+          "La Cuenta Micro incluye un periodo de prueba de dos semanas, y el sitio menciona cuentas de backtesting para probar estrategias.",
+      },
+      {
+        question: "¿Apex AI Experts está regulado?",
+        answer:
+          "El sitio afirma seguir directrices regulatorias estrictas, pero no nombra ningún regulador ni licencia concretos, así que confírmalo directamente antes de depositar.",
+      },
+      {
+        question: "¿Qué activos puedo operar en Apex AI Experts?",
+        answer:
+          "Monedas digitales, acciones, forex, índices y materias primas, a los que se accede a través de un WebTerminal basado en navegador.",
+      },
+      {
+        question: "¿Cuánto tardan los retiros en Apex AI Experts?",
+        answer:
+          "El sitio anuncia retiros sin complicaciones, pero no publica ningún plazo de procesamiento, así que confirma primero el plazo y cualquier condición con el soporte.",
+      },
+      {
+        question: "¿Cómo me registro en Apex AI Experts?",
+        answer:
+          "Regístrate en el sitio oficial con tus datos y confirma mediante el enlace que recibirás por correo. El registro se anuncia como gratuito.",
+      },
+    ],
+  },
 };

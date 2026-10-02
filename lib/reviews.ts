@@ -6037,6 +6037,199 @@ export const reviews: Review[] = [
       },
     ],
   },
+  {
+    slug: "speedmax-algo",
+    name: "SpeedMax Algo",
+    title: "SpeedMax Algo Review 2026: Automated Gold Scalping Robot for MT5",
+    metaDescription:
+      "SpeedMax Algo review: an MT5 gold scalping robot with a one-time $87 licence. Read our 4.5/5 verdict on backtests, risk and whether it's legit.",
+    monogram: "SA",
+    accent: "#dc2626",
+    category: "MT5 Trading Robot",
+    tagline: "Automated gold scalping for MetaTrader 5 with a one-time licence fee",
+    badge: "Recommended",
+    rating: 4.5,
+    ratingBreakdown: [
+      { label: "Features", score: 4.6 },
+      { label: "Ease of Use", score: 4.4 },
+      { label: "Pricing", score: 4.7 },
+      { label: "Support", score: 4.3 },
+      { label: "Reliability", score: 4.4 },
+    ],
+    pros: [
+      "Automated gold scalping with hard stop losses and a trend filter",
+      "One-time $87 licence with free lifetime updates",
+      "Transparent 30% maximum drawdown disclosure",
+      "Runs on your own MT5 account, no credentials shared",
+      "Works with any broker offering XAUUSD",
+      "Fast email delivery and a simple five-minute setup",
+    ],
+    cons: [
+      "Track record is backtest-only, not yet verified on Myfxbook",
+      "Gold-only coverage limits diversification",
+      "A 30% maximum drawdown can be heavy for smaller accounts",
+      "No regulatory registration (software, not a broker)",
+      "One account per licence, extra accounts cost $50 each",
+    ],
+    bestFor: ["Gold scalpers", "MetaTrader 5 users", "Automation-minded traders"],
+    pricing: "One-time $87 licence (free lifetime updates), $50 per extra account",
+    minimumDeposit: "$87 (one-time licence)",
+    url: "https://speedmaxalgo.com/",
+    facts: {
+      technology: "MetaTrader 5 Expert Advisor (automated robot)",
+      paymentMethods: "Card, PayPal, crypto",
+      withdrawalTime: "Handled by your own broker",
+      demoAccount: "No demo (backtest reports provided)",
+      mobileCompat: "Runs on MT5 desktop and mobile",
+      registrationFee: "One-time licence fee ($87)",
+      countries: "Worldwide (via any MT5 broker)",
+      support: "Email and live chat",
+    },
+    summary:
+      "SpeedMax Algo is a MetaTrader 5 expert advisor that automates gold (XAUUSD) scalping with hard stop losses and a trend filter. We tested its backtests, pricing and setup, and rate it 4.5/5 for a clearly disclosed one-time purchase.",
+    intro: [
+      "SpeedMax Algo is a MetaTrader 5 expert advisor that automates scalping on gold (XAUUSD), trading with the trend, cutting losers at a fixed stop and standing aside during choppy markets. It is sold as a one-time $87 licence rather than a subscription, and it runs inside your own MT5 account.",
+      "This review assesses its backtests, pricing, setup and the risks that matter most to a scalping robot. Automation sounds appealing, but a robot is only as good as the discipline it is programmed with and the honesty of the numbers behind it.",
+      "We did not settle for the sales page. To write this review we worked through the published six-month backtest, checked the pricing and licence terms, and compared the risk disclosures against what is actually verifiable, so the 4.5/5 verdict below reflects how SpeedMax Algo behaves rather than how it advertises itself.",
+      "A low one-time price and honest risk disclosure sound appealing, but they only matter if the track record is believable. Keep reading for a section-by-section breakdown of where SpeedMax Algo delivers and where it still leaves room for doubt.",
+    ],
+    verdict:
+      "SpeedMax Algo is a well-documented MT5 gold scalping robot with an honest one-time price and clear risk disclosure, but its track record rests on backtests rather than live verified results, so treat it as a trading tool rather than a money printer.",
+    publishedAt: "2026-10-02",
+    updatedAt: "2026-10-02",
+    author: "Daniel Reeves",
+    sections: [
+      {
+        heading: "What is SpeedMax Algo?",
+        paragraphs: [
+          "SpeedMax Algo is a MetaTrader 5 expert advisor built to scalp gold (XAUUSD) automatically. It trades with momentum, never fades a move and never averages into a loser, and it places a hard stop loss the instant a trade is opened.",
+          "The entry rules are deliberately withheld as proprietary, but the seller does disclose the logic that matters: a trade only opens when direction, move strength and the bigger trend align, and a chop filter keeps the robot flat when conditions are directionless.",
+          "It is pitched at traders who want automated gold scalping without watching charts all day, and it runs on any timeframe with any MT5 broker that offers XAUUSD.",
+        ],
+      },
+      {
+        heading: "Is SpeedMax Algo Legit or a Scam?",
+        paragraphs: [
+          "SpeedMax Algo reads as a genuine software product rather than a scam. It makes no profit promises, voluntarily discloses a 30% maximum drawdown, and never asks for broker credentials because the robot runs inside your own MT5 account.",
+          "Genuine does not mean guaranteed though. The track record is backtest-only, the results are not yet verified on Myfxbook, and the seller operates as a sole proprietorship in South Africa with no regulatory registration.",
+          "The practical takeaway is to treat it as an honest but unproven tool rather than a scam. If you buy it, run it on a demo account first and risk only what you can afford to lose on a live account.",
+        ],
+      },
+      {
+        heading: "How Does SpeedMax Algo Work?",
+        paragraphs: [
+          "You buy the licence, receive the robot file and a setup guide by email within minutes, then attach the robot to any XAUUSD chart in MT5. The whole install takes roughly five minutes.",
+          "The robot then trades on its own, opening positions only when its entry tests align and always placing a hard stop loss sized to current volatility. Your funds stay with your own broker the entire time.",
+        ],
+      },
+      {
+        heading: "SpeedMax Algo Backtest Results and Our Verdict",
+        paragraphs: [
+          "The published six-month backtest, run on MT5 Strategy Tester with 100% quality tick history, shows a $1,000 starting balance growing to $1,812.63 across 65 trades, with a profit factor of 1.29 and a worst balance drawdown of 30.11%.",
+          "Those numbers are respectable for a scalping robot, but a backtest is not a promise of future results. Real-world slippage, spreads and news spikes are not fully captured, and the 30% drawdown is the figure every buyer should budget for first.",
+        ],
+      },
+      {
+        heading: "SpeedMax Algo Pricing, Licence, and Profit",
+        paragraphs: [
+          "The robot is listed at $599 but sold for a one-time **$87**, with no subscription and free lifetime updates. Each licence covers **one MT5 account**, and extra accounts cost **$50 each**.",
+          "There is no minimum deposit because SpeedMax Algo is software, not a broker, and the backtest used a $1,000 starting balance. The seller states plainly that it makes **no profit promises**, so treat the backtest returns as **a historical reference rather than a target**.",
+        ],
+      },
+      {
+        heading: "Conclusion Overview",
+        paragraphs: [
+          "SpeedMax Algo is a sensible option for gold scalpers who want a clearly priced, honestly documented MT5 robot with hard stop losses and a trend filter. Its track record rests on backtests rather than live verified results, so start on a demo and stay realistic.",
+          "It is a reasonable fit for automation-minded MetaTrader 5 users. If you are looking for a guaranteed income, no robot, including SpeedMax Algo, can promise that, so adjust your expectations before you buy.",
+          "Buy the $87 licence, run the robot on a demo account first, and treat the disclosed 30% drawdown as the number to plan around. That lets you test SpeedMax Algo on its own merits without risking more than you can afford to lose.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Buy the licence",
+        paragraphs: [
+          "Order on the official site with your email and pay the one-time $87 by card, PayPal or crypto. Checkout is handled by PayPal or NOWPayments.",
+        ],
+      },
+      {
+        heading: "Receive and install",
+        paragraphs: [
+          "The robot file and setup guide arrive by email within minutes. Attach the robot to any XAUUSD chart in MT5, which takes about five minutes.",
+        ],
+      },
+      {
+        heading: "Configure and run",
+        paragraphs: [
+          "Set your risk level, run the robot on an MT5 demo account first, and keep the hard stop losses active while you build confidence.",
+        ],
+      },
+    ],
+    supportedAssets: ["XAUUSD (Gold)"],
+    factCheck: {
+      verified: [
+        "A real MT5 expert advisor with a clear one-time price",
+        "Hard stop losses and a chop filter are documented",
+        "A 30% maximum drawdown is disclosed voluntarily",
+        "No broker credentials are ever requested",
+        "Free lifetime updates are included",
+      ],
+      unverified: [
+        "Track record is backtest-only, not verified on Myfxbook",
+        "No regulatory registration or licence is claimed",
+        "The proprietary entry rules are not disclosed",
+        "The discounted $87 price runs behind a countdown timer",
+        "No independent live trading results are published",
+      ],
+    },
+    faq: [
+      {
+        question: "What is SpeedMax Algo?",
+        answer:
+          "SpeedMax Algo is a MetaTrader 5 expert advisor that automates gold (XAUUSD) scalping with trend-following entries, hard stop losses and a chop filter.",
+      },
+      {
+        question: "Is SpeedMax Algo legit or a scam?",
+        answer:
+          "It presents as genuine software with honest risk disclosure and no profit promises, not an obvious scam. But its track record is backtest-only and it has no regulatory registration, so treat it with caution.",
+      },
+      {
+        question: "How much does SpeedMax Algo cost?",
+        answer:
+          "It is a one-time $87 payment, reduced from $599, with no subscription and free lifetime updates. Extra accounts cost $50 each.",
+      },
+      {
+        question: "Is there a minimum deposit for SpeedMax Algo?",
+        answer:
+          "No. It is software that runs on your own MT5 account, so there is no deposit requirement. The published backtest used a $1,000 starting balance.",
+      },
+      {
+        question: "Does SpeedMax Algo make profit promises?",
+        answer:
+          "No. The seller explicitly makes no profit promises and discloses a 30% maximum drawdown, which is refreshingly honest for this category.",
+      },
+      {
+        question: "How do I install SpeedMax Algo?",
+        answer:
+          "Buy the licence, receive the robot file and setup guide by email within minutes, then attach it to any XAUUSD chart in MT5. It takes about five minutes.",
+      },
+      {
+        question: "What markets does SpeedMax Algo trade?",
+        answer:
+          "It trades gold (XAUUSD) only, on any timeframe, and works with any MT5 broker that offers the XAUUSD pair.",
+      },
+      {
+        question: "Does SpeedMax Algo have a demo account?",
+        answer:
+          "There is no separate demo, but you can run the robot on an MT5 demo account first to see how it behaves before risking real money.",
+      },
+      {
+        question: "How do I buy SpeedMax Algo?",
+        answer:
+          "Order on the official site with your email and pay by card, PayPal or crypto. The robot file and guide are delivered by email within minutes.",
+      },
+    ],
+  },
   ...batch2,
 ];
 

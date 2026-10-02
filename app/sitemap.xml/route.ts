@@ -2,11 +2,17 @@ import { site } from "@/lib/site";
 import { reviews } from "@/lib/reviews";
 import { authors } from "@/lib/authors";
 import { comparisonPairs } from "@/lib/comparisons";
-import { locales, localePath, type Locale } from "@/lib/i18n/config";
+import { locales, localePath, defaultLocale, type Locale } from "@/lib/i18n/config";
+
+interface Alternate {
+  hreflang: string;
+  href: string;
+}
 
 interface Entry {
-  url: string;
+  loc: string;
   lastModified: Date;
+  alternates: Alternate[];
 }
 
 // Fixed "last modified" for pages whose content changes rarely. Using
@@ -26,12 +32,20 @@ function urlFor(locale: Locale, path: string): string {
   return `${site.url}${localePath(locale, path)}`;
 }
 
-/** Fan out a single path into one entry per locale. */
-function localizedEntries(path: string, lastModified: Date): Entry[] {
-  return locales.map((locale) => ({
-    url: urlFor(locale, path),
-    lastModified,
+/** Build one sitemap `<url>` entry carrying an `<xhtml:link>` alternate per
+ *  locale plus an `x-default`, so crawlers see every language version from a
+ *  single entry. `<loc>` points at the x-default (English) URL. */
+function localizedEntry(path: string, lastModified: Date): Entry {
+  const alternates: Alternate[] = locales.map((locale) => ({
+    hreflang: locale,
+    href: urlFor(locale, path),
   }));
+  alternates.push({ hreflang: "x-default", href: urlFor(defaultLocale, path) });
+  return {
+    loc: urlFor(defaultLocale, path),
+    lastModified,
+    alternates,
+  };
 }
 
 const STATIC_PAGES: { path: string; lastModified: Date }[] = [
@@ -47,20 +61,20 @@ const STATIC_PAGES: { path: string; lastModified: Date }[] = [
 ];
 
 function buildEntries(): Entry[] {
-  const staticPages = STATIC_PAGES.flatMap((p) =>
-    localizedEntries(p.path, p.lastModified),
+  const staticPages = STATIC_PAGES.map((p) =>
+    localizedEntry(p.path, p.lastModified),
   );
 
-  const authorPages = authors.flatMap((a) =>
-    localizedEntries(`/author/${a.slug}`, STATIC_LAST_MODIFIED),
+  const authorPages = authors.map((a) =>
+    localizedEntry(`/author/${a.slug}`, STATIC_LAST_MODIFIED),
   );
 
-  const reviewPages = reviews.flatMap((r) =>
-    localizedEntries(`/reviews/${r.slug}`, new Date(r.updatedAt)),
+  const reviewPages = reviews.map((r) =>
+    localizedEntry(`/reviews/${r.slug}`, new Date(r.updatedAt)),
   );
 
-  const comparePages = comparisonPairs().flatMap((p) =>
-    localizedEntries(
+  const comparePages = comparisonPairs().map((p) =>
+    localizedEntry(
       `/compare/${p.slug}`,
       new Date(Math.max(+new Date(p.a.updatedAt), +new Date(p.b.updatedAt))),
     ),
@@ -79,19 +93,26 @@ function esc(value: string): string {
     .replace(/'/g, "&apos;");
 }
 
-/** Serialize the entries to a minimal sitemap: one `<loc>` and `<lastmod>`
- *  per URL, matching the standard flat format used across the industry. */
+/** Serialize entries to a sitemap where each content path is a single `<url>`
+ *  with `<lastmod>` and `<xhtml:link rel="alternate">` for every locale plus
+ *  `x-default`, matching Google's localized-sitemap format. */
 function renderXml(entries: Entry[]): string {
   const lines: string[] = [];
 
   lines.push('<?xml version="1.0" encoding="UTF-8"?>');
-  lines.push('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">');
+  lines.push(
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+  );
 
   for (const entry of entries) {
-    const lastmod = entry.lastModified.toISOString();
     lines.push("  <url>");
-    lines.push(`    <loc>${esc(entry.url)}</loc>`);
-    lines.push(`    <lastmod>${lastmod}</lastmod>`);
+    lines.push(`    <loc>${esc(entry.loc)}</loc>`);
+    lines.push(`    <lastmod>${entry.lastModified.toISOString()}</lastmod>`);
+    for (const alt of entry.alternates) {
+      lines.push(
+        `    <xhtml:link rel="alternate" hreflang="${esc(alt.hreflang)}" href="${esc(alt.href)}"/>`,
+      );
+    }
     lines.push("  </url>");
   }
 

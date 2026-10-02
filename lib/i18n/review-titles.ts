@@ -66,6 +66,11 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     "finance26": "Finance26 Test: KI-Trading mit Fokus aufs Budget",
     "sensebroker-ai": "Sensebroker AI Test: KI-gestützte Broker-Signale",
     "boersengenien-ai": "Börsengenien Ai Test: KI-Versprechen eines deutschen Börsen-Genies",
+    "apex-invest-com-trade-the-world-with-smart-ai-technology": "Apex AI Experts Test: KI-Signale für Multi-Asset-Trading über Krypto, Aktien und Forex",
+    "capiturex": "Capiturex Test: KI-gestütztes Trading mit niedriger Einstiegshürde",
+    "eisen-peak": "Eisen Peak Test: KI-Trading-Bots für Krypto und traditionelle Märkte",
+    "finlockridge": "FinlockRidge Test: KI-Trading mit automatisierten Bots und niedrigem Einstieg",
+    "speedmax-algo": "SpeedMax Algo Test: Automatisiertes Gold-Scalping für MetaTrader 5",
   },
 
   fr: {
@@ -124,6 +129,11 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     "finance26": "Finance26 Avis : Trading IA axé sur le budget",
     "sensebroker-ai": "Sensebroker AI Avis : Signaux de courtier assistés par IA",
     "boersengenien-ai": "Börsengenien Ai Avis : Promesses IA d'un génie boursier allemand",
+    "apex-invest-com-trade-the-world-with-smart-ai-technology": "Apex AI Experts Avis : Signaux IA pour trading multi-actifs (crypto, actions et forex)",
+    "capiturex": "Capiturex Avis : Trading numérique assisté par IA avec une barrière d'entrée faible",
+    "eisen-peak": "Eisen Peak Avis : Bots de trading IA sur crypto et marchés traditionnels",
+    "finlockridge": "FinlockRidge Avis : Trading IA avec bots automatisés et entrée à 250 $",
+    "speedmax-algo": "SpeedMax Algo Avis : Scalping automatisé de l'or pour MetaTrader 5",
   },
 
   it: {
@@ -182,6 +192,11 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     "finance26": "Finance26 Recensione: Trading AI incentrato sul budget",
     "sensebroker-ai": "Sensebroker AI Recensione: Segnali di broker assistiti dall'IA",
     "boersengenien-ai": "Börsengenien Ai Recensione: Promesse IA di un genio della borsa tedesco",
+    "apex-invest-com-trade-the-world-with-smart-ai-technology": "Apex AI Experts Recensione: Segnali AI per trading multi-asset su crypto, azioni e forex",
+    "capiturex": "Capiturex Recensione: Trading digitale assistito dall'IA con una bassa soglia d'ingresso",
+    "eisen-peak": "Eisen Peak Recensione: Bot di trading AI su crypto e mercati tradizionali",
+    "finlockridge": "FinlockRidge Recensione: Trading AI con bot automatici e ingresso a 250 $",
+    "speedmax-algo": "SpeedMax Algo Recensione: Scalping automatico sull'oro per MetaTrader 5",
   },
 
   es: {
@@ -240,5 +255,10 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     "finance26": "Finance26 Reseña: Trading con IA centrado en el presupuesto",
     "sensebroker-ai": "Sensebroker AI Reseña: Señales de bróker asistidas por IA",
     "boersengenien-ai": "Börsengenien Ai Reseña: Promesas de IA de un genio bursátil alemán",
+    "apex-invest-com-trade-the-world-with-smart-ai-technology": "Apex AI Experts Reseña: Señales de IA para trading multi-activo en cripto, acciones y forex",
+    "capiturex": "Capiturex Reseña: Trading digital asistido por IA con una barrera de entrada baja",
+    "eisen-peak": "Eisen Peak Reseña: Bots de trading con IA en cripto y mercados tradicionales",
+    "finlockridge": "FinlockRidge Reseña: Trading con IA, bots automáticos y entrada desde 250 $",
+    "speedmax-algo": "SpeedMax Algo Reseña: Scalping automático de oro para MetaTrader 5",
   },
 };
