@@ -43,28 +43,28 @@ function urlFor(locale: Locale, path: string): string {
   return `${site.url}${localePath(locale, path)}`;
 }
 
-/** Fan a path out into one sitemap `<url>` per locale. Each entry carries the
- *  same full `<xhtml:link>` alternate set (every locale plus `x-default`) so
- *  crawlers can map the language versions together. */
-function localizedEntries(
+/** Build a single sitemap `<url>` per path, with `<loc>` pointing at the
+ *  default-locale (English) URL and `<xhtml:link>` alternates for every locale
+ *  plus `x-default`, so crawlers map all language versions from one entry. */
+function entry(
   path: string,
   lastModified: Date,
   changefreq: Changefreq,
   priority: number,
-): Entry[] {
+): Entry {
   const alternates: Alternate[] = locales.map((locale) => ({
     hreflang: locale,
     href: urlFor(locale, path),
   }));
   alternates.push({ hreflang: "x-default", href: urlFor(defaultLocale, path) });
 
-  return locales.map((locale) => ({
-    loc: urlFor(locale, path),
+  return {
+    loc: urlFor(defaultLocale, path),
     lastModified,
     changefreq,
     priority,
     alternates,
-  }));
+  };
 }
 
 const STATIC_PAGES: {
@@ -85,20 +85,20 @@ const STATIC_PAGES: {
 ];
 
 function buildEntries(): Entry[] {
-  const staticPages = STATIC_PAGES.flatMap((p) =>
-    localizedEntries(p.path, p.lastModified, p.changefreq, p.priority),
+  const staticPages = STATIC_PAGES.map((p) =>
+    entry(p.path, p.lastModified, p.changefreq, p.priority),
   );
 
-  const authorPages = authors.flatMap((a) =>
-    localizedEntries(`/author/${a.slug}`, STATIC_LAST_MODIFIED, "monthly", 0.5),
+  const authorPages = authors.map((a) =>
+    entry(`/author/${a.slug}`, STATIC_LAST_MODIFIED, "monthly", 0.5),
   );
 
-  const reviewPages = reviews.flatMap((r) =>
-    localizedEntries(`/reviews/${r.slug}`, new Date(r.updatedAt), "weekly", 0.8),
+  const reviewPages = reviews.map((r) =>
+    entry(`/reviews/${r.slug}`, new Date(r.updatedAt), "weekly", 0.8),
   );
 
-  const comparePages = comparisonPairs().flatMap((p) =>
-    localizedEntries(
+  const comparePages = comparisonPairs().map((p) =>
+    entry(
       `/compare/${p.slug}`,
       new Date(Math.max(+new Date(p.a.updatedAt), +new Date(p.b.updatedAt))),
       "monthly",
