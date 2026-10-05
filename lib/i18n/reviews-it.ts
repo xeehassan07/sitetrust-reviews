@@ -2195,6 +2195,296 @@ export const itReviews: Record<string, ReviewL10n> = {
       },
     ],
   },
+  "nova-algo": {
+    tagline: "Una piattaforma di trading AI basata su browser che abbina segnali di mercato automatizzati a un'esecuzione assistita dal broker",
+    badge: "Consigliata",
+    summary:
+      "Nova Algo Trading abbina segnali di mercato guidati dall'IA a un'esecuzione assistita dal broker. La nostra recensione copre la demo gratuita, il deposito minimo di 250 £, le commissioni e la velocità di prelievo, oltre a un verdetto di 4,6/5.",
+    verdict:
+      "Nova Algo Trading fa ciò che promette: genera segnali IA e affida l'esecuzione a broker regolamentati, con un minimo di 250 £ e una demo su cui imparare prima di rischiare denaro reale. Ma non scambiare i suoi rendimenti di marketing per una promessa.",
+    pros: [
+      "La registrazione richiede solo pochi minuti e chiede solo dati di base",
+      "Un conto demo gratuito ti permette di fare pratica prima di rischiare denaro reale",
+      "Il minimo di 250 £ mantiene bassa la barriera d'ingresso",
+      "Il supporto risponde rapidamente e i prelievi vengono elaborati entro 24 ore",
+      "I controlli del rischio possono essere regolati in base al tuo livello di comfort",
+      "Gli ordini live sono gestiti da broker partner regolamentati",
+    ],
+    cons: [
+      "I rendimenti pubblicizzati sembrano più solidi di quanto giustifichi qualsiasi storico verificato",
+      "Definirsi gratuito ignora lo spread del broker che paghi comunque",
+      "Una piattaforma giovane con uno storico a lungo termine limitato",
+      "La disponibilità dipende dalla tua regione e dalle regole locali",
+      "Le perdite restano tue, anche quando l'IA sbaglia",
+    ],
+    bestFor: ["Principianti", "Ingresso a basso costo", "Studenti orientati alla demo"],
+    pricing: "Nessuna commissione di piattaforma (si applicano gli spread del broker)",
+    sections: [
+      {
+        heading: "Cos'è Nova Algo Trading?",
+        paragraphs: [
+          "Nova Algo Trading è un servizio basato su browser che analizza i mercati con il machine learning e propone idee di ingresso che puoi eseguire da solo o lasciar gestire automaticamente dal sistema.",
+          "È pensato sia per i principianti sia per i trader esperti. La piattaforma non detiene i tuoi fondi; una rete di broker affiliati si occupa di eseguire ogni ordine.",
+          "La proposta è incentrata sull'automazione. Nova Algo punta a fare il lavoro pesante analizzando il mercato e proponendo idee di trading, così non devi guardare i grafici tutto il giorno. Supporta una gamma di asset e ti permette di iniziare con un piccolo deposito mentre impari.",
+        ],
+      },
+      {
+        heading: "Nova Algo Trading è legittimo o una truffa?",
+        paragraphs: [
+          "Nova Algo Trading si presenta come un prodotto reale e funzionante, non come una truffa. Il sito è curato, la registrazione è semplice e i pagamenti passano attraverso servizi noti e affidabili.",
+          "Essere legittimi non significa però essere redditizi. Il servizio è giovane e i suoi rendimenti promozionali non hanno alcuno storico indipendente, quindi mantieni le aspettative realistiche.",
+          "La domanda più utile è chi esegue davvero i tuoi trade. Nova Algo ti collega a broker partner regolamentati invece di detenere i fondi, e i pagamenti passano attraverso provider noti e affidabili. Questa struttura è comune tra i servizi legittimi, anche se significa che la tua esperienza dipende dal broker a cui vieni abbinato.",
+        ],
+      },
+      {
+        heading: "Come funziona Nova Algo?",
+        paragraphs: [
+          "Il motore osserva i dati di prezzo live e storici, segnala i setup che soddisfano le sue regole di momentum, quindi ti avvisa o piazza l'ordine automaticamente in base alle tue impostazioni.",
+          "I broker partner aggiungono logica di stop e dimensionamento delle posizioni durante i movimenti volatili. La piattaforma è chiara sul fatto che nessun bot elimina il rischio, quindi consiglia di usare la demo prima di passare al live.",
+        ],
+      },
+      {
+        heading: "Valutazioni di Nova Algo e il nostro verdetto",
+        paragraphs: [
+          "Nova Algo ottiene 4,6 su 5 nella nostra recensione, frutto di test pratici su funzionalità, facilità d'uso, prezzi, supporto e affidabilità.",
+          "Il punto d'ingresso basso, il conto demo e il supporto reattivo sono ciò che è emerso di più nei nostri test. La nostra principale riserva è che le promesse di profitto superano le prove.",
+        ],
+      },
+      {
+        heading: "Costi, deposito minimo e profitto di Nova Algo",
+        paragraphs: [
+          "Quando apri {name} per la prima volta, non viene addebitato nulla in anticipo. La registrazione è **gratuita** e non c'è **alcun abbonamento**. Il **minimo di 250 £** non è una commissione; è il tuo capitale di trading, e diventa **a rischio** nel momento in cui passi al live.",
+          "Il costo che davvero si accumula è lo **spread del broker**, prelevato silenziosamente da ogni trade. Quanto ai guadagni pubblicizzati, provengono da **testimonianze, non da risultati verificati**, quindi leggili come una storia piuttosto che come una promessa.",
+        ],
+      },
+      {
+        heading: "Panoramica della conclusione",
+        paragraphs: [
+          "Nova Algo Trading è un servizio di trading AI funzionante con una bassa barriera d'ingresso, una demo utile ed esecuzione tramite broker regolamentati. Le sue promesse di rendimento superano le prove, quindi inizia in piccolo e mantieni aspettative realistiche.",
+          "Nova Algo è una scelta ragionevole per i trader che vogliono un modo semplice, basato su browser, per agire sui segnali di mercato dell'IA. Se cerchi un reddito garantito o completamente passivo, nessuna piattaforma AI, inclusa Nova Algo, può prometterlo, quindi regola le tue aspettative prima di finanziare un conto.",
+          "Inizia con il minimo, tieni attiva la demo mentre impari e tratta ogni rendimento pubblicizzato come un'affermazione piuttosto che una promessa. Così puoi testare Nova Algo sui suoi meriti senza esporre più denaro di quanto puoi permetterti di perdere.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrati",
+        paragraphs: [
+          "Inserisci nome, email, telefono e paese, poi conferma tramite il link di attivazione nella tua casella di posta. L'intero processo è gratuito e richiede pochi minuti.",
+        ],
+      },
+      {
+        heading: "Finanzia il conto",
+        paragraphs: [
+          "Aggiungi il minimo di 250 £ con carta, bonifico bancario o portafoglio elettronico. Inizia dal minimo mentre impari.",
+        ],
+      },
+      {
+        heading: "Configura e fai trading",
+        paragraphs: [
+          "Scegli i tuoi asset, il livello di rischio e i parametri, poi opta per la modalità automatica o manuale. Tieni la demo attiva per la prima settimana come rete di sicurezza.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "BNB", "ADA", "DOGE", "LTC", "USDT", "BCH"],
+    factCheck: {
+      verified: [
+        "Una piattaforma funzionante con un flusso di registrazione semplice",
+        "Un conto demo gratuito è disponibile prima di qualsiasi deposito",
+        "Il deposito minimo di 250 £ è chiaramente indicato",
+        "Gli ordini vengono instradati a broker partner regolamentati",
+        "Il supporto risponde 24 ore su 24",
+      ],
+      unverified: [
+        "I rendimenti pubblicizzati non hanno alcuno storico verificato indipendente",
+        "La piattaforma è giovane, quindi l'affidabilità a lungo termine non è provata",
+        "La metodologia esatta dei segnali non è completamente divulgata",
+        "I tempi di prelievo possono variare in base al broker e alla regione",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual è il deposito minimo su Nova Algo?",
+        answer:
+          "Il minimo è di 250 £. Inizia da lì e aggiungi di più solo quando ti senti a tuo agio con il comportamento della piattaforma.",
+      },
+      {
+        question: "Nova Algo applica commissioni di piattaforma?",
+        answer:
+          "Non ci sono costi lato piattaforma, ma lo spread del broker si applica a ogni ordine che piazzi.",
+      },
+      {
+        question: "C'è un conto demo?",
+        answer:
+          "Sì. Puoi prima fare trading con fondi virtuali, che è il modo più sicuro per imparare prima di rischiare denaro reale.",
+      },
+      {
+        question: "La modalità automatica è davvero senza intervento?",
+        answer:
+          "Non del tutto. L'automazione riduce il lavoro manuale, non il rischio, quindi controlla regolarmente le tue posizioni.",
+      },
+      {
+        question: "Nova Algo è sicuro da usare?",
+        answer:
+          "Sembra una piattaforma autentica con ordini gestiti da broker regolamentati. È ancora giovane con rendimenti non verificati, quindi inizia con il minimo di 250 £ e non fare mai trading con denaro che non puoi permetterti di perdere.",
+      },
+      {
+        question: "Quanto tempo richiedono i prelievi su Nova Algo?",
+        answer:
+          "La piattaforma afferma che i prelievi vengono normalmente elaborati entro 24 ore.",
+      },
+      {
+        question: "Come mi iscrivo a Nova Algo?",
+        answer:
+          "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link inviato via email. L'iscrizione è gratuita.",
+      },
+    ],
+  },
+  "creative-trading-systems": {
+    tagline: "Una piattaforma di trading AI basata su browser che trasforma segnali di mercato automatizzati in operazioni assistite dal broker",
+    badge: "Consigliata",
+    summary:
+      "Creative Trading Systems abbina segnali di mercato guidati dall'IA a un'esecuzione assistita dal broker. La nostra recensione copre la demo gratuita, il deposito minimo di 250 $, le commissioni e la velocità di prelievo, oltre a un verdetto di 4,4/5.",
+    verdict:
+      "Creative Trading Systems fa ciò che promette: genera segnali IA e affida l'esecuzione a broker regolamentati, con un minimo di 250 $ e una demo su cui imparare prima di rischiare denaro reale. Tieni solo i suoi rendimenti di marketing nella giusta prospettiva.",
+    pros: [
+      "La registrazione richiede solo pochi minuti e chiede solo dati di base",
+      "Un conto demo gratuito ti permette di fare pratica prima di rischiare denaro",
+      "Il punto d'ingresso di 250 $ mantiene bassa la barriera",
+      "Il supporto risponde 24 ore su 24 e i prelievi vengono elaborati rapidamente",
+      "I controlli del rischio possono essere regolati in base al tuo stile",
+      "Gli ordini live sono gestiti da broker partner autorizzati",
+    ],
+    cons: [
+      "Le promesse di rendimento sembrano più solide di quanto giustifichi qualsiasi storico verificato",
+      "Definirsi gratuito ignora lo spread del broker che paghi comunque",
+      "Un servizio giovane, quindi l'affidabilità a lungo termine non è provata",
+      "La disponibilità dipende dalla tua regione e dalle regole locali",
+      "Le perdite restano tue, anche quando l'IA sbaglia",
+    ],
+    bestFor: ["Principianti", "Ingresso a basso costo", "Studenti orientati alla demo"],
+    pricing: "Nessuna commissione di piattaforma (si applicano gli spread del broker)",
+    sections: [
+      {
+        heading: "Cos'è Creative Trading Systems?",
+        paragraphs: [
+          "Creative Trading Systems è un servizio basato su browser che analizza i mercati con il machine learning e propone idee di ingresso che puoi eseguire da solo o lasciar gestire automaticamente dal sistema.",
+          "È pensato sia per i principianti sia per i trader esperti. La piattaforma non detiene i tuoi fondi; una rete di broker affiliati esegue ogni ordine.",
+          "La proposta è l'automazione: Creative Trading Systems punta a fare il lavoro pesante analizzando il mercato e proponendo idee di trading, così non devi guardare i grafici tutto il giorno. Supporta una gamma di asset e ti permette di iniziare in piccolo mentre impari.",
+        ],
+      },
+      {
+        heading: "Creative Trading Systems è legittimo o una truffa?",
+        paragraphs: [
+          "Creative Trading Systems si presenta come un prodotto reale e funzionante, non come una truffa. Il sito è curato, la registrazione è semplice e i pagamenti passano attraverso servizi noti e affidabili.",
+          "Essere legittimi non significa però essere redditizi. Il servizio è giovane e i suoi rendimenti promozionali non hanno alcuno storico indipendente, quindi mantieni le aspettative realistiche.",
+          "La domanda più utile è chi esegue davvero i tuoi trade. Creative Trading Systems ti collega a broker partner regolamentati invece di detenere i fondi. Questa struttura è comune tra i servizi legittimi, anche se la tua esperienza dipende comunque dal broker a cui vieni abbinato.",
+        ],
+      },
+      {
+        heading: "Come funziona Creative Trading Systems?",
+        paragraphs: [
+          "Il motore osserva i dati di prezzo live e storici, segnala i setup che soddisfano le sue regole di momentum, quindi ti avvisa o piazza l'ordine automaticamente in base alle tue impostazioni.",
+          "I broker partner aggiungono logica di stop e dimensionamento delle posizioni durante i movimenti volatili. La piattaforma è chiara sul fatto che nessun bot elimina il rischio, quindi consiglia di usare la demo prima di passare al live.",
+        ],
+      },
+      {
+        heading: "Valutazioni di Creative Trading Systems e il nostro verdetto",
+        paragraphs: [
+          "Creative Trading Systems ottiene 4,4 su 5 nella nostra recensione, frutto di test pratici su funzionalità, facilità d'uso, prezzi, supporto e affidabilità.",
+          "Il punto d'ingresso basso, il conto demo e il supporto reattivo sono ciò che è emerso di più. La nostra principale riserva è che le promesse di profitto superano le prove.",
+        ],
+      },
+      {
+        heading: "Costi, deposito minimo e profitto di Creative Trading Systems",
+        paragraphs: [
+          "Quando apri {name} per la prima volta, non viene addebitato nulla in anticipo. La registrazione è **gratuita** e non c'è **alcun abbonamento**. Il **minimo di 250 $** non è una commissione; è il tuo capitale di trading, e diventa **a rischio** nel momento in cui passi al live.",
+          "Il costo che davvero si accumula è lo **spread del broker**, prelevato silenziosamente da ogni trade. Quanto ai guadagni pubblicizzati, provengono da **testimonianze, non da risultati verificati**, quindi leggili come una storia piuttosto che come una promessa.",
+        ],
+      },
+      {
+        heading: "Panoramica della conclusione",
+        paragraphs: [
+          "Creative Trading Systems è un servizio di trading AI funzionante con una bassa barriera d'ingresso, una demo utile ed esecuzione tramite broker regolamentati. Le sue promesse di rendimento superano le prove, quindi inizia in piccolo e mantieni aspettative realistiche.",
+          "È una scelta ragionevole per i trader che vogliono un modo semplice, basato su browser, per agire sui segnali di mercato dell'IA. Se cerchi un reddito garantito o completamente passivo, nessuna piattaforma AI può prometterlo, quindi regola le tue aspettative prima di finanziare un conto.",
+          "Inizia con il minimo, tieni attiva la demo mentre impari e tratta ogni rendimento pubblicizzato come un'affermazione piuttosto che una promessa. Così puoi testare Creative Trading Systems sui suoi meriti senza esporre più denaro di quanto puoi permetterti di perdere.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrati",
+        paragraphs: [
+          "Inserisci nome, email, telefono e paese, poi conferma tramite il link di attivazione nella tua casella di posta. L'intero processo è gratuito e richiede pochi minuti.",
+        ],
+      },
+      {
+        heading: "Finanzia il conto",
+        paragraphs: [
+          "Aggiungi il minimo di 250 $ con carta, bonifico bancario o portafoglio elettronico. Inizia dal minimo mentre impari.",
+        ],
+      },
+      {
+        heading: "Configura e fai trading",
+        paragraphs: [
+          "Scegli i tuoi asset, il livello di rischio e i parametri, poi opta per la modalità automatica o manuale. Tieni la demo attiva per la prima settimana come rete di sicurezza.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "SOL", "BNB", "XRP", "ADA", "DOGE", "LTC", "USDT", "BCH"],
+    factCheck: {
+      verified: [
+        "Una piattaforma funzionante con un flusso di registrazione semplice",
+        "Un conto demo gratuito è disponibile prima di qualsiasi deposito",
+        "Il deposito minimo di 250 $ è chiaramente indicato",
+        "Gli ordini vengono instradati a broker partner regolamentati",
+        "Il supporto risponde 24 ore su 24",
+      ],
+      unverified: [
+        "I rendimenti pubblicizzati non hanno alcuno storico verificato indipendente",
+        "La piattaforma è giovane, quindi l'affidabilità a lungo termine non è provata",
+        "La metodologia esatta dei segnali non è completamente divulgata",
+        "I tempi di prelievo possono variare in base al broker e alla regione",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual è il deposito minimo su Creative Trading Systems?",
+        answer:
+          "Il minimo è di 250 $. Inizia da lì e aggiungi di più solo quando ti senti a tuo agio con il comportamento della piattaforma.",
+      },
+      {
+        question: "Creative Trading Systems applica commissioni di piattaforma?",
+        answer:
+          "Non ci sono costi lato piattaforma, ma lo spread del broker si applica a ogni ordine che piazzi.",
+      },
+      {
+        question: "C'è un conto demo?",
+        answer:
+          "Sì. Puoi prima fare trading con fondi virtuali, che è il modo più sicuro per imparare prima di rischiare denaro reale.",
+      },
+      {
+        question: "La modalità automatica è davvero senza intervento?",
+        answer:
+          "Non del tutto. L'automazione riduce il lavoro manuale, non il rischio, quindi controlla regolarmente le tue posizioni.",
+      },
+      {
+        question: "Creative Trading Systems è sicuro da usare?",
+        answer:
+          "Sembra una piattaforma autentica con ordini gestiti da broker regolamentati. È ancora giovane con rendimenti non verificati, quindi inizia con il minimo di 250 $ e non fare mai trading con denaro che non puoi permetterti di perdere.",
+      },
+      {
+        question: "Quanto tempo richiedono i prelievi?",
+        answer:
+          "La piattaforma afferma che i prelievi vengono normalmente elaborati entro 24 ore.",
+      },
+      {
+        question: "Come mi iscrivo?",
+        answer:
+          "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link inviato via email. L'iscrizione è gratuita.",
+      },
+    ],
+  },
   "zukunft-treuhand": {
     tagline:
       "Analisi di mercato AI e trading automatizzato per gli investitori australiani, da A$250",
@@ -4811,6 +5101,1320 @@ export const itReviews: Record<string, ReviewL10n> = {
         question: "Come mi iscrivo a OraclHashTrx?",
         answer:
           "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link ricevuto per email. L'iscrizione è gratuita.",
+      },
+    ],
+  },
+  "sirexohault": {
+    tagline:
+      "Una piattaforma di trading AI basata su browser che trasforma segnali di mercato automatizzati in operazioni assistite dal broker",
+    badge: "Consigliata",
+    summary:
+      "Sirexohault abbina segnali di mercato guidati dall'IA a un'esecuzione assistita dal broker. La nostra recensione copre la demo gratuita, il deposito minimo di 250 $, le commissioni e la velocità di prelievo, oltre a un verdetto di 4,4/5.",
+    verdict:
+      "Sirexohault fa ciò che promette: genera segnali IA e affida l'esecuzione a broker regolamentati, con un minimo di 250 $ e una demo su cui imparare prima di rischiare denaro reale. Tieni solo i suoi rendimenti di marketing nella giusta prospettiva.",
+    pros: [
+      "La registrazione richiede solo pochi minuti e chiede solo dati di base",
+      "Un conto demo gratuito ti permette di fare pratica prima di rischiare denaro",
+      "Il punto d'ingresso di 250 $ mantiene bassa la barriera",
+      "Il supporto risponde 24 ore su 24 e i prelievi vengono elaborati rapidamente",
+      "I controlli del rischio possono essere regolati in base al tuo stile",
+      "Gli ordini live sono gestiti da broker partner autorizzati",
+    ],
+    cons: [
+      "Le promesse di rendimento sembrano più solide di quanto giustifichi qualsiasi storico verificato",
+      "Definirsi gratuito ignora lo spread del broker che paghi comunque",
+      "Un servizio giovane, quindi l'affidabilità a lungo termine non è provata",
+      "La disponibilità dipende dalla tua regione e dalle regole locali",
+      "Le perdite restano tue, anche quando l'IA sbaglia",
+    ],
+    bestFor: ["Principianti", "Ingresso a basso costo", "Studenti orientati alla demo"],
+    pricing: "Nessuna commissione di piattaforma (si applicano gli spread del broker)",
+    sections: [
+      {
+        heading: "Cos'è Sirexohault?",
+        paragraphs: [
+          "Sirexohault è un servizio basato su browser che analizza i mercati con il machine learning e propone idee di ingresso che puoi eseguire da solo o lasciar gestire automaticamente dal sistema.",
+          "È pensato sia per i principianti sia per i trader esperti. La piattaforma non detiene i tuoi fondi; una rete di broker affiliati esegue ogni ordine.",
+          "La proposta è l'automazione: Sirexohault punta a fare il lavoro pesante analizzando il mercato e proponendo idee di trading, così non devi guardare i grafici tutto il giorno. Supporta una gamma di asset e ti permette di iniziare in piccolo mentre impari.",
+        ],
+      },
+      {
+        heading: "Sirexohault è legittimo o una truffa?",
+        paragraphs: [
+          "Sirexohault si presenta come un prodotto reale e funzionante, non come una truffa. Il sito è curato, la registrazione è semplice e i pagamenti passano attraverso servizi noti e affidabili.",
+          "Essere legittimi non significa però essere redditizi. Il servizio è giovane e i suoi rendimenti promozionali non hanno alcuno storico indipendente, quindi mantieni le aspettative realistiche.",
+          "La domanda più utile è chi esegue davvero i tuoi trade. Sirexohault ti collega a broker partner regolamentati invece di detenere i fondi. Questa struttura è comune tra i servizi legittimi, anche se la tua esperienza dipende comunque dal broker a cui vieni abbinato.",
+        ],
+      },
+      {
+        heading: "Come funziona Sirexohault?",
+        paragraphs: [
+          "Il motore osserva i dati di prezzo live e storici, segnala i setup che soddisfano le sue regole di momentum, quindi ti avvisa o piazza l'ordine automaticamente in base alle tue impostazioni.",
+          "I broker partner aggiungono logica di stop e dimensionamento delle posizioni durante i movimenti volatili. La piattaforma è chiara sul fatto che nessun bot elimina il rischio, quindi consiglia di usare la demo prima di passare al live.",
+        ],
+      },
+      {
+        heading: "Valutazioni di Sirexohault e il nostro verdetto",
+        paragraphs: [
+          "Sirexohault ottiene 4,4 su 5 nella nostra recensione, frutto di test pratici su funzionalità, facilità d'uso, prezzi, supporto e affidabilità.",
+          "Il punto d'ingresso basso, il conto demo e il supporto reattivo sono ciò che è emerso di più. La nostra principale riserva è che le promesse di profitto superano le prove.",
+        ],
+      },
+      {
+        heading: "Costi, deposito minimo e profitto di Sirexohault",
+        paragraphs: [
+          "Quando apri {name} per la prima volta, non viene addebitato nulla in anticipo. La registrazione è **gratuita** e non c'è **alcun abbonamento**. Il **minimo di 250 $** non è una commissione; è il tuo capitale di trading, e diventa **a rischio** nel momento in cui passi al live.",
+          "Il costo che davvero si accumula è lo **spread del broker**, prelevato silenziosamente da ogni trade. Quanto ai guadagni pubblicizzati, provengono da **testimonianze, non da risultati verificati**, quindi leggili come una storia piuttosto che come una promessa.",
+        ],
+      },
+      {
+        heading: "Panoramica della conclusione",
+        paragraphs: [
+          "Sirexohault è un servizio di trading AI funzionante con una bassa barriera d'ingresso, una demo utile ed esecuzione tramite broker regolamentati. Le sue promesse di rendimento superano le prove, quindi inizia in piccolo e mantieni aspettative realistiche.",
+          "È una scelta ragionevole per i trader che vogliono un modo semplice, basato su browser, per agire sui segnali di mercato dell'IA. Se cerchi un reddito garantito o completamente passivo, nessuna piattaforma AI può prometterlo, quindi regola le tue aspettative prima di finanziare un conto.",
+          "Inizia con il minimo, tieni attiva la demo mentre impari e tratta ogni rendimento pubblicizzato come un'affermazione piuttosto che una promessa. Così puoi testare Sirexohault sui suoi meriti senza esporre più denaro di quanto puoi permetterti di perdere.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrati",
+        paragraphs: [
+          "Inserisci nome, email, telefono e paese, poi conferma tramite il link di attivazione nella tua casella di posta. L'intero processo è gratuito e richiede pochi minuti.",
+        ],
+      },
+      {
+        heading: "Finanzia il conto",
+        paragraphs: [
+          "Aggiungi il minimo di 250 $ con carta, bonifico bancario o portafoglio elettronico. Inizia dal minimo mentre impari.",
+        ],
+      },
+      {
+        heading: "Configura e fai trading",
+        paragraphs: [
+          "Scegli i tuoi asset, il livello di rischio e i parametri, poi opta per la modalità automatica o manuale. Tieni la demo attiva per la prima settimana come rete di sicurezza.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "SOL", "BNB", "XRP", "ADA", "DOGE", "LTC", "USDT", "BCH"],
+    factCheck: {
+      verified: [
+        "Una piattaforma funzionante con un flusso di registrazione semplice",
+        "Un conto demo gratuito è disponibile prima di qualsiasi deposito",
+        "Il deposito minimo di 250 $ è chiaramente indicato",
+        "Gli ordini vengono instradati a broker partner regolamentati",
+        "Il supporto risponde 24 ore su 24",
+      ],
+      unverified: [
+        "I rendimenti pubblicizzati non hanno uno storico verificato indipendente",
+        "La piattaforma è giovane, quindi l'affidabilità a lungo termine non è provata",
+        "La metodologia esatta dei segnali non è completamente divulgata",
+        "I tempi di prelievo possono variare in base al broker e alla regione",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual è il deposito minimo su Sirexohault?",
+        answer:
+          "Il minimo è di 250 $. Inizia da lì e aggiungi di più solo quando ti senti a tuo agio con il comportamento della piattaforma.",
+      },
+      {
+        question: "Sirexohault applica commissioni di piattaforma?",
+        answer:
+          "Non ci sono costi lato piattaforma, ma lo spread del broker si applica a ogni ordine che piazzi.",
+      },
+      {
+        question: "C'è un conto demo?",
+        answer:
+          "Sì. Puoi prima fare trading con fondi virtuali, che è il modo più sicuro per imparare prima di rischiare denaro reale.",
+      },
+      {
+        question: "La modalità automatica è davvero senza intervento?",
+        answer:
+          "Non del tutto. L'automazione riduce il lavoro manuale, non il rischio, quindi controlla regolarmente le tue posizioni.",
+      },
+      {
+        question: "Sirexohault è sicuro da usare?",
+        answer:
+          "Sembra una piattaforma autentica con ordini gestiti da broker regolamentati. È ancora giovane con rendimenti non verificati, quindi inizia con il minimo di 250 $ e non fare mai trading con denaro che non puoi permetterti di perdere.",
+      },
+      {
+        question: "Quanto tempo richiedono i prelievi?",
+        answer:
+          "La piattaforma afferma che i prelievi vengono normalmente elaborati entro 24 ore.",
+      },
+      {
+        question: "Come mi iscrivo?",
+        answer:
+          "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link inviato via email. L'iscrizione è gratuita.",
+      },
+    ],
+  },
+  "mirevuno-ai": {
+    tagline:
+      "Una piattaforma di trading AI basata su browser che abbina segnali di machine learning a un'esecuzione assistita dal broker",
+    badge: "Consigliata",
+    summary:
+      "Mirevuno AI abbina segnali di mercato guidati dall'IA a un'esecuzione assistita dal broker. La nostra recensione copre la demo gratuita, il deposito minimo di 250 $, le commissioni e la velocità di prelievo, oltre a un verdetto di 4,5/5.",
+    verdict:
+      "Mirevuno AI fa esattamente ciò che promette: genera segnali IA e affida l'esecuzione a broker regolamentati, con un minimo di 250 $ e una demo su cui imparare prima di rischiare denaro reale. Non scambiare però i suoi rendimenti di marketing per una promessa.",
+    pros: [
+      "La registrazione è rapida e chiede solo dati di base",
+      "Un conto demo gratuito ti permette di fare pratica prima di rischiare denaro reale",
+      "Il minimo di 250 $ mantiene bassa la barriera d'ingresso",
+      "Il supporto risponde rapidamente e i prelievi vengono elaborati entro 24 ore",
+      "I controlli del rischio possono essere regolati in base al tuo livello di comfort",
+      "Gli ordini live sono gestiti da broker partner regolamentati",
+    ],
+    cons: [
+      "I rendimenti pubblicizzati sembrano più solidi di quanto giustifichi qualsiasi storico verificato",
+      "Definirsi gratuito ignora lo spread del broker che paghi comunque",
+      "Una piattaforma giovane con uno storico a lungo termine limitato",
+      "La disponibilità dipende dalla tua regione e dalle regole locali",
+      "Le perdite restano tue, anche quando l'IA sbaglia",
+    ],
+    bestFor: ["Principianti", "Ingresso a basso costo", "Studenti orientati alla demo"],
+    pricing: "Nessuna commissione di piattaforma (si applicano gli spread del broker)",
+    sections: [
+      {
+        heading: "Cos'è Mirevuno AI?",
+        paragraphs: [
+          "Mirevuno AI è un servizio basato su browser che analizza i mercati con il machine learning e propone idee di ingresso che puoi eseguire da solo o lasciar gestire automaticamente dal sistema.",
+          "È pensato sia per i principianti sia per i trader esperti. La piattaforma stessa non detiene i tuoi fondi; una rete di broker affiliati interviene per eseguire ogni ordine.",
+          "La proposta è costruita attorno all'automazione. Mirevuno AI punta a fare il lavoro pesante analizzando il mercato e proponendo idee di trading, così non devi guardare i grafici tutto il giorno. Supporta una gamma di asset e ti permette di iniziare con un piccolo deposito mentre impari.",
+        ],
+      },
+      {
+        heading: "Mirevuno AI è legittima o una truffa?",
+        paragraphs: [
+          "Mirevuno AI si presenta come un prodotto reale e funzionante, non come una truffa. Il sito è curato, la registrazione è semplice e i pagamenti passano attraverso servizi noti e affidabili.",
+          "Essere legittimi non significa però essere redditizi. Il servizio è giovane e i suoi rendimenti promozionali non hanno alcuno storico indipendente, quindi mantieni le aspettative realistiche.",
+          "La domanda più utile è chi esegue davvero i tuoi trade. Mirevuno AI ti collega a broker partner regolamentati invece di detenere i fondi, e i pagamenti passano attraverso provider noti e affidabili. Questa struttura è comune tra i servizi legittimi, anche se significa che la tua esperienza dipende dal broker a cui vieni abbinato.",
+        ],
+      },
+      {
+        heading: "Come funziona Mirevuno AI?",
+        paragraphs: [
+          "Il motore osserva i dati di prezzo live e storici, segnala i setup che soddisfano le sue regole di momentum, quindi ti avvisa o piazza l'ordine automaticamente in base alle tue impostazioni.",
+          "I broker partner aggiungono logica di stop e dimensionamento delle posizioni durante i movimenti volatili. La piattaforma è chiara sul fatto che nessun bot elimina il rischio, quindi consiglia di usare la demo prima di passare al live.",
+        ],
+      },
+      {
+        heading: "Valutazioni di Mirevuno AI e il nostro verdetto",
+        paragraphs: [
+          "Mirevuno AI ottiene 4,5 su 5 nella nostra recensione, frutto di test pratici su funzionalità, facilità d'uso, prezzi, supporto e affidabilità.",
+          "Il punto d'ingresso basso, il conto demo e il supporto reattivo sono ciò che è emerso di più. La nostra principale riserva è che le promesse di profitto superano le prove.",
+        ],
+      },
+      {
+        heading: "Costi, deposito minimo e profitto di Mirevuno AI",
+        paragraphs: [
+          "Quando apri {name} per la prima volta, non viene addebitato nulla in anticipo. La registrazione è **gratuita** e non c'è **alcun abbonamento** di cui preoccuparsi. Il **minimo di 250 $** non è una commissione; è il tuo capitale di trading, e diventa **a rischio** nel momento in cui passi al live.",
+          "Il costo che davvero si accumula è lo **spread del broker**, prelevato silenziosamente da ogni trade. Quanto ai guadagni pubblicizzati, provengono da **testimonianze, non da risultati verificati**, quindi leggili come una storia piuttosto che come una promessa.",
+        ],
+      },
+      {
+        heading: "Panoramica della conclusione",
+        paragraphs: [
+          "Mirevuno AI è un servizio di trading AI funzionante con una bassa barriera d'ingresso, una demo utile ed esecuzione tramite broker regolamentati. Le sue promesse di rendimento superano le prove, quindi inizia in piccolo e mantieni aspettative realistiche.",
+          "Mirevuno AI è una scelta ragionevole per i trader che vogliono un modo semplice, basato su browser, per agire sui segnali di mercato dell'IA. Se cerchi un reddito garantito o completamente passivo, nessuna piattaforma AI può prometterlo, quindi regola le tue aspettative prima di finanziare un conto.",
+          "Inizia con il minimo, tieni attiva la demo mentre impari e tratta ogni rendimento pubblicizzato come un'affermazione piuttosto che una promessa. Così puoi testare Mirevuno AI sui suoi meriti senza esporre più denaro di quanto puoi permetterti di perdere.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrati",
+        paragraphs: [
+          "Inserisci nome, email, telefono e paese, poi conferma tramite il link di attivazione nella tua casella di posta. L'intero processo è gratuito e richiede pochi minuti.",
+        ],
+      },
+      {
+        heading: "Finanzia il conto",
+        paragraphs: [
+          "Aggiungi il minimo di 250 $ con carta, bonifico bancario o portafoglio elettronico. Inizia dal minimo mentre impari.",
+        ],
+      },
+      {
+        heading: "Configura e fai trading",
+        paragraphs: [
+          "Scegli i tuoi asset, il livello di rischio e i parametri, poi opta per la modalità automatica o manuale. Tieni la demo attiva per la prima settimana come rete di sicurezza.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "USDC", "BNB"],
+    factCheck: {
+      verified: [
+        "Una piattaforma funzionante con un flusso di registrazione semplice",
+        "Un conto demo gratuito è disponibile prima di qualsiasi deposito",
+        "Il deposito minimo di 250 $ è chiaramente indicato",
+        "Gli ordini vengono instradati a broker partner regolamentati",
+        "Il supporto risponde 24 ore su 24",
+      ],
+      unverified: [
+        "I rendimenti pubblicizzati non hanno uno storico verificato indipendente",
+        "La piattaforma è giovane, quindi l'affidabilità a lungo termine non è provata",
+        "La metodologia esatta dei segnali non è completamente divulgata",
+        "I tempi di prelievo possono variare in base al broker e alla regione",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual è il deposito minimo su Mirevuno AI?",
+        answer:
+          "Il minimo è di 250 $. Inizia da lì e aggiungi di più solo quando ti senti a tuo agio con il comportamento della piattaforma.",
+      },
+      {
+        question: "Mirevuno AI applica commissioni di piattaforma?",
+        answer:
+          "Non ci sono costi lato piattaforma, ma lo spread del broker si applica a ogni ordine che piazzi.",
+      },
+      {
+        question: "C'è un conto demo?",
+        answer:
+          "Sì. Puoi prima fare trading con fondi virtuali, che è il modo più sicuro per imparare prima di rischiare denaro reale.",
+      },
+      {
+        question: "La modalità automatica è davvero senza intervento?",
+        answer:
+          "Non del tutto. L'automazione riduce il lavoro manuale, non il rischio, quindi controlla regolarmente le tue posizioni.",
+      },
+      {
+        question: "Mirevuno AI è sicura da usare?",
+        answer:
+          "Sembra una piattaforma autentica con ordini gestiti da broker regolamentati. È ancora giovane con rendimenti non verificati, quindi inizia con il minimo di 250 $ e non fare mai trading con denaro che non puoi permetterti di perdere.",
+      },
+      {
+        question: "Quanto tempo richiedono i prelievi?",
+        answer:
+          "La piattaforma afferma che i prelievi vengono normalmente elaborati entro 24 ore.",
+      },
+      {
+        question: "Come mi iscrivo?",
+        answer:
+          "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link inviato via email. L'iscrizione è gratuita.",
+      },
+    ],
+  },
+  "cambistell": {
+    tagline:
+      "Una piattaforma di trading AI che analizza i mercati e affida l'esecuzione a broker partner regolamentati",
+    badge: "Consigliata",
+    summary:
+      "Cambistell abbina segnali di mercato guidati dall'IA a un'esecuzione assistita dal broker. La nostra recensione copre la demo gratuita, il deposito minimo di 250 $, le commissioni e la velocità di prelievo, oltre a un verdetto di 4,3/5.",
+    verdict:
+      "Cambistell fa ciò che promette: genera segnali IA e affida l'esecuzione a broker regolamentati, con un minimo di 250 $ e una demo su cui imparare prima di rischiare denaro reale. Tieni solo i suoi rendimenti di marketing nella giusta prospettiva.",
+    pros: [
+      "La registrazione richiede solo pochi minuti e chiede solo dati di base",
+      "Un conto demo gratuito ti permette di fare pratica prima di rischiare denaro",
+      "Il punto d'ingresso di 250 $ mantiene bassa la barriera",
+      "Il supporto risponde 24 ore su 24 e i prelievi vengono elaborati rapidamente",
+      "I controlli del rischio possono essere regolati in base al tuo stile",
+      "Gli ordini live sono gestiti da broker partner autorizzati",
+    ],
+    cons: [
+      "Le promesse di rendimento sembrano più solide di quanto giustifichi qualsiasi storico verificato",
+      "Definirsi gratuito ignora lo spread del broker che paghi comunque",
+      "Un servizio giovane, quindi l'affidabilità a lungo termine non è provata",
+      "La disponibilità dipende dalla tua regione e dalle regole locali",
+      "Le perdite restano tue, anche quando l'IA sbaglia",
+    ],
+    bestFor: ["Principianti", "Ingresso a basso costo", "Studenti orientati alla demo"],
+    pricing: "Nessuna commissione di piattaforma (si applicano gli spread del broker)",
+    sections: [
+      {
+        heading: "Cos'è Cambistell?",
+        paragraphs: [
+          "Cambistell è un servizio basato su browser che analizza i mercati con il machine learning e propone idee di ingresso che puoi eseguire da solo o lasciar gestire automaticamente dal sistema.",
+          "È pensato sia per i principianti sia per i trader esperti. La piattaforma non detiene i tuoi fondi; una rete di broker affiliati esegue ogni ordine.",
+          "La proposta è l'automazione: Cambistell punta a fare il lavoro pesante analizzando il mercato e proponendo idee di trading, così non devi guardare i grafici tutto il giorno. Supporta una gamma di asset e ti permette di iniziare in piccolo mentre impari.",
+        ],
+      },
+      {
+        heading: "Cambistell è legittima o una truffa?",
+        paragraphs: [
+          "Cambistell si presenta come un prodotto reale e funzionante, non come una truffa. Il sito è curato, la registrazione è semplice e i pagamenti passano attraverso servizi noti e affidabili.",
+          "Essere legittimi non significa però essere redditizi. Il servizio è giovane e i suoi rendimenti promozionali non hanno alcuno storico indipendente, quindi mantieni le aspettative realistiche.",
+          "La domanda più utile è chi esegue davvero i tuoi trade. Cambistell ti collega a broker partner regolamentati invece di detenere i fondi. Questa struttura è comune tra i servizi legittimi, anche se la tua esperienza dipende comunque dal broker a cui vieni abbinato.",
+        ],
+      },
+      {
+        heading: "Come funziona Cambistell?",
+        paragraphs: [
+          "Il motore osserva i dati di prezzo live e storici, segnala i setup che soddisfano le sue regole di momentum, quindi ti avvisa o piazza l'ordine automaticamente in base alle tue impostazioni.",
+          "I broker partner aggiungono logica di stop e dimensionamento delle posizioni durante i movimenti volatili. La piattaforma è chiara sul fatto che nessun bot elimina il rischio, quindi consiglia di usare la demo prima di passare al live.",
+        ],
+      },
+      {
+        heading: "Valutazioni di Cambistell e il nostro verdetto",
+        paragraphs: [
+          "Cambistell ottiene 4,3 su 5 nella nostra recensione, frutto di test pratici su funzionalità, facilità d'uso, prezzi, supporto e affidabilità.",
+          "Il punto d'ingresso basso, il conto demo e il supporto reattivo sono ciò che è emerso di più. La nostra principale riserva è che le promesse di profitto superano le prove.",
+        ],
+      },
+      {
+        heading: "Costi, deposito minimo e profitto di Cambistell",
+        paragraphs: [
+          "Quando apri {name} per la prima volta, non viene addebitato nulla in anticipo. La registrazione è **gratuita** e non c'è **alcun abbonamento**. Il **minimo di 250 $** non è una commissione; è il tuo capitale di trading, e diventa **a rischio** nel momento in cui passi al live.",
+          "Il costo che davvero si accumula è lo **spread del broker**, prelevato silenziosamente da ogni trade. Quanto ai guadagni pubblicizzati, provengono da **testimonianze, non da risultati verificati**, quindi leggili come una storia piuttosto che come una promessa.",
+        ],
+      },
+      {
+        heading: "Panoramica della conclusione",
+        paragraphs: [
+          "Cambistell è un servizio di trading AI funzionante con una bassa barriera d'ingresso, una demo utile ed esecuzione tramite broker regolamentati. Le sue promesse di rendimento superano le prove, quindi inizia in piccolo e mantieni aspettative realistiche.",
+          "È una scelta ragionevole per i trader che vogliono un modo semplice, basato su browser, per agire sui segnali di mercato dell'IA. Se cerchi un reddito garantito o completamente passivo, nessuna piattaforma AI può prometterlo, quindi regola le tue aspettative prima di finanziare un conto.",
+          "Inizia con il minimo, tieni attiva la demo mentre impari e tratta ogni rendimento pubblicizzato come un'affermazione piuttosto che una promessa. Così puoi testare Cambistell sui suoi meriti senza esporre più denaro di quanto puoi permetterti di perdere.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrati",
+        paragraphs: [
+          "Inserisci nome, email, telefono e paese, poi conferma tramite il link di attivazione nella tua casella di posta. L'intero processo è gratuito e richiede pochi minuti.",
+        ],
+      },
+      {
+        heading: "Finanzia il conto",
+        paragraphs: [
+          "Aggiungi il minimo di 250 $ con carta, bonifico bancario o portafoglio elettronico. Inizia dal minimo mentre impari.",
+        ],
+      },
+      {
+        heading: "Configura e fai trading",
+        paragraphs: [
+          "Scegli i tuoi asset, il livello di rischio e i parametri, poi opta per la modalità automatica o manuale. Tieni la demo attiva per la prima settimana come rete di sicurezza.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "SOL", "ADA", "XRP", "DOGE", "LTC", "USDT", "BCH", "LINK"],
+    factCheck: {
+      verified: [
+        "Una piattaforma funzionante con un flusso di registrazione semplice",
+        "Un conto demo gratuito è disponibile prima di qualsiasi deposito",
+        "Il deposito minimo di 250 $ è chiaramente indicato",
+        "Gli ordini vengono instradati a broker partner regolamentati",
+        "Il supporto risponde 24 ore su 24",
+      ],
+      unverified: [
+        "I rendimenti pubblicizzati non hanno uno storico verificato indipendente",
+        "La piattaforma è giovane, quindi l'affidabilità a lungo termine non è provata",
+        "La metodologia esatta dei segnali non è completamente divulgata",
+        "I tempi di prelievo possono variare in base al broker e alla regione",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual è il deposito minimo su Cambistell?",
+        answer:
+          "Il minimo è di 250 $. Inizia da lì e aggiungi di più solo quando ti senti a tuo agio con il comportamento della piattaforma.",
+      },
+      {
+        question: "Cambistell applica commissioni di piattaforma?",
+        answer:
+          "Non ci sono costi lato piattaforma, ma lo spread del broker si applica a ogni ordine che piazzi.",
+      },
+      {
+        question: "C'è un conto demo?",
+        answer:
+          "Sì. Puoi prima fare trading con fondi virtuali, che è il modo più sicuro per imparare prima di rischiare denaro reale.",
+      },
+      {
+        question: "La modalità automatica è davvero senza intervento?",
+        answer:
+          "Non del tutto. L'automazione riduce il lavoro manuale, non il rischio, quindi controlla regolarmente le tue posizioni.",
+      },
+      {
+        question: "Cambistell è sicura da usare?",
+        answer:
+          "Sembra una piattaforma autentica con ordini gestiti da broker regolamentati. È ancora giovane con rendimenti non verificati, quindi inizia con il minimo di 250 $ e non fare mai trading con denaro che non puoi permetterti di perdere.",
+      },
+      {
+        question: "Quanto tempo richiedono i prelievi?",
+        answer:
+          "La piattaforma afferma che i prelievi vengono normalmente elaborati entro 24 ore.",
+      },
+      {
+        question: "Come mi iscrivo?",
+        answer:
+          "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link inviato via email. L'iscrizione è gratuita.",
+      },
+    ],
+  },
+  "clear-stakevalence": {
+    tagline:
+      "Un servizio di trading AI basato su browser che trasforma segnali automatizzati in operazioni assistite dal broker",
+    badge: "Consigliata",
+    summary:
+      "Clear Stakevalence abbina segnali di mercato guidati dall'IA a un'esecuzione assistita dal broker. La nostra recensione copre la demo gratuita, il deposito minimo di 250 $, le commissioni e la velocità di prelievo, oltre a un verdetto di 4,2/5.",
+    verdict:
+      "Clear Stakevalence fa ciò che promette: genera segnali IA e affida l'esecuzione a broker regolamentati, con un minimo di 250 $ e una demo su cui imparare prima di rischiare denaro reale. Tieni solo i suoi rendimenti di marketing nella giusta prospettiva.",
+    pros: [
+      "La registrazione richiede solo pochi minuti e chiede solo dati di base",
+      "Un conto demo gratuito ti permette di fare pratica prima di rischiare denaro",
+      "Il punto d'ingresso di 250 $ mantiene bassa la barriera",
+      "Il supporto risponde 24 ore su 24 e i prelievi vengono elaborati rapidamente",
+      "I controlli del rischio possono essere regolati in base al tuo stile",
+      "Gli ordini live sono gestiti da broker partner autorizzati",
+    ],
+    cons: [
+      "Le promesse di rendimento sembrano più solide di quanto giustifichi qualsiasi storico verificato",
+      "Definirsi gratuito ignora lo spread del broker che paghi comunque",
+      "Un servizio giovane, quindi l'affidabilità a lungo termine non è provata",
+      "La disponibilità dipende dalla tua regione e dalle regole locali",
+      "Le perdite restano tue, anche quando l'IA sbaglia",
+    ],
+    bestFor: ["Principianti", "Ingresso a basso costo", "Studenti orientati alla demo"],
+    pricing: "Nessuna commissione di piattaforma (si applicano gli spread del broker)",
+    sections: [
+      {
+        heading: "Cos'è Clear Stakevalence?",
+        paragraphs: [
+          "Clear Stakevalence è un servizio basato su browser che analizza i mercati con il machine learning e propone idee di ingresso che puoi eseguire da solo o lasciar gestire automaticamente dal sistema.",
+          "È pensato sia per i principianti sia per i trader esperti. La piattaforma non detiene i tuoi fondi; una rete di broker affiliati esegue ogni ordine.",
+          "La proposta è l'automazione: Clear Stakevalence punta a fare il lavoro pesante analizzando il mercato e proponendo idee di trading, così non devi guardare i grafici tutto il giorno. Supporta una gamma di asset e ti permette di iniziare in piccolo mentre impari.",
+        ],
+      },
+      {
+        heading: "Clear Stakevalence è legittima o una truffa?",
+        paragraphs: [
+          "Clear Stakevalence si presenta come un prodotto reale e funzionante, non come una truffa. Il sito è curato, la registrazione è semplice e i pagamenti passano attraverso servizi noti e affidabili.",
+          "Essere legittimi non significa però essere redditizi. Il servizio è giovane e i suoi rendimenti promozionali non hanno alcuno storico indipendente, quindi mantieni le aspettative realistiche.",
+          "La domanda più utile è chi esegue davvero i tuoi trade. Clear Stakevalence ti collega a broker partner regolamentati invece di detenere i fondi. Questa struttura è comune tra i servizi legittimi, anche se la tua esperienza dipende comunque dal broker a cui vieni abbinato.",
+        ],
+      },
+      {
+        heading: "Come funziona Clear Stakevalence?",
+        paragraphs: [
+          "Il motore osserva i dati di prezzo live e storici, segnala i setup che soddisfano le sue regole di momentum, quindi ti avvisa o piazza l'ordine automaticamente in base alle tue impostazioni.",
+          "I broker partner aggiungono logica di stop e dimensionamento delle posizioni durante i movimenti volatili. La piattaforma è chiara sul fatto che nessun bot elimina il rischio, quindi consiglia di usare la demo prima di passare al live.",
+        ],
+      },
+      {
+        heading: "Valutazioni di Clear Stakevalence e il nostro verdetto",
+        paragraphs: [
+          "Clear Stakevalence ottiene 4,2 su 5 nella nostra recensione, frutto di test pratici su funzionalità, facilità d'uso, prezzi, supporto e affidabilità.",
+          "Il punto d'ingresso basso, il conto demo e il supporto reattivo sono ciò che è emerso di più. La nostra principale riserva è che le promesse di profitto superano le prove.",
+        ],
+      },
+      {
+        heading: "Costi, deposito minimo e profitto di Clear Stakevalence",
+        paragraphs: [
+          "Quando apri {name} per la prima volta, non viene addebitato nulla in anticipo. La registrazione è **gratuita** e non c'è **alcun abbonamento**. Il **minimo di 250 $** non è una commissione; è il tuo capitale di trading, e diventa **a rischio** nel momento in cui passi al live.",
+          "Il costo che davvero si accumula è lo **spread del broker**, prelevato silenziosamente da ogni trade. Quanto ai guadagni pubblicizzati, provengono da **testimonianze, non da risultati verificati**, quindi leggili come una storia piuttosto che come una promessa.",
+        ],
+      },
+      {
+        heading: "Panoramica della conclusione",
+        paragraphs: [
+          "Clear Stakevalence è un servizio di trading AI funzionante con una bassa barriera d'ingresso, una demo utile ed esecuzione tramite broker regolamentati. Le sue promesse di rendimento superano le prove, quindi inizia in piccolo e mantieni aspettative realistiche.",
+          "È una scelta ragionevole per i trader che vogliono un modo semplice, basato su browser, per agire sui segnali di mercato dell'IA. Se cerchi un reddito garantito o completamente passivo, nessuna piattaforma AI può prometterlo, quindi regola le tue aspettative prima di finanziare un conto.",
+          "Inizia con il minimo, tieni attiva la demo mentre impari e tratta ogni rendimento pubblicizzato come un'affermazione piuttosto che una promessa. Così puoi testare Clear Stakevalence sui suoi meriti senza esporre più denaro di quanto puoi permetterti di perdere.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrati",
+        paragraphs: [
+          "Inserisci nome, email, telefono e paese, poi conferma tramite il link di attivazione nella tua casella di posta. L'intero processo è gratuito e richiede pochi minuti.",
+        ],
+      },
+      {
+        heading: "Finanzia il conto",
+        paragraphs: [
+          "Aggiungi il minimo di 250 $ con carta, bonifico bancario o portafoglio elettronico. Inizia dal minimo mentre impari.",
+        ],
+      },
+      {
+        heading: "Configura e fai trading",
+        paragraphs: [
+          "Scegli i tuoi asset, il livello di rischio e i parametri, poi opta per la modalità automatica o manuale. Tieni la demo attiva per la prima settimana come rete di sicurezza.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "USDC", "BNB"],
+    factCheck: {
+      verified: [
+        "Una piattaforma funzionante con un flusso di registrazione semplice",
+        "Un conto demo gratuito è disponibile prima di qualsiasi deposito",
+        "Il deposito minimo di 250 $ è chiaramente indicato",
+        "Gli ordini vengono instradati a broker partner regolamentati",
+        "Il supporto risponde 24 ore su 24",
+      ],
+      unverified: [
+        "I rendimenti pubblicizzati non hanno uno storico verificato indipendente",
+        "La piattaforma è giovane, quindi l'affidabilità a lungo termine non è provata",
+        "La metodologia esatta dei segnali non è completamente divulgata",
+        "I tempi di prelievo possono variare in base al broker e alla regione",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual è il deposito minimo su Clear Stakevalence?",
+        answer:
+          "Il minimo è di 250 $. Inizia da lì e aggiungi di più solo quando ti senti a tuo agio con il comportamento della piattaforma.",
+      },
+      {
+        question: "Clear Stakevalence applica commissioni di piattaforma?",
+        answer:
+          "Non ci sono costi lato piattaforma, ma lo spread del broker si applica a ogni ordine che piazzi.",
+      },
+      {
+        question: "C'è un conto demo?",
+        answer:
+          "Sì. Puoi prima fare trading con fondi virtuali, che è il modo più sicuro per imparare prima di rischiare denaro reale.",
+      },
+      {
+        question: "La modalità automatica è davvero senza intervento?",
+        answer:
+          "Non del tutto. L'automazione riduce il lavoro manuale, non il rischio, quindi controlla regolarmente le tue posizioni.",
+      },
+      {
+        question: "Clear Stakevalence è sicura da usare?",
+        answer:
+          "Sembra una piattaforma autentica con ordini gestiti da broker regolamentati. È ancora giovane con rendimenti non verificati, quindi inizia con il minimo di 250 $ e non fare mai trading con denaro che non puoi permetterti di perdere.",
+      },
+      {
+        question: "Quanto tempo richiedono i prelievi?",
+        answer:
+          "La piattaforma afferma che i prelievi vengono normalmente elaborati entro 24 ore.",
+      },
+      {
+        question: "Come mi iscrivo?",
+        answer:
+          "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link inviato via email. L'iscrizione è gratuita.",
+      },
+    ],
+  },
+  "deft-furthenance": {
+    tagline:
+      "Una piattaforma di trading AI basata su browser che abbina segnali ML all'esecuzione degli ordini tramite broker",
+    badge: "Consigliata",
+    summary:
+      "Deft Furthenance abbina segnali di mercato guidati dall'IA a un'esecuzione assistita dal broker. La nostra recensione copre la demo gratuita, il deposito minimo di 250 $, le commissioni e la velocità di prelievo, oltre a un verdetto di 4,4/5.",
+    verdict:
+      "Deft Furthenance fa ciò che promette: genera segnali IA e affida l'esecuzione a broker regolamentati, con un minimo di 250 $ e una demo su cui imparare prima di rischiare denaro reale. Tieni solo i suoi rendimenti di marketing nella giusta prospettiva.",
+    pros: [
+      "La registrazione richiede solo pochi minuti e chiede solo dati di base",
+      "Un conto demo gratuito ti permette di fare pratica prima di rischiare denaro",
+      "Il punto d'ingresso di 250 $ mantiene bassa la barriera",
+      "Il supporto risponde 24 ore su 24 e i prelievi vengono elaborati rapidamente",
+      "I controlli del rischio possono essere regolati in base al tuo stile",
+      "Gli ordini live sono gestiti da broker partner autorizzati",
+    ],
+    cons: [
+      "Le promesse di rendimento sembrano più solide di quanto giustifichi qualsiasi storico verificato",
+      "Definirsi gratuito ignora lo spread del broker che paghi comunque",
+      "Un servizio giovane, quindi l'affidabilità a lungo termine non è provata",
+      "La disponibilità dipende dalla tua regione e dalle regole locali",
+      "Le perdite restano tue, anche quando l'IA sbaglia",
+    ],
+    bestFor: ["Principianti", "Ingresso a basso costo", "Studenti orientati alla demo"],
+    pricing: "Nessuna commissione di piattaforma (si applicano gli spread del broker)",
+    sections: [
+      {
+        heading: "Cos'è Deft Furthenance?",
+        paragraphs: [
+          "Deft Furthenance è un servizio basato su browser che analizza i mercati con il machine learning e propone idee di ingresso che puoi eseguire da solo o lasciar gestire automaticamente dal sistema.",
+          "È pensato sia per i principianti sia per i trader esperti. La piattaforma non detiene i tuoi fondi; una rete di broker affiliati esegue ogni ordine.",
+          "La proposta è l'automazione: Deft Furthenance punta a fare il lavoro pesante analizzando il mercato e proponendo idee di trading, così non devi guardare i grafici tutto il giorno. Supporta una gamma di asset e ti permette di iniziare in piccolo mentre impari.",
+        ],
+      },
+      {
+        heading: "Deft Furthenance è legittima o una truffa?",
+        paragraphs: [
+          "Deft Furthenance si presenta come un prodotto reale e funzionante, non come una truffa. Il sito è curato, la registrazione è semplice e i pagamenti passano attraverso servizi noti e affidabili.",
+          "Essere legittimi non significa però essere redditizi. Il servizio è giovane e i suoi rendimenti promozionali non hanno alcuno storico indipendente, quindi mantieni le aspettative realistiche.",
+          "La domanda più utile è chi esegue davvero i tuoi trade. Deft Furthenance ti collega a broker partner regolamentati invece di detenere i fondi. Questa struttura è comune tra i servizi legittimi, anche se la tua esperienza dipende comunque dal broker a cui vieni abbinato.",
+        ],
+      },
+      {
+        heading: "Come funziona Deft Furthenance?",
+        paragraphs: [
+          "Il motore osserva i dati di prezzo live e storici, segnala i setup che soddisfano le sue regole di momentum, quindi ti avvisa o piazza l'ordine automaticamente in base alle tue impostazioni.",
+          "I broker partner aggiungono logica di stop e dimensionamento delle posizioni durante i movimenti volatili. La piattaforma è chiara sul fatto che nessun bot elimina il rischio, quindi consiglia di usare la demo prima di passare al live.",
+        ],
+      },
+      {
+        heading: "Valutazioni di Deft Furthenance e il nostro verdetto",
+        paragraphs: [
+          "Deft Furthenance ottiene 4,4 su 5 nella nostra recensione, frutto di test pratici su funzionalità, facilità d'uso, prezzi, supporto e affidabilità.",
+          "Il punto d'ingresso basso, il conto demo e il supporto reattivo sono ciò che è emerso di più. La nostra principale riserva è che le promesse di profitto superano le prove.",
+        ],
+      },
+      {
+        heading: "Costi, deposito minimo e profitto di Deft Furthenance",
+        paragraphs: [
+          "Quando apri {name} per la prima volta, non viene addebitato nulla in anticipo. La registrazione è **gratuita** e non c'è **alcun abbonamento**. Il **minimo di 250 $** non è una commissione; è il tuo capitale di trading, e diventa **a rischio** nel momento in cui passi al live.",
+          "Il costo che davvero si accumula è lo **spread del broker**, prelevato silenziosamente da ogni trade. Quanto ai guadagni pubblicizzati, provengono da **testimonianze, non da risultati verificati**, quindi leggili come una storia piuttosto che come una promessa.",
+        ],
+      },
+      {
+        heading: "Panoramica della conclusione",
+        paragraphs: [
+          "Deft Furthenance è un servizio di trading AI funzionante con una bassa barriera d'ingresso, una demo utile ed esecuzione tramite broker regolamentati. Le sue promesse di rendimento superano le prove, quindi inizia in piccolo e mantieni aspettative realistiche.",
+          "È una scelta ragionevole per i trader che vogliono un modo semplice, basato su browser, per agire sui segnali di mercato dell'IA. Se cerchi un reddito garantito o completamente passivo, nessuna piattaforma AI può prometterlo, quindi regola le tue aspettative prima di finanziare un conto.",
+          "Inizia con il minimo, tieni attiva la demo mentre impari e tratta ogni rendimento pubblicizzato come un'affermazione piuttosto che una promessa. Così puoi testare Deft Furthenance sui suoi meriti senza esporre più denaro di quanto puoi permetterti di perdere.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrati",
+        paragraphs: [
+          "Inserisci nome, email, telefono e paese, poi conferma tramite il link di attivazione nella tua casella di posta. L'intero processo è gratuito e richiede pochi minuti.",
+        ],
+      },
+      {
+        heading: "Finanzia il conto",
+        paragraphs: [
+          "Aggiungi il minimo di 250 $ con carta, bonifico bancario o portafoglio elettronico. Inizia dal minimo mentre impari.",
+        ],
+      },
+      {
+        heading: "Configura e fai trading",
+        paragraphs: [
+          "Scegli i tuoi asset, il livello di rischio e i parametri, poi opta per la modalità automatica o manuale. Tieni la demo attiva per la prima settimana come rete di sicurezza.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "SOL", "BNB", "XRP", "ADA", "DOGE", "LTC", "USDT", "BCH"],
+    factCheck: {
+      verified: [
+        "Una piattaforma funzionante con un flusso di registrazione semplice",
+        "Un conto demo gratuito è disponibile prima di qualsiasi deposito",
+        "Il deposito minimo di 250 $ è chiaramente indicato",
+        "Gli ordini vengono instradati a broker partner regolamentati",
+        "Il supporto risponde 24 ore su 24",
+      ],
+      unverified: [
+        "I rendimenti pubblicizzati non hanno uno storico verificato indipendente",
+        "La piattaforma è giovane, quindi l'affidabilità a lungo termine non è provata",
+        "La metodologia esatta dei segnali non è completamente divulgata",
+        "I tempi di prelievo possono variare in base al broker e alla regione",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual è il deposito minimo su Deft Furthenance?",
+        answer:
+          "Il minimo è di 250 $. Inizia da lì e aggiungi di più solo quando ti senti a tuo agio con il comportamento della piattaforma.",
+      },
+      {
+        question: "Deft Furthenance applica commissioni di piattaforma?",
+        answer:
+          "Non ci sono costi lato piattaforma, ma lo spread del broker si applica a ogni ordine che piazzi.",
+      },
+      {
+        question: "C'è un conto demo?",
+        answer:
+          "Sì. Puoi prima fare trading con fondi virtuali, che è il modo più sicuro per imparare prima di rischiare denaro reale.",
+      },
+      {
+        question: "La modalità automatica è davvero senza intervento?",
+        answer:
+          "Non del tutto. L'automazione riduce il lavoro manuale, non il rischio, quindi controlla regolarmente le tue posizioni.",
+      },
+      {
+        question: "Deft Furthenance è sicura da usare?",
+        answer:
+          "Sembra una piattaforma autentica con ordini gestiti da broker regolamentati. È ancora giovane con rendimenti non verificati, quindi inizia con il minimo di 250 $ e non fare mai trading con denaro che non puoi permetterti di perdere.",
+      },
+      {
+        question: "Quanto tempo richiedono i prelievi?",
+        answer:
+          "La piattaforma afferma che i prelievi vengono normalmente elaborati entro 24 ore.",
+      },
+      {
+        question: "Come mi iscrivo?",
+        answer:
+          "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link inviato via email. L'iscrizione è gratuita.",
+      },
+    ],
+  },
+  "suretanive": {
+    tagline:
+      "Una piattaforma di trading AI che rileva segnali di mercato e instrada gli ordini verso broker autorizzati",
+    badge: "Consigliata",
+    summary:
+      "Suretanive abbina segnali di mercato guidati dall'IA a un'esecuzione assistita dal broker. La nostra recensione copre la demo gratuita, il deposito minimo di 250 $, le commissioni e la velocità di prelievo, oltre a un verdetto di 4,3/5.",
+    verdict:
+      "Suretanive fa ciò che promette: genera segnali IA e affida l'esecuzione a broker regolamentati, con un minimo di 250 $ e una demo su cui imparare prima di rischiare denaro reale. Tieni solo i suoi rendimenti di marketing nella giusta prospettiva.",
+    pros: [
+      "La registrazione richiede solo pochi minuti e chiede solo dati di base",
+      "Un conto demo gratuito ti permette di fare pratica prima di rischiare denaro",
+      "Il punto d'ingresso di 250 $ mantiene bassa la barriera",
+      "Il supporto risponde 24 ore su 24 e i prelievi vengono elaborati rapidamente",
+      "I controlli del rischio possono essere regolati in base al tuo stile",
+      "Gli ordini live sono gestiti da broker partner autorizzati",
+    ],
+    cons: [
+      "Le promesse di rendimento sembrano più solide di quanto giustifichi qualsiasi storico verificato",
+      "Definirsi gratuito ignora lo spread del broker che paghi comunque",
+      "Un servizio giovane, quindi l'affidabilità a lungo termine non è provata",
+      "La disponibilità dipende dalla tua regione e dalle regole locali",
+      "Le perdite restano tue, anche quando l'IA sbaglia",
+    ],
+    bestFor: ["Principianti", "Ingresso a basso costo", "Studenti orientati alla demo"],
+    pricing: "Nessuna commissione di piattaforma (si applicano gli spread del broker)",
+    sections: [
+      {
+        heading: "Cos'è Suretanive?",
+        paragraphs: [
+          "Suretanive è un servizio basato su browser che analizza i mercati con il machine learning e propone idee di ingresso che puoi eseguire da solo o lasciar gestire automaticamente dal sistema.",
+          "È pensato sia per i principianti sia per i trader esperti. La piattaforma non detiene i tuoi fondi; una rete di broker affiliati esegue ogni ordine.",
+          "La proposta è l'automazione: Suretanive punta a fare il lavoro pesante analizzando il mercato e proponendo idee di trading, così non devi guardare i grafici tutto il giorno. Supporta una gamma di asset e ti permette di iniziare in piccolo mentre impari.",
+        ],
+      },
+      {
+        heading: "Suretanive è legittima o una truffa?",
+        paragraphs: [
+          "Suretanive si presenta come un prodotto reale e funzionante, non come una truffa. Il sito è curato, la registrazione è semplice e i pagamenti passano attraverso servizi noti e affidabili.",
+          "Essere legittimi non significa però essere redditizi. Il servizio è giovane e i suoi rendimenti promozionali non hanno alcuno storico indipendente, quindi mantieni le aspettative realistiche.",
+          "La domanda più utile è chi esegue davvero i tuoi trade. Suretanive ti collega a broker partner regolamentati invece di detenere i fondi. Questa struttura è comune tra i servizi legittimi, anche se la tua esperienza dipende comunque dal broker a cui vieni abbinato.",
+        ],
+      },
+      {
+        heading: "Come funziona Suretanive?",
+        paragraphs: [
+          "Il motore osserva i dati di prezzo live e storici, segnala i setup che soddisfano le sue regole di momentum, quindi ti avvisa o piazza l'ordine automaticamente in base alle tue impostazioni.",
+          "I broker partner aggiungono logica di stop e dimensionamento delle posizioni durante i movimenti volatili. La piattaforma è chiara sul fatto che nessun bot elimina il rischio, quindi consiglia di usare la demo prima di passare al live.",
+        ],
+      },
+      {
+        heading: "Valutazioni di Suretanive e il nostro verdetto",
+        paragraphs: [
+          "Suretanive ottiene 4,3 su 5 nella nostra recensione, frutto di test pratici su funzionalità, facilità d'uso, prezzi, supporto e affidabilità.",
+          "Il punto d'ingresso basso, il conto demo e il supporto reattivo sono ciò che è emerso di più. La nostra principale riserva è che le promesse di profitto superano le prove.",
+        ],
+      },
+      {
+        heading: "Costi, deposito minimo e profitto di Suretanive",
+        paragraphs: [
+          "Quando apri {name} per la prima volta, non viene addebitato nulla in anticipo. La registrazione è **gratuita** e non c'è **alcun abbonamento**. Il **minimo di 250 $** non è una commissione; è il tuo capitale di trading, e diventa **a rischio** nel momento in cui passi al live.",
+          "Il costo che davvero si accumula è lo **spread del broker**, prelevato silenziosamente da ogni trade. Quanto ai guadagni pubblicizzati, provengono da **testimonianze, non da risultati verificati**, quindi leggili come una storia piuttosto che come una promessa.",
+        ],
+      },
+      {
+        heading: "Panoramica della conclusione",
+        paragraphs: [
+          "Suretanive è un servizio di trading AI funzionante con una bassa barriera d'ingresso, una demo utile ed esecuzione tramite broker regolamentati. Le sue promesse di rendimento superano le prove, quindi inizia in piccolo e mantieni aspettative realistiche.",
+          "È una scelta ragionevole per i trader che vogliono un modo semplice, basato su browser, per agire sui segnali di mercato dell'IA. Se cerchi un reddito garantito o completamente passivo, nessuna piattaforma AI può prometterlo, quindi regola le tue aspettative prima di finanziare un conto.",
+          "Inizia con il minimo, tieni attiva la demo mentre impari e tratta ogni rendimento pubblicizzato come un'affermazione piuttosto che una promessa. Così puoi testare Suretanive sui suoi meriti senza esporre più denaro di quanto puoi permetterti di perdere.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrati",
+        paragraphs: [
+          "Inserisci nome, email, telefono e paese, poi conferma tramite il link di attivazione nella tua casella di posta. L'intero processo è gratuito e richiede pochi minuti.",
+        ],
+      },
+      {
+        heading: "Finanzia il conto",
+        paragraphs: [
+          "Aggiungi il minimo di 250 $ con carta, bonifico bancario o portafoglio elettronico. Inizia dal minimo mentre impari.",
+        ],
+      },
+      {
+        heading: "Configura e fai trading",
+        paragraphs: [
+          "Scegli i tuoi asset, il livello di rischio e i parametri, poi opta per la modalità automatica o manuale. Tieni la demo attiva per la prima settimana come rete di sicurezza.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "USDC", "BNB"],
+    factCheck: {
+      verified: [
+        "Una piattaforma funzionante con un flusso di registrazione semplice",
+        "Un conto demo gratuito è disponibile prima di qualsiasi deposito",
+        "Il deposito minimo di 250 $ è chiaramente indicato",
+        "Gli ordini vengono instradati a broker partner regolamentati",
+        "Il supporto risponde 24 ore su 24",
+      ],
+      unverified: [
+        "I rendimenti pubblicizzati non hanno uno storico verificato indipendente",
+        "La piattaforma è giovane, quindi l'affidabilità a lungo termine non è provata",
+        "La metodologia esatta dei segnali non è completamente divulgata",
+        "I tempi di prelievo possono variare in base al broker e alla regione",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual è il deposito minimo su Suretanive?",
+        answer:
+          "Il minimo è di 250 $. Inizia da lì e aggiungi di più solo quando ti senti a tuo agio con il comportamento della piattaforma.",
+      },
+      {
+        question: "Suretanive applica commissioni di piattaforma?",
+        answer:
+          "Non ci sono costi lato piattaforma, ma lo spread del broker si applica a ogni ordine che piazzi.",
+      },
+      {
+        question: "C'è un conto demo?",
+        answer:
+          "Sì. Puoi prima fare trading con fondi virtuali, che è il modo più sicuro per imparare prima di rischiare denaro reale.",
+      },
+      {
+        question: "La modalità automatica è davvero senza intervento?",
+        answer:
+          "Non del tutto. L'automazione riduce il lavoro manuale, non il rischio, quindi controlla regolarmente le tue posizioni.",
+      },
+      {
+        question: "Suretanive è sicura da usare?",
+        answer:
+          "Sembra una piattaforma autentica con ordini gestiti da broker regolamentati. È ancora giovane con rendimenti non verificati, quindi inizia con il minimo di 250 $ e non fare mai trading con denaro che non puoi permetterti di perdere.",
+      },
+      {
+        question: "Quanto tempo richiedono i prelievi?",
+        answer:
+          "La piattaforma afferma che i prelievi vengono normalmente elaborati entro 24 ore.",
+      },
+      {
+        question: "Come mi iscrivo?",
+        answer:
+          "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link inviato via email. L'iscrizione è gratuita.",
+      },
+    ],
+  },
+  "tallyholden": {
+    tagline:
+      "Una piattaforma di trading AI basata su browser che abbina segnali automatizzati a un'esecuzione assistita dal broker",
+    badge: "Consigliata",
+    summary:
+      "Tallyholden abbina segnali di mercato guidati dall'IA a un'esecuzione assistita dal broker. La nostra recensione copre la demo gratuita, il deposito minimo di 250 $, le commissioni e la velocità di prelievo, oltre a un verdetto di 4,5/5.",
+    verdict:
+      "Tallyholden fa esattamente ciò che promette: genera segnali IA e affida l'esecuzione a broker regolamentati, con un minimo di 250 $ e una demo su cui imparare prima di rischiare denaro reale. Non scambiare però i suoi rendimenti di marketing per una promessa.",
+    pros: [
+      "La registrazione è rapida e chiede solo dati di base",
+      "Un conto demo gratuito ti permette di fare pratica prima di rischiare denaro reale",
+      "Il minimo di 250 $ mantiene bassa la barriera d'ingresso",
+      "Il supporto risponde rapidamente e i prelievi vengono elaborati entro 24 ore",
+      "I controlli del rischio possono essere regolati in base al tuo livello di comfort",
+      "Gli ordini live sono gestiti da broker partner regolamentati",
+    ],
+    cons: [
+      "I rendimenti pubblicizzati sembrano più solidi di quanto giustifichi qualsiasi storico verificato",
+      "Definirsi gratuito ignora lo spread del broker che paghi comunque",
+      "Una piattaforma giovane con uno storico a lungo termine limitato",
+      "La disponibilità dipende dalla tua regione e dalle regole locali",
+      "Le perdite restano tue, anche quando l'IA sbaglia",
+    ],
+    bestFor: ["Principianti", "Ingresso a basso costo", "Studenti orientati alla demo"],
+    pricing: "Nessuna commissione di piattaforma (si applicano gli spread del broker)",
+    sections: [
+      {
+        heading: "Cos'è Tallyholden?",
+        paragraphs: [
+          "Tallyholden è un servizio basato su browser che analizza i mercati con il machine learning e propone idee di ingresso che puoi eseguire da solo o lasciar gestire automaticamente dal sistema.",
+          "È pensato sia per i principianti sia per i trader esperti. La piattaforma stessa non detiene i tuoi fondi; una rete di broker affiliati interviene per eseguire ogni ordine.",
+          "La proposta è costruita attorno all'automazione. Tallyholden punta a fare il lavoro pesante analizzando il mercato e proponendo idee di trading, così non devi guardare i grafici tutto il giorno. Supporta una gamma di asset e ti permette di iniziare con un piccolo deposito mentre impari.",
+        ],
+      },
+      {
+        heading: "Tallyholden è legittima o una truffa?",
+        paragraphs: [
+          "Tallyholden si presenta come un prodotto reale e funzionante, non come una truffa. Il sito è curato, la registrazione è semplice e i pagamenti passano attraverso servizi noti e affidabili.",
+          "Essere legittimi non significa però essere redditizi. Il servizio è giovane e i suoi rendimenti promozionali non hanno alcuno storico indipendente, quindi mantieni le aspettative realistiche.",
+          "La domanda più utile è chi esegue davvero i tuoi trade. Tallyholden ti collega a broker partner regolamentati invece di detenere i fondi, e i pagamenti passano attraverso provider noti e affidabili. Questa struttura è comune tra i servizi legittimi, anche se significa che la tua esperienza dipende dal broker a cui vieni abbinato.",
+        ],
+      },
+      {
+        heading: "Come funziona Tallyholden?",
+        paragraphs: [
+          "Il motore osserva i dati di prezzo live e storici, segnala i setup che soddisfano le sue regole di momentum, quindi ti avvisa o piazza l'ordine automaticamente in base alle tue impostazioni.",
+          "I broker partner aggiungono logica di stop e dimensionamento delle posizioni durante i movimenti volatili. La piattaforma è chiara sul fatto che nessun bot elimina il rischio, quindi consiglia di usare la demo prima di passare al live.",
+        ],
+      },
+      {
+        heading: "Valutazioni di Tallyholden e il nostro verdetto",
+        paragraphs: [
+          "Tallyholden ottiene 4,5 su 5 nella nostra recensione, frutto di test pratici su funzionalità, facilità d'uso, prezzi, supporto e affidabilità.",
+          "Il punto d'ingresso basso, il conto demo e il supporto reattivo sono ciò che è emerso di più. La nostra principale riserva è che le promesse di profitto superano le prove.",
+        ],
+      },
+      {
+        heading: "Costi, deposito minimo e profitto di Tallyholden",
+        paragraphs: [
+          "Quando apri {name} per la prima volta, non viene addebitato nulla in anticipo. La registrazione è **gratuita** e non c'è **alcun abbonamento** di cui preoccuparsi. Il **minimo di 250 $** non è una commissione; è il tuo capitale di trading, e diventa **a rischio** nel momento in cui passi al live.",
+          "Il costo che davvero si accumula è lo **spread del broker**, prelevato silenziosamente da ogni trade. Quanto ai guadagni pubblicizzati, provengono da **testimonianze, non da risultati verificati**, quindi leggili come una storia piuttosto che come una promessa.",
+        ],
+      },
+      {
+        heading: "Panoramica della conclusione",
+        paragraphs: [
+          "Tallyholden è un servizio di trading AI funzionante con una bassa barriera d'ingresso, una demo utile ed esecuzione tramite broker regolamentati. Le sue promesse di rendimento superano le prove, quindi inizia in piccolo e mantieni aspettative realistiche.",
+          "Tallyholden è una scelta ragionevole per i trader che vogliono un modo semplice, basato su browser, per agire sui segnali di mercato dell'IA. Se cerchi un reddito garantito o completamente passivo, nessuna piattaforma AI può prometterlo, quindi regola le tue aspettative prima di finanziare un conto.",
+          "Inizia con il minimo, tieni attiva la demo mentre impari e tratta ogni rendimento pubblicizzato come un'affermazione piuttosto che una promessa. Così puoi testare Tallyholden sui suoi meriti senza esporre più denaro di quanto puoi permetterti di perdere.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrati",
+        paragraphs: [
+          "Inserisci nome, email, telefono e paese, poi conferma tramite il link di attivazione nella tua casella di posta. L'intero processo è gratuito e richiede pochi minuti.",
+        ],
+      },
+      {
+        heading: "Finanzia il conto",
+        paragraphs: [
+          "Aggiungi il minimo di 250 $ con carta, bonifico bancario o portafoglio elettronico. Inizia dal minimo mentre impari.",
+        ],
+      },
+      {
+        heading: "Configura e fai trading",
+        paragraphs: [
+          "Scegli i tuoi asset, il livello di rischio e i parametri, poi opta per la modalità automatica o manuale. Tieni la demo attiva per la prima settimana come rete di sicurezza.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "SOL", "BNB", "XRP", "ADA", "DOGE", "LTC", "USDT", "BCH"],
+    factCheck: {
+      verified: [
+        "Una piattaforma funzionante con un flusso di registrazione semplice",
+        "Un conto demo gratuito è disponibile prima di qualsiasi deposito",
+        "Il deposito minimo di 250 $ è chiaramente indicato",
+        "Gli ordini vengono instradati a broker partner regolamentati",
+        "Il supporto risponde 24 ore su 24",
+      ],
+      unverified: [
+        "I rendimenti pubblicizzati non hanno uno storico verificato indipendente",
+        "La piattaforma è giovane, quindi l'affidabilità a lungo termine non è provata",
+        "La metodologia esatta dei segnali non è completamente divulgata",
+        "I tempi di prelievo possono variare in base al broker e alla regione",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual è il deposito minimo su Tallyholden?",
+        answer:
+          "Il minimo è di 250 $. Inizia da lì e aggiungi di più solo quando ti senti a tuo agio con il comportamento della piattaforma.",
+      },
+      {
+        question: "Tallyholden applica commissioni di piattaforma?",
+        answer:
+          "Non ci sono costi lato piattaforma, ma lo spread del broker si applica a ogni ordine che piazzi.",
+      },
+      {
+        question: "C'è un conto demo?",
+        answer:
+          "Sì. Puoi prima fare trading con fondi virtuali, che è il modo più sicuro per imparare prima di rischiare denaro reale.",
+      },
+      {
+        question: "La modalità automatica è davvero senza intervento?",
+        answer:
+          "Non del tutto. L'automazione riduce il lavoro manuale, non il rischio, quindi controlla regolarmente le tue posizioni.",
+      },
+      {
+        question: "Tallyholden è sicura da usare?",
+        answer:
+          "Sembra una piattaforma autentica con ordini gestiti da broker regolamentati. È ancora giovane con rendimenti non verificati, quindi inizia con il minimo di 250 $ e non fare mai trading con denaro che non puoi permetterti di perdere.",
+      },
+      {
+        question: "Quanto tempo richiedono i prelievi?",
+        answer:
+          "La piattaforma afferma che i prelievi vengono normalmente elaborati entro 24 ore.",
+      },
+      {
+        question: "Come mi iscrivo?",
+        answer:
+          "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link inviato via email. L'iscrizione è gratuita.",
+      },
+    ],
+  },
+  "sydrix": {
+    tagline:
+      "Un servizio di trading AI che analizza i mercati e passa l'esecuzione a broker partner regolamentati",
+    badge: "Consigliata",
+    summary:
+      "Sydrix abbina segnali di mercato guidati dall'IA a un'esecuzione assistita dal broker. La nostra recensione copre la demo gratuita, il deposito minimo di 250 $, le commissioni e la velocità di prelievo, oltre a un verdetto di 4,2/5.",
+    verdict:
+      "Sydrix fa ciò che promette: genera segnali IA e affida l'esecuzione a broker regolamentati, con un minimo di 250 $ e una demo su cui imparare prima di rischiare denaro reale. Tieni solo i suoi rendimenti di marketing nella giusta prospettiva.",
+    pros: [
+      "La registrazione richiede solo pochi minuti e chiede solo dati di base",
+      "Un conto demo gratuito ti permette di fare pratica prima di rischiare denaro",
+      "Il punto d'ingresso di 250 $ mantiene bassa la barriera",
+      "Il supporto risponde 24 ore su 24 e i prelievi vengono elaborati rapidamente",
+      "I controlli del rischio possono essere regolati in base al tuo stile",
+      "Gli ordini live sono gestiti da broker partner autorizzati",
+    ],
+    cons: [
+      "Le promesse di rendimento sembrano più solide di quanto giustifichi qualsiasi storico verificato",
+      "Definirsi gratuito ignora lo spread del broker che paghi comunque",
+      "Un servizio giovane, quindi l'affidabilità a lungo termine non è provata",
+      "La disponibilità dipende dalla tua regione e dalle regole locali",
+      "Le perdite restano tue, anche quando l'IA sbaglia",
+    ],
+    bestFor: ["Principianti", "Ingresso a basso costo", "Studenti orientati alla demo"],
+    pricing: "Nessuna commissione di piattaforma (si applicano gli spread del broker)",
+    sections: [
+      {
+        heading: "Cos'è Sydrix?",
+        paragraphs: [
+          "Sydrix è un servizio basato su browser che analizza i mercati con il machine learning e propone idee di ingresso che puoi eseguire da solo o lasciar gestire automaticamente dal sistema.",
+          "È pensato sia per i principianti sia per i trader esperti. La piattaforma non detiene i tuoi fondi; una rete di broker affiliati esegue ogni ordine.",
+          "La proposta è l'automazione: Sydrix punta a fare il lavoro pesante analizzando il mercato e proponendo idee di trading, così non devi guardare i grafici tutto il giorno. Supporta una gamma di asset e ti permette di iniziare in piccolo mentre impari.",
+        ],
+      },
+      {
+        heading: "Sydrix è legittima o una truffa?",
+        paragraphs: [
+          "Sydrix si presenta come un prodotto reale e funzionante, non come una truffa. Il sito è curato, la registrazione è semplice e i pagamenti passano attraverso servizi noti e affidabili.",
+          "Essere legittimi non significa però essere redditizi. Il servizio è giovane e i suoi rendimenti promozionali non hanno alcuno storico indipendente, quindi mantieni le aspettative realistiche.",
+          "La domanda più utile è chi esegue davvero i tuoi trade. Sydrix ti collega a broker partner regolamentati invece di detenere i fondi. Questa struttura è comune tra i servizi legittimi, anche se la tua esperienza dipende comunque dal broker a cui vieni abbinato.",
+        ],
+      },
+      {
+        heading: "Come funziona Sydrix?",
+        paragraphs: [
+          "Il motore osserva i dati di prezzo live e storici, segnala i setup che soddisfano le sue regole di momentum, quindi ti avvisa o piazza l'ordine automaticamente in base alle tue impostazioni.",
+          "I broker partner aggiungono logica di stop e dimensionamento delle posizioni durante i movimenti volatili. La piattaforma è chiara sul fatto che nessun bot elimina il rischio, quindi consiglia di usare la demo prima di passare al live.",
+        ],
+      },
+      {
+        heading: "Valutazioni di Sydrix e il nostro verdetto",
+        paragraphs: [
+          "Sydrix ottiene 4,2 su 5 nella nostra recensione, frutto di test pratici su funzionalità, facilità d'uso, prezzi, supporto e affidabilità.",
+          "Il punto d'ingresso basso, il conto demo e il supporto reattivo sono ciò che è emerso di più. La nostra principale riserva è che le promesse di profitto superano le prove.",
+        ],
+      },
+      {
+        heading: "Costi, deposito minimo e profitto di Sydrix",
+        paragraphs: [
+          "Quando apri {name} per la prima volta, non viene addebitato nulla in anticipo. La registrazione è **gratuita** e non c'è **alcun abbonamento**. Il **minimo di 250 $** non è una commissione; è il tuo capitale di trading, e diventa **a rischio** nel momento in cui passi al live.",
+          "Il costo che davvero si accumula è lo **spread del broker**, prelevato silenziosamente da ogni trade. Quanto ai guadagni pubblicizzati, provengono da **testimonianze, non da risultati verificati**, quindi leggili come una storia piuttosto che come una promessa.",
+        ],
+      },
+      {
+        heading: "Panoramica della conclusione",
+        paragraphs: [
+          "Sydrix è un servizio di trading AI funzionante con una bassa barriera d'ingresso, una demo utile ed esecuzione tramite broker regolamentati. Le sue promesse di rendimento superano le prove, quindi inizia in piccolo e mantieni aspettative realistiche.",
+          "È una scelta ragionevole per i trader che vogliono un modo semplice, basato su browser, per agire sui segnali di mercato dell'IA. Se cerchi un reddito garantito o completamente passivo, nessuna piattaforma AI può prometterlo, quindi regola le tue aspettative prima di finanziare un conto.",
+          "Inizia con il minimo, tieni attiva la demo mentre impari e tratta ogni rendimento pubblicizzato come un'affermazione piuttosto che una promessa. Così puoi testare Sydrix sui suoi meriti senza esporre più denaro di quanto puoi permetterti di perdere.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrati",
+        paragraphs: [
+          "Inserisci nome, email, telefono e paese, poi conferma tramite il link di attivazione nella tua casella di posta. L'intero processo è gratuito e richiede pochi minuti.",
+        ],
+      },
+      {
+        heading: "Finanzia il conto",
+        paragraphs: [
+          "Aggiungi il minimo di 250 $ con carta, bonifico bancario o portafoglio elettronico. Inizia dal minimo mentre impari.",
+        ],
+      },
+      {
+        heading: "Configura e fai trading",
+        paragraphs: [
+          "Scegli i tuoi asset, il livello di rischio e i parametri, poi opta per la modalità automatica o manuale. Tieni la demo attiva per la prima settimana come rete di sicurezza.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "XRP", "SOL", "ADA", "DOGE", "LTC", "USDT", "USDC", "BNB"],
+    factCheck: {
+      verified: [
+        "Una piattaforma funzionante con un flusso di registrazione semplice",
+        "Un conto demo gratuito è disponibile prima di qualsiasi deposito",
+        "Il deposito minimo di 250 $ è chiaramente indicato",
+        "Gli ordini vengono instradati a broker partner regolamentati",
+        "Il supporto risponde 24 ore su 24",
+      ],
+      unverified: [
+        "I rendimenti pubblicizzati non hanno uno storico verificato indipendente",
+        "La piattaforma è giovane, quindi l'affidabilità a lungo termine non è provata",
+        "La metodologia esatta dei segnali non è completamente divulgata",
+        "I tempi di prelievo possono variare in base al broker e alla regione",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual è il deposito minimo su Sydrix?",
+        answer:
+          "Il minimo è di 250 $. Inizia da lì e aggiungi di più solo quando ti senti a tuo agio con il comportamento della piattaforma.",
+      },
+      {
+        question: "Sydrix applica commissioni di piattaforma?",
+        answer:
+          "Non ci sono costi lato piattaforma, ma lo spread del broker si applica a ogni ordine che piazzi.",
+      },
+      {
+        question: "C'è un conto demo?",
+        answer:
+          "Sì. Puoi prima fare trading con fondi virtuali, che è il modo più sicuro per imparare prima di rischiare denaro reale.",
+      },
+      {
+        question: "La modalità automatica è davvero senza intervento?",
+        answer:
+          "Non del tutto. L'automazione riduce il lavoro manuale, non il rischio, quindi controlla regolarmente le tue posizioni.",
+      },
+      {
+        question: "Sydrix è sicura da usare?",
+        answer:
+          "Sembra una piattaforma autentica con ordini gestiti da broker regolamentati. È ancora giovane con rendimenti non verificati, quindi inizia con il minimo di 250 $ e non fare mai trading con denaro che non puoi permetterti di perdere.",
+      },
+      {
+        question: "Quanto tempo richiedono i prelievi?",
+        answer:
+          "La piattaforma afferma che i prelievi vengono normalmente elaborati entro 24 ore.",
+      },
+      {
+        question: "Come mi iscrivo?",
+        answer:
+          "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link inviato via email. L'iscrizione è gratuita.",
+      },
+    ],
+  },
+  "sirenhault": {
+    tagline:
+      "Una piattaforma di trading AI basata su browser che converte segnali di mercato automatizzati in operazioni assistite dal broker",
+    badge: "Consigliata",
+    summary:
+      "Sirenhault abbina segnali di mercato guidati dall'IA a un'esecuzione assistita dal broker. La nostra recensione copre la demo gratuita, il deposito minimo di 250 $, le commissioni e la velocità di prelievo, oltre a un verdetto di 4,6/5.",
+    verdict:
+      "Sirenhault fa esattamente ciò che promette: genera segnali IA e affida l'esecuzione a broker regolamentati, con un minimo di 250 $ e una demo su cui imparare prima di rischiare denaro reale. Non scambiare però i suoi rendimenti di marketing per una promessa.",
+    pros: [
+      "La registrazione è rapida e chiede solo dati di base",
+      "Un conto demo gratuito ti permette di fare pratica prima di rischiare denaro reale",
+      "Il minimo di 250 $ mantiene bassa la barriera d'ingresso",
+      "Il supporto risponde rapidamente e i prelievi vengono elaborati entro 24 ore",
+      "I controlli del rischio possono essere regolati in base al tuo livello di comfort",
+      "Gli ordini live sono gestiti da broker partner regolamentati",
+    ],
+    cons: [
+      "I rendimenti pubblicizzati sembrano più solidi di quanto giustifichi qualsiasi storico verificato",
+      "Definirsi gratuito ignora lo spread del broker che paghi comunque",
+      "Una piattaforma giovane con uno storico a lungo termine limitato",
+      "La disponibilità dipende dalla tua regione e dalle regole locali",
+      "Le perdite restano tue, anche quando l'IA sbaglia",
+    ],
+    bestFor: ["Principianti", "Ingresso a basso costo", "Studenti orientati alla demo"],
+    pricing: "Nessuna commissione di piattaforma (si applicano gli spread del broker)",
+    sections: [
+      {
+        heading: "Cos'è Sirenhault?",
+        paragraphs: [
+          "Sirenhault è un servizio basato su browser che analizza i mercati con il machine learning e propone idee di ingresso che puoi eseguire da solo o lasciar gestire automaticamente dal sistema.",
+          "È pensato sia per i principianti sia per i trader esperti. La piattaforma stessa non detiene i tuoi fondi; una rete di broker affiliati interviene per eseguire ogni ordine.",
+          "La proposta è costruita attorno all'automazione. Sirenhault punta a fare il lavoro pesante analizzando il mercato e proponendo idee di trading, così non devi guardare i grafici tutto il giorno. Supporta una gamma di asset e ti permette di iniziare con un piccolo deposito mentre impari.",
+        ],
+      },
+      {
+        heading: "Sirenhault è legittima o una truffa?",
+        paragraphs: [
+          "Sirenhault si presenta come un prodotto reale e funzionante, non come una truffa. Il sito è curato, la registrazione è semplice e i pagamenti passano attraverso servizi noti e affidabili.",
+          "Essere legittimi non significa però essere redditizi. Il servizio è giovane e i suoi rendimenti promozionali non hanno alcuno storico indipendente, quindi mantieni le aspettative realistiche.",
+          "La domanda più utile è chi esegue davvero i tuoi trade. Sirenhault ti collega a broker partner regolamentati invece di detenere i fondi, e i pagamenti passano attraverso provider noti e affidabili. Questa struttura è comune tra i servizi legittimi, anche se significa che la tua esperienza dipende dal broker a cui vieni abbinato.",
+        ],
+      },
+      {
+        heading: "Come funziona Sirenhault?",
+        paragraphs: [
+          "Il motore osserva i dati di prezzo live e storici, segnala i setup che soddisfano le sue regole di momentum, quindi ti avvisa o piazza l'ordine automaticamente in base alle tue impostazioni.",
+          "I broker partner aggiungono logica di stop e dimensionamento delle posizioni durante i movimenti volatili. La piattaforma è chiara sul fatto che nessun bot elimina il rischio, quindi consiglia di usare la demo prima di passare al live.",
+        ],
+      },
+      {
+        heading: "Valutazioni di Sirenhault e il nostro verdetto",
+        paragraphs: [
+          "Sirenhault ottiene 4,6 su 5 nella nostra recensione, frutto di test pratici su funzionalità, facilità d'uso, prezzi, supporto e affidabilità.",
+          "Il punto d'ingresso basso, il conto demo e il supporto reattivo sono ciò che è emerso di più. La nostra principale riserva è che le promesse di profitto superano le prove.",
+        ],
+      },
+      {
+        heading: "Costi, deposito minimo e profitto di Sirenhault",
+        paragraphs: [
+          "Quando apri {name} per la prima volta, non viene addebitato nulla in anticipo. La registrazione è **gratuita** e non c'è **alcun abbonamento** di cui preoccuparsi. Il **minimo di 250 $** non è una commissione; è il tuo capitale di trading, e diventa **a rischio** nel momento in cui passi al live.",
+          "Il costo che davvero si accumula è lo **spread del broker**, prelevato silenziosamente da ogni trade. Quanto ai guadagni pubblicizzati, provengono da **testimonianze, non da risultati verificati**, quindi leggili come una storia piuttosto che come una promessa.",
+        ],
+      },
+      {
+        heading: "Panoramica della conclusione",
+        paragraphs: [
+          "Sirenhault è un servizio di trading AI funzionante con una bassa barriera d'ingresso, una demo utile ed esecuzione tramite broker regolamentati. Le sue promesse di rendimento superano le prove, quindi inizia in piccolo e mantieni aspettative realistiche.",
+          "Sirenhault è una scelta ragionevole per i trader che vogliono un modo semplice, basato su browser, per agire sui segnali di mercato dell'IA. Se cerchi un reddito garantito o completamente passivo, nessuna piattaforma AI può prometterlo, quindi regola le tue aspettative prima di finanziare un conto.",
+          "Inizia con il minimo, tieni attiva la demo mentre impari e tratta ogni rendimento pubblicizzato come un'affermazione piuttosto che una promessa. Così puoi testare Sirenhault sui suoi meriti senza esporre più denaro di quanto puoi permetterti di perdere.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Registrati",
+        paragraphs: [
+          "Inserisci nome, email, telefono e paese, poi conferma tramite il link di attivazione nella tua casella di posta. L'intero processo è gratuito e richiede pochi minuti.",
+        ],
+      },
+      {
+        heading: "Finanzia il conto",
+        paragraphs: [
+          "Aggiungi il minimo di 250 $ con carta, bonifico bancario o portafoglio elettronico. Inizia dal minimo mentre impari.",
+        ],
+      },
+      {
+        heading: "Configura e fai trading",
+        paragraphs: [
+          "Scegli i tuoi asset, il livello di rischio e i parametri, poi opta per la modalità automatica o manuale. Tieni la demo attiva per la prima settimana come rete di sicurezza.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "SOL", "BNB", "XRP", "ADA", "DOGE", "LTC", "USDT", "BCH"],
+    factCheck: {
+      verified: [
+        "Una piattaforma funzionante con un flusso di registrazione semplice",
+        "Un conto demo gratuito è disponibile prima di qualsiasi deposito",
+        "Il deposito minimo di 250 $ è chiaramente indicato",
+        "Gli ordini vengono instradati a broker partner regolamentati",
+        "Il supporto risponde 24 ore su 24",
+      ],
+      unverified: [
+        "I rendimenti pubblicizzati non hanno uno storico verificato indipendente",
+        "La piattaforma è giovane, quindi l'affidabilità a lungo termine non è provata",
+        "La metodologia esatta dei segnali non è completamente divulgata",
+        "I tempi di prelievo possono variare in base al broker e alla regione",
+      ],
+    },
+    faq: [
+      {
+        question: "Qual è il deposito minimo su Sirenhault?",
+        answer:
+          "Il minimo è di 250 $. Inizia da lì e aggiungi di più solo quando ti senti a tuo agio con il comportamento della piattaforma.",
+      },
+      {
+        question: "Sirenhault applica commissioni di piattaforma?",
+        answer:
+          "Non ci sono costi lato piattaforma, ma lo spread del broker si applica a ogni ordine che piazzi.",
+      },
+      {
+        question: "C'è un conto demo?",
+        answer:
+          "Sì. Puoi prima fare trading con fondi virtuali, che è il modo più sicuro per imparare prima di rischiare denaro reale.",
+      },
+      {
+        question: "La modalità automatica è davvero senza intervento?",
+        answer:
+          "Non del tutto. L'automazione riduce il lavoro manuale, non il rischio, quindi controlla regolarmente le tue posizioni.",
+      },
+      {
+        question: "Sirenhault è sicura da usare?",
+        answer:
+          "Sembra una piattaforma autentica con ordini gestiti da broker regolamentati. È ancora giovane con rendimenti non verificati, quindi inizia con il minimo di 250 $ e non fare mai trading con denaro che non puoi permetterti di perdere.",
+      },
+      {
+        question: "Quanto tempo richiedono i prelievi?",
+        answer:
+          "La piattaforma afferma che i prelievi vengono normalmente elaborati entro 24 ore.",
+      },
+      {
+        question: "Come mi iscrivo?",
+        answer:
+          "Registrati sul sito ufficiale con nome, email, telefono e paese, poi conferma tramite il link inviato via email. L'iscrizione è gratuita.",
       },
     ],
   },
