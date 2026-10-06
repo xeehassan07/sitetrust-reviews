@@ -15,6 +15,10 @@ import { deReviewsBatch3 } from "./reviews-l10n-batch3-de";
 import { frReviewsBatch3 } from "./reviews-l10n-batch3-fr";
 import { itReviewsBatch3 } from "./reviews-l10n-batch3-it";
 import { esReviewsBatch3 } from "./reviews-l10n-batch3-es";
+import { deReviewsBatch4 } from "./reviews-l10n-batch4-de";
+import { frReviewsBatch4 } from "./reviews-l10n-batch4-fr";
+import { itReviewsBatch4 } from "./reviews-l10n-batch4-it";
+import { esReviewsBatch4 } from "./reviews-l10n-batch4-es";
 
 // ----------------------------------------------------------------------------
 // REVIEW CONTENT LOCALIZATION
@@ -50,10 +54,10 @@ export type ReviewL10n = {
 
 const reviewL10n: Record<Locale, Record<string, ReviewL10n>> = {
   en: {},
-  de: { ...deReviews, ...deReviewsBatch2, ...deReviewsBatch3 },
-  fr: { ...frReviews, ...frReviewsBatch2, ...frReviewsBatch3 },
-  it: { ...itReviews, ...itReviewsBatch2, ...itReviewsBatch3 },
-  es: { ...esReviews, ...esReviewsBatch2, ...esReviewsBatch3 },
+  de: { ...deReviews, ...deReviewsBatch2, ...deReviewsBatch3, ...deReviewsBatch4 },
+  fr: { ...frReviews, ...frReviewsBatch2, ...frReviewsBatch3, ...frReviewsBatch4 },
+  it: { ...itReviews, ...itReviewsBatch2, ...itReviewsBatch3, ...itReviewsBatch4 },
+  es: { ...esReviews, ...esReviewsBatch2, ...esReviewsBatch3, ...esReviewsBatch4 },
 };
 
 const categoryByLocale: Record<Locale, Record<string, string>> = {

@@ -3,6 +3,10 @@ import { deBatch3Titles } from "./reviews-l10n-batch3-de";
 import { frBatch3Titles } from "./reviews-l10n-batch3-fr";
 import { itBatch3Titles } from "./reviews-l10n-batch3-it";
 import { esBatch3Titles } from "./reviews-l10n-batch3-es";
+import { deBatch4Titles } from "./reviews-l10n-batch4-de";
+import { frBatch4Titles } from "./reviews-l10n-batch4-fr";
+import { itBatch4Titles } from "./reviews-l10n-batch4-it";
+import { esBatch4Titles } from "./reviews-l10n-batch4-es";
 
 // ----------------------------------------------------------------------------
 // LOCALIZED REVIEW TITLES (also used as the page H1)
@@ -16,6 +20,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
 
   de: {
     ...deBatch3Titles,
+    ...deBatch4Titles,
     "kapiton-fluxar": "Kapiton Fluxar Test: KI-Signale, Gebühren und echte Testergebnisse",
     "filarnix": "Filarnix Test: Automatisiertes KI-Trading zum Einrichten und Vergessen",
     "orlen-holding": "Orlen Holding Test: Signalbasierte KI-Recherche und Trading",
@@ -91,6 +96,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
 
   fr: {
     ...frBatch3Titles,
+    ...frBatch4Titles,
     "kapiton-fluxar": "Kapiton Fluxar Avis : Signaux IA, frais et vrais résultats de test",
     "filarnix": "Filarnix Avis : Trading IA automatisé en mode pilotage automatique",
     "orlen-holding": "Orlen Holding Avis : Recherche et trading IA axés sur les signaux",
@@ -166,6 +172,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
 
   it: {
     ...itBatch3Titles,
+    ...itBatch4Titles,
     "kapiton-fluxar": "Kapiton Fluxar Recensione: Segnali AI, commissioni e veri risultati del test",
     "filarnix": "Filarnix Recensione: Trading AI automatico imposta e dimentica",
     "orlen-holding": "Orlen Holding Recensione: Ricerca e trading AI incentrati sui segnali",
@@ -241,6 +248,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
 
   es: {
     ...esBatch3Titles,
+    ...esBatch4Titles,
     "kapiton-fluxar": "Kapiton Fluxar Reseña: Señales de IA, comisiones y resultados reales",
     "filarnix": "Filarnix Reseña: Trading automático con IA configúralo y olvídalo",
     "orlen-holding": "Orlen Holding Reseña: Investigación y trading con IA centrados en señales",
