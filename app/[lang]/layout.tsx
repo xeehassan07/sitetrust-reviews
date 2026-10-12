@@ -11,6 +11,7 @@ import Footer from "@/components/Footer";
 import LeadCaptureModal from "@/components/LeadCaptureModal";
 import JsonLd from "@/components/JsonLd";
 import Analytics from "@/components/Analytics";
+import Clarity from "@/components/Clarity";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -115,6 +116,7 @@ export default async function RootLayout({
         <Footer />
         <LeadCaptureModal labels={m.leadForm} />
         <Analytics />
+        <Clarity />
       </body>
     </html>
   );
