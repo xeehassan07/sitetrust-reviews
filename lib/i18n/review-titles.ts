@@ -11,6 +11,10 @@ import { deBatch5Titles } from "./reviews-l10n-batch5-de";
 import { frBatch5Titles } from "./reviews-l10n-batch5-fr";
 import { itBatch5Titles } from "./reviews-l10n-batch5-it";
 import { esBatch5Titles } from "./reviews-l10n-batch5-es";
+import { deBatch6Titles } from "./reviews-l10n-batch6-de";
+import { frBatch6Titles } from "./reviews-l10n-batch6-fr";
+import { itBatch6Titles } from "./reviews-l10n-batch6-it";
+import { esBatch6Titles } from "./reviews-l10n-batch6-es";
 
 // ----------------------------------------------------------------------------
 // LOCALIZED REVIEW TITLES (also used as the page H1)
@@ -26,6 +30,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     ...deBatch3Titles,
     ...deBatch4Titles,
     ...deBatch5Titles,
+    ...deBatch6Titles,
     "kapiton-fluxar": "Kapiton Fluxar Test: KI-Signale, Gebühren und echte Testergebnisse",
     "filarnix": "Filarnix Test: Automatisiertes KI-Trading zum Einrichten und Vergessen",
     "orlen-holding": "Orlen Holding Test: Signalbasierte KI-Recherche und Trading",
@@ -103,6 +108,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     ...frBatch3Titles,
     ...frBatch4Titles,
     ...frBatch5Titles,
+    ...frBatch6Titles,
     "kapiton-fluxar": "Kapiton Fluxar Avis : Signaux IA, frais et vrais résultats de test",
     "filarnix": "Filarnix Avis : Trading IA automatisé en mode pilotage automatique",
     "orlen-holding": "Orlen Holding Avis : Recherche et trading IA axés sur les signaux",
@@ -180,6 +186,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     ...itBatch3Titles,
     ...itBatch4Titles,
     ...itBatch5Titles,
+    ...itBatch6Titles,
     "kapiton-fluxar": "Kapiton Fluxar Recensione: Segnali AI, commissioni e veri risultati del test",
     "filarnix": "Filarnix Recensione: Trading AI automatico imposta e dimentica",
     "orlen-holding": "Orlen Holding Recensione: Ricerca e trading AI incentrati sui segnali",
@@ -257,6 +264,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     ...esBatch3Titles,
     ...esBatch4Titles,
     ...esBatch5Titles,
+    ...esBatch6Titles,
     "kapiton-fluxar": "Kapiton Fluxar Reseña: Señales de IA, comisiones y resultados reales",
     "filarnix": "Filarnix Reseña: Trading automático con IA configúralo y olvídalo",
     "orlen-holding": "Orlen Holding Reseña: Investigación y trading con IA centrados en señales",
