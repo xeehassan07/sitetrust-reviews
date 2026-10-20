@@ -35,6 +35,14 @@ import { deReviewsBatch8 } from "./reviews-l10n-batch8-de";
 import { frReviewsBatch8 } from "./reviews-l10n-batch8-fr";
 import { itReviewsBatch8 } from "./reviews-l10n-batch8-it";
 import { esReviewsBatch8 } from "./reviews-l10n-batch8-es";
+import { deReviewsBatch9a } from "./reviews-l10n-batch9-de-a";
+import { deReviewsBatch9b } from "./reviews-l10n-batch9-de-b";
+import { frReviewsBatch9a } from "./reviews-l10n-batch9-fr-a";
+import { frReviewsBatch9b } from "./reviews-l10n-batch9-fr-b";
+import { itReviewsBatch9a } from "./reviews-l10n-batch9-it-a";
+import { itReviewsBatch9b } from "./reviews-l10n-batch9-it-b";
+import { esReviewsBatch9a } from "./reviews-l10n-batch9-es-a";
+import { esReviewsBatch9b } from "./reviews-l10n-batch9-es-b";
 
 // ----------------------------------------------------------------------------
 // REVIEW CONTENT LOCALIZATION
@@ -70,10 +78,10 @@ export type ReviewL10n = {
 
 const reviewL10n: Record<Locale, Record<string, ReviewL10n>> = {
   en: {},
-  de: { ...deReviews, ...deReviewsBatch2, ...deReviewsBatch3, ...deReviewsBatch4, ...deReviewsBatch5, ...deReviewsBatch6, ...deReviewsBatch7, ...deReviewsBatch8 },
-  fr: { ...frReviews, ...frReviewsBatch2, ...frReviewsBatch3, ...frReviewsBatch4, ...frReviewsBatch5, ...frReviewsBatch6, ...frReviewsBatch7, ...frReviewsBatch8 },
-  it: { ...itReviews, ...itReviewsBatch2, ...itReviewsBatch3, ...itReviewsBatch4, ...itReviewsBatch5, ...itReviewsBatch6, ...itReviewsBatch7, ...itReviewsBatch8 },
-  es: { ...esReviews, ...esReviewsBatch2, ...esReviewsBatch3, ...esReviewsBatch4, ...esReviewsBatch5, ...esReviewsBatch6, ...esReviewsBatch7, ...esReviewsBatch8 },
+  de: { ...deReviews, ...deReviewsBatch2, ...deReviewsBatch3, ...deReviewsBatch4, ...deReviewsBatch5, ...deReviewsBatch6, ...deReviewsBatch7, ...deReviewsBatch8, ...deReviewsBatch9a, ...deReviewsBatch9b },
+  fr: { ...frReviews, ...frReviewsBatch2, ...frReviewsBatch3, ...frReviewsBatch4, ...frReviewsBatch5, ...frReviewsBatch6, ...frReviewsBatch7, ...frReviewsBatch8, ...frReviewsBatch9a, ...frReviewsBatch9b },
+  it: { ...itReviews, ...itReviewsBatch2, ...itReviewsBatch3, ...itReviewsBatch4, ...itReviewsBatch5, ...itReviewsBatch6, ...itReviewsBatch7, ...itReviewsBatch8, ...itReviewsBatch9a, ...itReviewsBatch9b },
+  es: { ...esReviews, ...esReviewsBatch2, ...esReviewsBatch3, ...esReviewsBatch4, ...esReviewsBatch5, ...esReviewsBatch6, ...esReviewsBatch7, ...esReviewsBatch8, ...esReviewsBatch9a, ...esReviewsBatch9b },
 };
 
 const categoryByLocale: Record<Locale, Record<string, string>> = {
