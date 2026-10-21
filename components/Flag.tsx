@@ -74,5 +74,31 @@ function renderFlag(locale: Locale) {
           <rect y="8" width="30" height="4" fill="#fff" />
         </svg>
       );
+    case "sv":
+      return (
+        <svg viewBox="0 0 30 20" className="h-full w-full">
+          <rect width="30" height="20" fill="#006AA7" />
+          <rect x="10" width="4" height="20" fill="#FECC02" />
+          <rect y="8" width="30" height="4" fill="#FECC02" />
+        </svg>
+      );
+    case "no":
+      return (
+        <svg viewBox="0 0 30 20" className="h-full w-full">
+          <rect width="30" height="20" fill="#BA0C2F" />
+          <rect x="10" width="6" height="20" fill="#fff" />
+          <rect y="7" width="30" height="6" fill="#fff" />
+          <rect x="11" width="4" height="20" fill="#00205B" />
+          <rect y="8" width="30" height="4" fill="#00205B" />
+        </svg>
+      );
+    case "fi":
+      return (
+        <svg viewBox="0 0 30 20" className="h-full w-full">
+          <rect width="30" height="20" fill="#fff" />
+          <rect x="10" width="4" height="20" fill="#002F6C" />
+          <rect y="8" width="30" height="4" fill="#002F6C" />
+        </svg>
+      );
   }
 }

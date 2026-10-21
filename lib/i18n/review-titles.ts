@@ -40,6 +40,9 @@ import { frBatch11Titles } from "./reviews-l10n-batch11-fr";
 import { itBatch11Titles } from "./reviews-l10n-batch11-it";
 import { esBatch11Titles } from "./reviews-l10n-batch11-es";
 import { daReviewTitles } from "./review-titles-da";
+import { svReviewTitles } from "./review-titles-sv";
+import { noReviewTitles } from "./review-titles-no";
+import { fiReviewTitles } from "./review-titles-fi";
 
 // ----------------------------------------------------------------------------
 // LOCALIZED REVIEW TITLES (also used as the page H1)
@@ -389,5 +392,17 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
 
   da: {
     ...daReviewTitles,
+  },
+
+  sv: {
+    ...svReviewTitles,
+  },
+
+  no: {
+    ...noReviewTitles,
+  },
+
+  fi: {
+    ...fiReviewTitles,
   },
 };

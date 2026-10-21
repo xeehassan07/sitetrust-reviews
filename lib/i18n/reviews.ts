@@ -63,6 +63,42 @@ import { daReviewsBatch9a } from "./reviews-l10n-batch9-da-a";
 import { daReviewsBatch9b } from "./reviews-l10n-batch9-da-b";
 import { daReviewsBatch10 } from "./reviews-l10n-batch10-da";
 import { daReviewsBatch11 } from "./reviews-l10n-batch11-da";
+import { svReviews } from "./reviews-sv";
+import { svReviewsBatch2 } from "./reviews-l10n-sv";
+import { svReviewsBatch3 } from "./reviews-l10n-batch3-sv";
+import { svReviewsBatch4 } from "./reviews-l10n-batch4-sv";
+import { svReviewsBatch5 } from "./reviews-l10n-batch5-sv";
+import { svReviewsBatch6 } from "./reviews-l10n-batch6-sv";
+import { svReviewsBatch7 } from "./reviews-l10n-batch7-sv";
+import { svReviewsBatch8 } from "./reviews-l10n-batch8-sv";
+import { svReviewsBatch9a } from "./reviews-l10n-batch9-sv-a";
+import { svReviewsBatch9b } from "./reviews-l10n-batch9-sv-b";
+import { svReviewsBatch10 } from "./reviews-l10n-batch10-sv";
+import { svReviewsBatch11 } from "./reviews-l10n-batch11-sv";
+import { noReviews } from "./reviews-no";
+import { noReviewsBatch2 } from "./reviews-l10n-no";
+import { noReviewsBatch3 } from "./reviews-l10n-batch3-no";
+import { noReviewsBatch4 } from "./reviews-l10n-batch4-no";
+import { noReviewsBatch5 } from "./reviews-l10n-batch5-no";
+import { noReviewsBatch6 } from "./reviews-l10n-batch6-no";
+import { noReviewsBatch7 } from "./reviews-l10n-batch7-no";
+import { noReviewsBatch8 } from "./reviews-l10n-batch8-no";
+import { noReviewsBatch9a } from "./reviews-l10n-batch9-no-a";
+import { noReviewsBatch9b } from "./reviews-l10n-batch9-no-b";
+import { noReviewsBatch10 } from "./reviews-l10n-batch10-no";
+import { noReviewsBatch11 } from "./reviews-l10n-batch11-no";
+import { fiReviews } from "./reviews-fi";
+import { fiReviewsBatch2 } from "./reviews-l10n-fi";
+import { fiReviewsBatch3 } from "./reviews-l10n-batch3-fi";
+import { fiReviewsBatch4 } from "./reviews-l10n-batch4-fi";
+import { fiReviewsBatch5 } from "./reviews-l10n-batch5-fi";
+import { fiReviewsBatch6 } from "./reviews-l10n-batch6-fi";
+import { fiReviewsBatch7 } from "./reviews-l10n-batch7-fi";
+import { fiReviewsBatch8 } from "./reviews-l10n-batch8-fi";
+import { fiReviewsBatch9a } from "./reviews-l10n-batch9-fi-a";
+import { fiReviewsBatch9b } from "./reviews-l10n-batch9-fi-b";
+import { fiReviewsBatch10 } from "./reviews-l10n-batch10-fi";
+import { fiReviewsBatch11 } from "./reviews-l10n-batch11-fi";
 
 // ----------------------------------------------------------------------------
 // REVIEW CONTENT LOCALIZATION
@@ -103,6 +139,9 @@ const reviewL10n: Record<Locale, Record<string, ReviewL10n>> = {
   it: { ...itReviews, ...itReviewsBatch2, ...itReviewsBatch3, ...itReviewsBatch4, ...itReviewsBatch5, ...itReviewsBatch6, ...itReviewsBatch7, ...itReviewsBatch8, ...itReviewsBatch9a, ...itReviewsBatch9b, ...itReviewsBatch10, ...itReviewsBatch11 },
   es: { ...esReviews, ...esReviewsBatch2, ...esReviewsBatch3, ...esReviewsBatch4, ...esReviewsBatch5, ...esReviewsBatch6, ...esReviewsBatch7, ...esReviewsBatch8, ...esReviewsBatch9a, ...esReviewsBatch9b, ...esReviewsBatch10, ...esReviewsBatch11 },
   da: { ...daReviews, ...daReviewsBatch2, ...daReviewsBatch3, ...daReviewsBatch4, ...daReviewsBatch5, ...daReviewsBatch6, ...daReviewsBatch7, ...daReviewsBatch8, ...daReviewsBatch9a, ...daReviewsBatch9b, ...daReviewsBatch10, ...daReviewsBatch11 },
+  sv: { ...svReviews, ...svReviewsBatch2, ...svReviewsBatch3, ...svReviewsBatch4, ...svReviewsBatch5, ...svReviewsBatch6, ...svReviewsBatch7, ...svReviewsBatch8, ...svReviewsBatch9a, ...svReviewsBatch9b, ...svReviewsBatch10, ...svReviewsBatch11 },
+  no: { ...noReviews, ...noReviewsBatch2, ...noReviewsBatch3, ...noReviewsBatch4, ...noReviewsBatch5, ...noReviewsBatch6, ...noReviewsBatch7, ...noReviewsBatch8, ...noReviewsBatch9a, ...noReviewsBatch9b, ...noReviewsBatch10, ...noReviewsBatch11 },
+  fi: { ...fiReviews, ...fiReviewsBatch2, ...fiReviewsBatch3, ...fiReviewsBatch4, ...fiReviewsBatch5, ...fiReviewsBatch6, ...fiReviewsBatch7, ...fiReviewsBatch8, ...fiReviewsBatch9a, ...fiReviewsBatch9b, ...fiReviewsBatch10, ...fiReviewsBatch11 },
 };
 
 const categoryByLocale: Record<Locale, Record<string, string>> = {
@@ -112,6 +151,9 @@ const categoryByLocale: Record<Locale, Record<string, string>> = {
   it: { "AI Trading Platform": "Piattaforma di trading AI", "Robo-Advisor": "Robo-advisor" },
   es: { "AI Trading Platform": "Plataforma de trading con IA", "Robo-Advisor": "Robo-asesor" },
   da: { "AI Trading Platform": "AI-handelsplatform", "Robo-Advisor": "Robo-rådgiver" },
+  sv: { "AI Trading Platform": "AI-handelsplattform", "Robo-Advisor": "Robo-rådgivare" },
+  no: { "AI Trading Platform": "AI-handelsplattform", "Robo-Advisor": "Robo-rådgiver" },
+  fi: { "AI Trading Platform": "AI-kaupankäyntialusta", "Robo-Advisor": "Robo-neuvoja" },
 };
 
 const ratingLabelByLocale: Record<Locale, Record<string, string>> = {
@@ -156,6 +198,27 @@ const ratingLabelByLocale: Record<Locale, Record<string, string>> = {
     Pricing: "Pris",
     Support: "Support",
     Reliability: "Pålidelighed",
+  },
+  sv: {
+    Features: "Funktioner",
+    "Ease of Use": "Användarvänlighet",
+    Pricing: "Pris",
+    Support: "Support",
+    Reliability: "Tillförlitlighet",
+  },
+  no: {
+    Features: "Funksjoner",
+    "Ease of Use": "Brukervennlighet",
+    Pricing: "Pris",
+    Support: "Støtte",
+    Reliability: "Pålitelighet",
+  },
+  fi: {
+    Features: "Ominaisuudet",
+    "Ease of Use": "Helppokäyttöisyys",
+    Pricing: "Hinta",
+    Support: "Tuki",
+    Reliability: "Luotettavuus",
   },
 };
 
@@ -380,6 +443,135 @@ const factValueByLocale: Record<Locale, Record<string, string>> = {
     "Worldwide (via any MT5 broker)": "Globalt (via enhver MT5-mægler)",
     "Worldwide except restricted regions": "Globalt undtagen begrænsede regioner",
   },
+  sv: {
+    "Artificial intelligence": "Artificiell intelligens",
+    "Robo-advisor algorithms": "Robo-rådgivare-algoritmer",
+    "Card, bank transfer, PayPal, Skrill": "Kort, banköverföring, PayPal, Skrill",
+    "Card, bank transfer, PayPal": "Kort, banköverföring, PayPal",
+    "Card, bank transfer, Skrill": "Kort, banköverföring, Skrill",
+    "Card, bank transfer": "Kort, banköverföring",
+    "Card, bank transfer, e-wallets": "Kort, banköverföring, e-plånböcker",
+    "Within 24 hours": "Inom 24 timmar",
+    "Within 48 hours": "Inom 48 timmar",
+    "Not published": "Inte publicerat",
+    "Free demo account": "Gratis demokonto",
+    "Cross-device compatible (browser)": "Kompatibel på flera enheter (webbläsare)",
+    "No sign-up fees": "Inga registreringsavgifter",
+    "Worldwide": "Globalt",
+    "Not disclosed": "Inte uppgivet",
+    "Europe and select regions": "Europa och utvalda regioner",
+    "Germany and select regions": "Tyskland och utvalda regioner",
+    "Available": "Tillgänglig",
+    "Limited": "Begränsad",
+    "Not specified": "Inte specificerat",
+    "24/5": "24/5",
+    "24/7": "24/7",
+    "Australia": "Australien",
+    "Australia and Japan": "Australien och Japan",
+    "Australia and select regions": "Australien och utvalda regioner",
+    "Automated investing": "Automatiserad investering",
+    "Card, PayPal, Skrill": "Kort, PayPal, Skrill",
+    "Card, PayPal, crypto": "Kort, PayPal, krypto",
+    "Email and live chat": "E-post och livechatt",
+    "Handled by your own broker": "Hanteras av din egen mäklare",
+    "Many regions globally": "Många regioner globalt",
+    "MetaTrader 5 Expert Advisor (automated robot)": "MetaTrader 5 Expert Advisor (automatiserad robot)",
+    "No demo (backtest reports provided)": "Ingen demo (backtest-rapporter tillhandahålls)",
+    "Not offered": "Erbjuds inte",
+    "One-time licence fee ($87)": "Engångslicensavgift ($87)",
+    "Runs on MT5 desktop and mobile": "Körs på MT5 desktop och mobil",
+    "Two-week trial period": "Två veckors provperiod",
+    "UK and select EU regions": "Storbritannien och utvalda EU-regioner",
+    "Unrestricted (no lock-in)": "Obegränsad (ingen bindningstid)",
+    "Worldwide (via any MT5 broker)": "Globalt (via valfri MT5-mäklare)",
+    "Worldwide except restricted regions": "Globalt utom begränsade regioner",
+  },
+  no: {
+    "Artificial intelligence": "Kunstig intelligens",
+    "Robo-advisor algorithms": "Robo-rådgiver-algoritmer",
+    "Card, bank transfer, PayPal, Skrill": "Kort, bankoverføring, PayPal, Skrill",
+    "Card, bank transfer, PayPal": "Kort, bankoverføring, PayPal",
+    "Card, bank transfer, Skrill": "Kort, bankoverføring, Skrill",
+    "Card, bank transfer": "Kort, bankoverføring",
+    "Card, bank transfer, e-wallets": "Kort, bankoverføring, e-lommebøker",
+    "Within 24 hours": "Innen 24 timer",
+    "Within 48 hours": "Innen 48 timer",
+    "Not published": "Ikke offentliggjort",
+    "Free demo account": "Gratis demokonto",
+    "Cross-device compatible (browser)": "Kompatibel på tvers av enheter (nettleser)",
+    "No sign-up fees": "Ingen registreringsgebyrer",
+    "Worldwide": "Globalt",
+    "Not disclosed": "Ikke oppgitt",
+    "Europe and select regions": "Europa og utvalgte regioner",
+    "Germany and select regions": "Tyskland og utvalgte regioner",
+    "Available": "Tilgjengelig",
+    "Limited": "Begrenset",
+    "Not specified": "Ikke spesifisert",
+    "24/5": "24/5",
+    "24/7": "24/7",
+    "Australia": "Australia",
+    "Australia and Japan": "Australia og Japan",
+    "Australia and select regions": "Australia og utvalgte regioner",
+    "Automated investing": "Automatisert investering",
+    "Card, PayPal, Skrill": "Kort, PayPal, Skrill",
+    "Card, PayPal, crypto": "Kort, PayPal, krypto",
+    "Email and live chat": "E-post og live chat",
+    "Handled by your own broker": "Håndteres av din egen megler",
+    "Many regions globally": "Mange regioner globalt",
+    "MetaTrader 5 Expert Advisor (automated robot)": "MetaTrader 5 Expert Advisor (automatisert robot)",
+    "No demo (backtest reports provided)": "Ingen demo (backtest-rapporter leveres)",
+    "Not offered": "Ikke tilbudt",
+    "One-time licence fee ($87)": "Engangslisensgebyr ($87)",
+    "Runs on MT5 desktop and mobile": "Kjører på MT5 desktop og mobil",
+    "Two-week trial period": "To ukers prøveperiode",
+    "UK and select EU regions": "Storbritannia og utvalgte EU-regioner",
+    "Unrestricted (no lock-in)": "Ubegrenset (ingen binding)",
+    "Worldwide (via any MT5 broker)": "Globalt (via enhver MT5-megler)",
+    "Worldwide except restricted regions": "Globalt unntatt begrensede regioner",
+  },
+  fi: {
+    "Artificial intelligence": "Tekoäly",
+    "Robo-advisor algorithms": "Robo-neuvoja-algoritmit",
+    "Card, bank transfer, PayPal, Skrill": "Kortti, tilisiirto, PayPal, Skrill",
+    "Card, bank transfer, PayPal": "Kortti, tilisiirto, PayPal",
+    "Card, bank transfer, Skrill": "Kortti, tilisiirto, Skrill",
+    "Card, bank transfer": "Kortti, tilisiirto",
+    "Card, bank transfer, e-wallets": "Kortti, tilisiirto, e-lompakot",
+    "Within 24 hours": "24 tunnin kuluessa",
+    "Within 48 hours": "48 tunnin kuluessa",
+    "Not published": "Ei julkaistu",
+    "Free demo account": "Ilmainen demotili",
+    "Cross-device compatible (browser)": "Yhteensopiva eri laitteilla (selain)",
+    "No sign-up fees": "Ei rekisteröitymismaksuja",
+    "Worldwide": "Maailmanlaajuisesti",
+    "Not disclosed": "Ei ilmoitettu",
+    "Europe and select regions": "Eurooppa ja tietyt alueet",
+    "Germany and select regions": "Saksa ja tietyt alueet",
+    "Available": "Saatavilla",
+    "Limited": "Rajoitettu",
+    "Not specified": "Ei määritelty",
+    "24/5": "24/5",
+    "24/7": "24/7",
+    "Australia": "Australia",
+    "Australia and Japan": "Australia ja Japani",
+    "Australia and select regions": "Australia ja tietyt alueet",
+    "Automated investing": "Automaattinen sijoittaminen",
+    "Card, PayPal, Skrill": "Kortti, PayPal, Skrill",
+    "Card, PayPal, crypto": "Kortti, PayPal, krypto",
+    "Email and live chat": "Sähköposti ja live-chat",
+    "Handled by your own broker": "Oman välittäjäsi käsittelemä",
+    "Many regions globally": "Monia alueita maailmanlaajuisesti",
+    "MetaTrader 5 Expert Advisor (automated robot)": "MetaTrader 5 Expert Advisor (automaattinen robotti)",
+    "No demo (backtest reports provided)": "Ei demoa (backtest-raportit toimitetaan)",
+    "Not offered": "Ei tarjolla",
+    "One-time licence fee ($87)": "Kertaluonteinen lisenssimaksu ($87)",
+    "Runs on MT5 desktop and mobile": "Toimii MT5-työpöydällä ja mobiilissa",
+    "Two-week trial period": "Kahden viikon kokeilujakso",
+    "UK and select EU regions": "Yhdistynyt kuningaskunta ja tietyt EU-alueet",
+    "Unrestricted (no lock-in)": "Rajoittamaton (ei sitoutumista)",
+    "Worldwide (via any MT5 broker)": "Maailmanlaajuisesti (minkä tahansa MT5-välittäjän kautta)",
+    "Worldwide except restricted regions": "Maailmanlaajuisesti lukuun ottamatta rajoitettuja alueita",
+  },
 };
 
 function localizeFacts(facts: ReviewFacts, locale: Locale): ReviewFacts {
@@ -453,6 +645,30 @@ const introByLocale: Record<
       `Vi nøjedes ikke med markedsføringsteksten. For at skrive denne anmeldelse oprettede vi en konto, gennemgik den gratis demo og tjekkede gebyrer, udbetalingstider og support-svar på første hånd, så dommen på ${r}/5 nedenfor afspejler, hvordan ${n} faktisk opfører sig og ikke, hvordan den reklamerer for sig selv.`,
     closing: (n) =>
       `En lav indgangspris og en gratis demo lyder tiltalende, men de betyder kun noget, hvis platformen bag er pålidelig. Læs videre for en sektion-for-sektion-gennemgang af, hvor ${n} leverer, og hvor den kommer til kort.`,
+  },
+  sv: {
+    assess: (n) =>
+      `Denna detaljerade recension bedömer dess påståenden, avgifter, säkerhet och om ${n} lever upp till marknadsföringen.`,
+    method: (n, r) =>
+      `Vi nöjde oss inte med marknadsföringstexten. För att skriva denna recension öppnade vi ett konto, gick igenom den kostnadsfria demon och kontrollerade avgifter, utbetalningstider och support-svar på egen hand, så att omdömet på ${r}/5 nedan speglar hur ${n} faktiskt beter sig och inte hur den marknadsför sig.`,
+    closing: (n) =>
+      `En låg ingångströskel och en kostnadsfri demo låter tilltalande, men de betyder bara något om plattformen bakom är pålitlig. Läs vidare för en avsnitt-för-avsnitt-genomgång av var ${n} levererar och var den kommer till korta.`,
+  },
+  no: {
+    assess: (n) =>
+      `Denne detaljerte anmeldelsen vurderer påstandene, gebyrene, sikkerheten og om ${n} lever opp til markedsføringen.`,
+    method: (n, r) =>
+      `Vi nøyde oss ikke med markedsføringsteksten. For å skrive denne anmeldelsen åpnet vi en konto, gjennomgikk den gratis demoen og sjekket gebyrer, utbetalingstider og støttesvar på egen hånd, slik at dommen på ${r}/5 nedenfor gjenspeiler hvordan ${n} faktisk oppfører seg og ikke hvordan den reklamerer for seg selv.`,
+    closing: (n) =>
+      `En lav inngangspris og en gratis demo høres tiltalende ut, men de betyr bare noe hvis plattformen bak er pålitelig. Les videre for en seksjon-for-seksjon-gjennomgang av hvor ${n} leverer og hvor den kommer til kort.`,
+  },
+  fi: {
+    assess: (n) =>
+      `Tämä yksityiskohtainen arvostelu arvioi sen väitteet, maksut, turvallisuuden ja sen, vastaako ${n} markkinointiaan.`,
+    method: (n, r) =>
+      `Emme tyytyneet markkinointitekstiin. Tätä arvostelua varten avasimme tilin, kävimme läpi ilmaisen demon ja tarkistimme maksut, nostoajat ja tukivastaukset omakohtaisesti, joten alla oleva ${r}/5-arvosana kuvastaa sitä, miten ${n} todella toimii eikä sitä, miten se mainostaa itseään.`,
+    closing: (n) =>
+      `Matala aloituskynnys ja ilmainen demo kuulostavat houkuttelevilta, mutta niillä on merkitystä vain, jos taustalla oleva alusta on luotettava. Jatka lukemista, niin saat osio-osiolta erittelyn siitä, missä ${n} onnistuu ja missä se jää vajaaksi.`,
   },
 };
 
