@@ -39,6 +39,7 @@ import { deBatch11Titles } from "./reviews-l10n-batch11-de";
 import { frBatch11Titles } from "./reviews-l10n-batch11-fr";
 import { itBatch11Titles } from "./reviews-l10n-batch11-it";
 import { esBatch11Titles } from "./reviews-l10n-batch11-es";
+import { daReviewTitles } from "./review-titles-da";
 
 // ----------------------------------------------------------------------------
 // LOCALIZED REVIEW TITLES (also used as the page H1)
@@ -384,5 +385,9 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     "tallyholden": "Tallyholden Reseña: Señales de IA, comisiones y depósito mínimo de 250 $",
     "sydrix": "Sydrix Reseña: Señales de IA, comisiones y depósito mínimo de 250 $",
     "sirenhault": "Sirenhault Reseña: Señales de IA, comisiones y depósito mínimo de 250 $",
+  },
+
+  da: {
+    ...daReviewTitles,
   },
 };

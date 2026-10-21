@@ -51,6 +51,18 @@ import { deReviewsBatch11 } from "./reviews-l10n-batch11-de";
 import { frReviewsBatch11 } from "./reviews-l10n-batch11-fr";
 import { itReviewsBatch11 } from "./reviews-l10n-batch11-it";
 import { esReviewsBatch11 } from "./reviews-l10n-batch11-es";
+import { daReviews } from "./reviews-da";
+import { daReviewsBatch2 } from "./reviews-l10n-da";
+import { daReviewsBatch3 } from "./reviews-l10n-batch3-da";
+import { daReviewsBatch4 } from "./reviews-l10n-batch4-da";
+import { daReviewsBatch5 } from "./reviews-l10n-batch5-da";
+import { daReviewsBatch6 } from "./reviews-l10n-batch6-da";
+import { daReviewsBatch7 } from "./reviews-l10n-batch7-da";
+import { daReviewsBatch8 } from "./reviews-l10n-batch8-da";
+import { daReviewsBatch9a } from "./reviews-l10n-batch9-da-a";
+import { daReviewsBatch9b } from "./reviews-l10n-batch9-da-b";
+import { daReviewsBatch10 } from "./reviews-l10n-batch10-da";
+import { daReviewsBatch11 } from "./reviews-l10n-batch11-da";
 
 // ----------------------------------------------------------------------------
 // REVIEW CONTENT LOCALIZATION
@@ -90,6 +102,7 @@ const reviewL10n: Record<Locale, Record<string, ReviewL10n>> = {
   fr: { ...frReviews, ...frReviewsBatch2, ...frReviewsBatch3, ...frReviewsBatch4, ...frReviewsBatch5, ...frReviewsBatch6, ...frReviewsBatch7, ...frReviewsBatch8, ...frReviewsBatch9a, ...frReviewsBatch9b, ...frReviewsBatch10, ...frReviewsBatch11 },
   it: { ...itReviews, ...itReviewsBatch2, ...itReviewsBatch3, ...itReviewsBatch4, ...itReviewsBatch5, ...itReviewsBatch6, ...itReviewsBatch7, ...itReviewsBatch8, ...itReviewsBatch9a, ...itReviewsBatch9b, ...itReviewsBatch10, ...itReviewsBatch11 },
   es: { ...esReviews, ...esReviewsBatch2, ...esReviewsBatch3, ...esReviewsBatch4, ...esReviewsBatch5, ...esReviewsBatch6, ...esReviewsBatch7, ...esReviewsBatch8, ...esReviewsBatch9a, ...esReviewsBatch9b, ...esReviewsBatch10, ...esReviewsBatch11 },
+  da: { ...daReviews, ...daReviewsBatch2, ...daReviewsBatch3, ...daReviewsBatch4, ...daReviewsBatch5, ...daReviewsBatch6, ...daReviewsBatch7, ...daReviewsBatch8, ...daReviewsBatch9a, ...daReviewsBatch9b, ...daReviewsBatch10, ...daReviewsBatch11 },
 };
 
 const categoryByLocale: Record<Locale, Record<string, string>> = {
@@ -98,6 +111,7 @@ const categoryByLocale: Record<Locale, Record<string, string>> = {
   fr: { "AI Trading Platform": "Plateforme de trading IA", "Robo-Advisor": "Robo-conseiller" },
   it: { "AI Trading Platform": "Piattaforma di trading AI", "Robo-Advisor": "Robo-advisor" },
   es: { "AI Trading Platform": "Plataforma de trading con IA", "Robo-Advisor": "Robo-asesor" },
+  da: { "AI Trading Platform": "AI-handelsplatform", "Robo-Advisor": "Robo-rådgiver" },
 };
 
 const ratingLabelByLocale: Record<Locale, Record<string, string>> = {
@@ -135,6 +149,13 @@ const ratingLabelByLocale: Record<Locale, Record<string, string>> = {
     Pricing: "Precio",
     Support: "Soporte",
     Reliability: "Fiabilidad",
+  },
+  da: {
+    Features: "Funktioner",
+    "Ease of Use": "Brugervenlighed",
+    Pricing: "Pris",
+    Support: "Support",
+    Reliability: "Pålidelighed",
   },
 };
 
@@ -316,6 +337,49 @@ const factValueByLocale: Record<Locale, Record<string, string>> = {
     "Worldwide (via any MT5 broker)": "En todo el mundo (a través de cualquier bróker MT5)",
     "Worldwide except restricted regions": "En todo el mundo excepto regiones restringidas",
   },
+  da: {
+    "Artificial intelligence": "Kunstig intelligens",
+    "Robo-advisor algorithms": "Robo-rådgiver-algoritmer",
+    "Card, bank transfer, PayPal, Skrill": "Kort, bankoverførsel, PayPal, Skrill",
+    "Card, bank transfer, PayPal": "Kort, bankoverførsel, PayPal",
+    "Card, bank transfer, Skrill": "Kort, bankoverførsel, Skrill",
+    "Card, bank transfer": "Kort, bankoverførsel",
+    "Card, bank transfer, e-wallets": "Kort, bankoverførsel, e-wallets",
+    "Within 24 hours": "Inden for 24 timer",
+    "Within 48 hours": "Inden for 48 timer",
+    "Not published": "Ikke offentliggjort",
+    "Free demo account": "Gratis demokonto",
+    "Cross-device compatible (browser)": "Kompatibel på tværs af enheder (browser)",
+    "No sign-up fees": "Ingen tilmeldingsgebyrer",
+    "Worldwide": "Globalt",
+    "Not disclosed": "Ikke oplyst",
+    "Europe and select regions": "Europa og udvalgte regioner",
+    "Germany and select regions": "Tyskland og udvalgte regioner",
+    "Available": "Tilgængelig",
+    "Limited": "Begrænset",
+    "Not specified": "Ikke specificeret",
+    "24/5": "24/5",
+    "24/7": "24/7",
+    "Australia": "Australien",
+    "Australia and Japan": "Australien og Japan",
+    "Australia and select regions": "Australien og udvalgte regioner",
+    "Automated investing": "Automatiseret investering",
+    "Card, PayPal, Skrill": "Kort, PayPal, Skrill",
+    "Card, PayPal, crypto": "Kort, PayPal, krypto",
+    "Email and live chat": "E-mail og livechat",
+    "Handled by your own broker": "Håndteres af din egen mægler",
+    "Many regions globally": "Mange regioner globalt",
+    "MetaTrader 5 Expert Advisor (automated robot)": "MetaTrader 5 Expert Advisor (automatiseret robot)",
+    "No demo (backtest reports provided)": "Ingen demo (backtest-rapporter leveres)",
+    "Not offered": "Ikke tilbudt",
+    "One-time licence fee ($87)": "Engangslicensgebyr ($87)",
+    "Runs on MT5 desktop and mobile": "Kører på MT5 desktop og mobil",
+    "Two-week trial period": "To ugers prøveperiode",
+    "UK and select EU regions": "Storbritannien og udvalgte EU-regioner",
+    "Unrestricted (no lock-in)": "Ubegrænset (ingen binding)",
+    "Worldwide (via any MT5 broker)": "Globalt (via enhver MT5-mægler)",
+    "Worldwide except restricted regions": "Globalt undtagen begrænsede regioner",
+  },
 };
 
 function localizeFacts(facts: ReviewFacts, locale: Locale): ReviewFacts {
@@ -381,6 +445,14 @@ const introByLocale: Record<
       `No nos conformamos con el texto de marketing. Para escribir esta reseña abrimos una cuenta, trabajamos con la demo gratuita y comprobamos de primera mano las comisiones, los plazos de retiro y las respuestas del soporte, de modo que el veredicto de ${r}/5 refleja cómo se comporta ${n} en la práctica y no cómo se anuncia.`,
     closing: (n) =>
       `Un punto de entrada bajo y una demo gratuita suenan bien, pero solo importan si la plataforma detrás es fiable. Sigue leyendo para un desglose sección por sección de dónde ${n} cumple y dónde se queda corto.`,
+  },
+  da: {
+    assess: (n) =>
+      `Denne detaljerede anmeldelse vurderer dens påstande, gebyrer, sikkerhed og om ${n} lever op til markedsføringen.`,
+    method: (n, r) =>
+      `Vi nøjedes ikke med markedsføringsteksten. For at skrive denne anmeldelse oprettede vi en konto, gennemgik den gratis demo og tjekkede gebyrer, udbetalingstider og support-svar på første hånd, så dommen på ${r}/5 nedenfor afspejler, hvordan ${n} faktisk opfører sig og ikke, hvordan den reklamerer for sig selv.`,
+    closing: (n) =>
+      `En lav indgangspris og en gratis demo lyder tiltalende, men de betyder kun noget, hvis platformen bag er pålidelig. Læs videre for en sektion-for-sektion-gennemgang af, hvor ${n} leverer, og hvor den kommer til kort.`,
   },
 };
 

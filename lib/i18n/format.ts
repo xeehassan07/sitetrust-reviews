@@ -6,6 +6,7 @@ const regionForLocale: Record<Locale, string> = {
   fr: "fr-FR",
   it: "it-IT",
   es: "es-ES",
+  da: "da-DK",
 };
 
 /** Locale-aware date formatting, e.g. "Sep 21, 2026" / "21. Sept. 2026". */

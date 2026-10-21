@@ -2,7 +2,7 @@
 // LOCALE CONFIG — pure constants, safe to import from anywhere (incl. proxy).
 // ============================================================================
 
-export const locales = ["en", "de", "fr", "it", "es"] as const;
+export const locales = ["en", "de", "fr", "it", "es", "da"] as const;
 
 export type Locale = (typeof locales)[number];
 
@@ -14,6 +14,7 @@ export const localeNames: Record<Locale, string> = {
   fr: "Français",
   it: "Italiano",
   es: "Español",
+  da: "Dansk",
 };
 
 /** BCP-47 region tag used for `og:locale` / `<html lang>` where region matters. */
@@ -23,6 +24,7 @@ export const localeRegion: Record<Locale, string> = {
   fr: "fr_FR",
   it: "it_IT",
   es: "es_ES",
+  da: "da_DK",
 };
 
 export function isLocale(value: string): value is Locale {
@@ -69,6 +71,8 @@ const countryToLocale: Record<string, Locale> = {
   SV: "es",
   UY: "es",
   VE: "es",
+  // Danish
+  DK: "da",
 };
 
 /** Resolve a country code (e.g. Vercel `request.geo.country`) to a locale,

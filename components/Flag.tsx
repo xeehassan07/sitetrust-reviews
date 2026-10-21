@@ -66,5 +66,13 @@ function renderFlag(locale: Locale) {
           <rect y="15" width="30" height="5" fill="#AA151B" />
         </svg>
       );
+    case "da":
+      return (
+        <svg viewBox="0 0 30 20" className="h-full w-full">
+          <rect width="30" height="20" fill="#C8102E" />
+          <rect x="10" width="4" height="20" fill="#fff" />
+          <rect y="8" width="30" height="4" fill="#fff" />
+        </svg>
+      );
   }
 }
