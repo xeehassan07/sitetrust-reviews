@@ -7,6 +7,7 @@ import { batch7 } from "./reviews-batch7";
 import { batch8 } from "./reviews-batch8";
 import { batch9 } from "./reviews-batch9";
 import { batch10 } from "./reviews-batch10";
+import { batch11 } from "./reviews-batch11";
 
 // ============================================================================
 // REVIEW DATA
@@ -8249,6 +8250,7 @@ export const reviews: Review[] = [
   ...batch8,
   ...batch9,
   ...batch10,
+  ...batch11,
 ];
 
 export function getReview(slug: string): Review | undefined {

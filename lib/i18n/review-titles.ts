@@ -35,6 +35,10 @@ import { deBatch10Titles } from "./reviews-l10n-batch10-de";
 import { frBatch10Titles } from "./reviews-l10n-batch10-fr";
 import { itBatch10Titles } from "./reviews-l10n-batch10-it";
 import { esBatch10Titles } from "./reviews-l10n-batch10-es";
+import { deBatch11Titles } from "./reviews-l10n-batch11-de";
+import { frBatch11Titles } from "./reviews-l10n-batch11-fr";
+import { itBatch11Titles } from "./reviews-l10n-batch11-it";
+import { esBatch11Titles } from "./reviews-l10n-batch11-es";
 
 // ----------------------------------------------------------------------------
 // LOCALIZED REVIEW TITLES (also used as the page H1)
@@ -56,6 +60,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     ...deBatch9aTitles,
     ...deBatch9bTitles,
     ...deBatch10Titles,
+    ...deBatch11Titles,
     "kapiton-fluxar": "Kapiton Fluxar Test: KI-Signale, Gebühren und echte Testergebnisse",
     "filarnix": "Filarnix Test: Automatisiertes KI-Trading zum Einrichten und Vergessen",
     "orlen-holding": "Orlen Holding Test: Signalbasierte KI-Recherche und Trading",
@@ -139,6 +144,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     ...frBatch9aTitles,
     ...frBatch9bTitles,
     ...frBatch10Titles,
+    ...frBatch11Titles,
     "kapiton-fluxar": "Kapiton Fluxar Avis : Signaux IA, frais et vrais résultats de test",
     "filarnix": "Filarnix Avis : Trading IA automatisé en mode pilotage automatique",
     "orlen-holding": "Orlen Holding Avis : Recherche et trading IA axés sur les signaux",
@@ -222,6 +228,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     ...itBatch9aTitles,
     ...itBatch9bTitles,
     ...itBatch10Titles,
+    ...itBatch11Titles,
     "kapiton-fluxar": "Kapiton Fluxar Recensione: Segnali AI, commissioni e veri risultati del test",
     "filarnix": "Filarnix Recensione: Trading AI automatico imposta e dimentica",
     "orlen-holding": "Orlen Holding Recensione: Ricerca e trading AI incentrati sui segnali",
@@ -305,6 +312,7 @@ export const reviewTitles: Record<Locale, Record<string, string>> = {
     ...esBatch9aTitles,
     ...esBatch9bTitles,
     ...esBatch10Titles,
+    ...esBatch11Titles,
     "kapiton-fluxar": "Kapiton Fluxar Reseña: Señales de IA, comisiones y resultados reales",
     "filarnix": "Filarnix Reseña: Trading automático con IA configúralo y olvídalo",
     "orlen-holding": "Orlen Holding Reseña: Investigación y trading con IA centrados en señales",
