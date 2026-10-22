@@ -51,6 +51,10 @@ import { deReviewsBatch11 } from "./reviews-l10n-batch11-de";
 import { frReviewsBatch11 } from "./reviews-l10n-batch11-fr";
 import { itReviewsBatch11 } from "./reviews-l10n-batch11-it";
 import { esReviewsBatch11 } from "./reviews-l10n-batch11-es";
+import { deReviewsBatch12 } from "./reviews-l10n-batch12-de";
+import { frReviewsBatch12 } from "./reviews-l10n-batch12-fr";
+import { itReviewsBatch12 } from "./reviews-l10n-batch12-it";
+import { esReviewsBatch12 } from "./reviews-l10n-batch12-es";
 import { daReviews } from "./reviews-da";
 import { daReviewsBatch2 } from "./reviews-l10n-da";
 import { daReviewsBatch3 } from "./reviews-l10n-batch3-da";
@@ -63,6 +67,7 @@ import { daReviewsBatch9a } from "./reviews-l10n-batch9-da-a";
 import { daReviewsBatch9b } from "./reviews-l10n-batch9-da-b";
 import { daReviewsBatch10 } from "./reviews-l10n-batch10-da";
 import { daReviewsBatch11 } from "./reviews-l10n-batch11-da";
+import { daReviewsBatch12 } from "./reviews-l10n-batch12-da";
 import { svReviews } from "./reviews-sv";
 import { svReviewsBatch2 } from "./reviews-l10n-sv";
 import { svReviewsBatch3 } from "./reviews-l10n-batch3-sv";
@@ -75,6 +80,7 @@ import { svReviewsBatch9a } from "./reviews-l10n-batch9-sv-a";
 import { svReviewsBatch9b } from "./reviews-l10n-batch9-sv-b";
 import { svReviewsBatch10 } from "./reviews-l10n-batch10-sv";
 import { svReviewsBatch11 } from "./reviews-l10n-batch11-sv";
+import { svReviewsBatch12 } from "./reviews-l10n-batch12-sv";
 import { noReviews } from "./reviews-no";
 import { noReviewsBatch2 } from "./reviews-l10n-no";
 import { noReviewsBatch3 } from "./reviews-l10n-batch3-no";
@@ -87,6 +93,7 @@ import { noReviewsBatch9a } from "./reviews-l10n-batch9-no-a";
 import { noReviewsBatch9b } from "./reviews-l10n-batch9-no-b";
 import { noReviewsBatch10 } from "./reviews-l10n-batch10-no";
 import { noReviewsBatch11 } from "./reviews-l10n-batch11-no";
+import { noReviewsBatch12 } from "./reviews-l10n-batch12-no";
 import { fiReviews } from "./reviews-fi";
 import { fiReviewsBatch2 } from "./reviews-l10n-fi";
 import { fiReviewsBatch3 } from "./reviews-l10n-batch3-fi";
@@ -99,6 +106,7 @@ import { fiReviewsBatch9a } from "./reviews-l10n-batch9-fi-a";
 import { fiReviewsBatch9b } from "./reviews-l10n-batch9-fi-b";
 import { fiReviewsBatch10 } from "./reviews-l10n-batch10-fi";
 import { fiReviewsBatch11 } from "./reviews-l10n-batch11-fi";
+import { fiReviewsBatch12 } from "./reviews-l10n-batch12-fi";
 
 // ----------------------------------------------------------------------------
 // REVIEW CONTENT LOCALIZATION
@@ -134,14 +142,14 @@ export type ReviewL10n = {
 
 const reviewL10n: Record<Locale, Record<string, ReviewL10n>> = {
   en: {},
-  de: { ...deReviews, ...deReviewsBatch2, ...deReviewsBatch3, ...deReviewsBatch4, ...deReviewsBatch5, ...deReviewsBatch6, ...deReviewsBatch7, ...deReviewsBatch8, ...deReviewsBatch9a, ...deReviewsBatch9b, ...deReviewsBatch10, ...deReviewsBatch11 },
-  fr: { ...frReviews, ...frReviewsBatch2, ...frReviewsBatch3, ...frReviewsBatch4, ...frReviewsBatch5, ...frReviewsBatch6, ...frReviewsBatch7, ...frReviewsBatch8, ...frReviewsBatch9a, ...frReviewsBatch9b, ...frReviewsBatch10, ...frReviewsBatch11 },
-  it: { ...itReviews, ...itReviewsBatch2, ...itReviewsBatch3, ...itReviewsBatch4, ...itReviewsBatch5, ...itReviewsBatch6, ...itReviewsBatch7, ...itReviewsBatch8, ...itReviewsBatch9a, ...itReviewsBatch9b, ...itReviewsBatch10, ...itReviewsBatch11 },
-  es: { ...esReviews, ...esReviewsBatch2, ...esReviewsBatch3, ...esReviewsBatch4, ...esReviewsBatch5, ...esReviewsBatch6, ...esReviewsBatch7, ...esReviewsBatch8, ...esReviewsBatch9a, ...esReviewsBatch9b, ...esReviewsBatch10, ...esReviewsBatch11 },
-  da: { ...daReviews, ...daReviewsBatch2, ...daReviewsBatch3, ...daReviewsBatch4, ...daReviewsBatch5, ...daReviewsBatch6, ...daReviewsBatch7, ...daReviewsBatch8, ...daReviewsBatch9a, ...daReviewsBatch9b, ...daReviewsBatch10, ...daReviewsBatch11 },
-  sv: { ...svReviews, ...svReviewsBatch2, ...svReviewsBatch3, ...svReviewsBatch4, ...svReviewsBatch5, ...svReviewsBatch6, ...svReviewsBatch7, ...svReviewsBatch8, ...svReviewsBatch9a, ...svReviewsBatch9b, ...svReviewsBatch10, ...svReviewsBatch11 },
-  no: { ...noReviews, ...noReviewsBatch2, ...noReviewsBatch3, ...noReviewsBatch4, ...noReviewsBatch5, ...noReviewsBatch6, ...noReviewsBatch7, ...noReviewsBatch8, ...noReviewsBatch9a, ...noReviewsBatch9b, ...noReviewsBatch10, ...noReviewsBatch11 },
-  fi: { ...fiReviews, ...fiReviewsBatch2, ...fiReviewsBatch3, ...fiReviewsBatch4, ...fiReviewsBatch5, ...fiReviewsBatch6, ...fiReviewsBatch7, ...fiReviewsBatch8, ...fiReviewsBatch9a, ...fiReviewsBatch9b, ...fiReviewsBatch10, ...fiReviewsBatch11 },
+  de: { ...deReviews, ...deReviewsBatch2, ...deReviewsBatch3, ...deReviewsBatch4, ...deReviewsBatch5, ...deReviewsBatch6, ...deReviewsBatch7, ...deReviewsBatch8, ...deReviewsBatch9a, ...deReviewsBatch9b, ...deReviewsBatch10, ...deReviewsBatch11, ...deReviewsBatch12 },
+  fr: { ...frReviews, ...frReviewsBatch2, ...frReviewsBatch3, ...frReviewsBatch4, ...frReviewsBatch5, ...frReviewsBatch6, ...frReviewsBatch7, ...frReviewsBatch8, ...frReviewsBatch9a, ...frReviewsBatch9b, ...frReviewsBatch10, ...frReviewsBatch11, ...frReviewsBatch12 },
+  it: { ...itReviews, ...itReviewsBatch2, ...itReviewsBatch3, ...itReviewsBatch4, ...itReviewsBatch5, ...itReviewsBatch6, ...itReviewsBatch7, ...itReviewsBatch8, ...itReviewsBatch9a, ...itReviewsBatch9b, ...itReviewsBatch10, ...itReviewsBatch11, ...itReviewsBatch12 },
+  es: { ...esReviews, ...esReviewsBatch2, ...esReviewsBatch3, ...esReviewsBatch4, ...esReviewsBatch5, ...esReviewsBatch6, ...esReviewsBatch7, ...esReviewsBatch8, ...esReviewsBatch9a, ...esReviewsBatch9b, ...esReviewsBatch10, ...esReviewsBatch11, ...esReviewsBatch12 },
+  da: { ...daReviews, ...daReviewsBatch2, ...daReviewsBatch3, ...daReviewsBatch4, ...daReviewsBatch5, ...daReviewsBatch6, ...daReviewsBatch7, ...daReviewsBatch8, ...daReviewsBatch9a, ...daReviewsBatch9b, ...daReviewsBatch10, ...daReviewsBatch11, ...daReviewsBatch12 },
+  sv: { ...svReviews, ...svReviewsBatch2, ...svReviewsBatch3, ...svReviewsBatch4, ...svReviewsBatch5, ...svReviewsBatch6, ...svReviewsBatch7, ...svReviewsBatch8, ...svReviewsBatch9a, ...svReviewsBatch9b, ...svReviewsBatch10, ...svReviewsBatch11, ...svReviewsBatch12 },
+  no: { ...noReviews, ...noReviewsBatch2, ...noReviewsBatch3, ...noReviewsBatch4, ...noReviewsBatch5, ...noReviewsBatch6, ...noReviewsBatch7, ...noReviewsBatch8, ...noReviewsBatch9a, ...noReviewsBatch9b, ...noReviewsBatch10, ...noReviewsBatch11, ...noReviewsBatch12 },
+  fi: { ...fiReviews, ...fiReviewsBatch2, ...fiReviewsBatch3, ...fiReviewsBatch4, ...fiReviewsBatch5, ...fiReviewsBatch6, ...fiReviewsBatch7, ...fiReviewsBatch8, ...fiReviewsBatch9a, ...fiReviewsBatch9b, ...fiReviewsBatch10, ...fiReviewsBatch11, ...fiReviewsBatch12 },
 };
 
 const categoryByLocale: Record<Locale, Record<string, string>> = {
@@ -270,6 +278,7 @@ const factValueByLocale: Record<Locale, Record<string, string>> = {
     "Unrestricted (no lock-in)": "Uneingeschränkt (keine Bindung)",
     "Worldwide (via any MT5 broker)": "Weltweit (über jeden MT5-Broker)",
     "Worldwide except restricted regions": "Weltweit außer eingeschränkten Regionen",
+    "Monthly subscription": "Monatliches Abonnement",
   },
   fr: {
     "Artificial intelligence": "Intelligence artificielle",
@@ -313,6 +322,7 @@ const factValueByLocale: Record<Locale, Record<string, string>> = {
     "Unrestricted (no lock-in)": "Sans restriction (sans engagement)",
     "Worldwide (via any MT5 broker)": "Dans le monde entier (via tout courtier MT5)",
     "Worldwide except restricted regions": "Dans le monde entier sauf régions restreintes",
+    "Monthly subscription": "Abonnement mensuel",
   },
   it: {
     "Artificial intelligence": "Intelligenza artificiale",
@@ -356,6 +366,7 @@ const factValueByLocale: Record<Locale, Record<string, string>> = {
     "Unrestricted (no lock-in)": "Senza restrizioni (nessun vincolo)",
     "Worldwide (via any MT5 broker)": "In tutto il mondo (tramite qualsiasi broker MT5)",
     "Worldwide except restricted regions": "In tutto il mondo tranne regioni soggette a restrizioni",
+    "Monthly subscription": "Abbonamento mensile",
   },
   es: {
     "Artificial intelligence": "Inteligencia artificial",
@@ -399,6 +410,7 @@ const factValueByLocale: Record<Locale, Record<string, string>> = {
     "Unrestricted (no lock-in)": "Sin restricciones (sin permanencia)",
     "Worldwide (via any MT5 broker)": "En todo el mundo (a través de cualquier bróker MT5)",
     "Worldwide except restricted regions": "En todo el mundo excepto regiones restringidas",
+    "Monthly subscription": "Suscripción mensual",
   },
   da: {
     "Artificial intelligence": "Kunstig intelligens",
@@ -442,6 +454,7 @@ const factValueByLocale: Record<Locale, Record<string, string>> = {
     "Unrestricted (no lock-in)": "Ubegrænset (ingen binding)",
     "Worldwide (via any MT5 broker)": "Globalt (via enhver MT5-mægler)",
     "Worldwide except restricted regions": "Globalt undtagen begrænsede regioner",
+    "Monthly subscription": "Månedligt abonnement",
   },
   sv: {
     "Artificial intelligence": "Artificiell intelligens",
@@ -485,6 +498,7 @@ const factValueByLocale: Record<Locale, Record<string, string>> = {
     "Unrestricted (no lock-in)": "Obegränsad (ingen bindningstid)",
     "Worldwide (via any MT5 broker)": "Globalt (via valfri MT5-mäklare)",
     "Worldwide except restricted regions": "Globalt utom begränsade regioner",
+    "Monthly subscription": "Månadsabonnemang",
   },
   no: {
     "Artificial intelligence": "Kunstig intelligens",
@@ -528,6 +542,7 @@ const factValueByLocale: Record<Locale, Record<string, string>> = {
     "Unrestricted (no lock-in)": "Ubegrenset (ingen binding)",
     "Worldwide (via any MT5 broker)": "Globalt (via enhver MT5-megler)",
     "Worldwide except restricted regions": "Globalt unntatt begrensede regioner",
+    "Monthly subscription": "Månedlig abonnement",
   },
   fi: {
     "Artificial intelligence": "Tekoäly",
@@ -571,6 +586,7 @@ const factValueByLocale: Record<Locale, Record<string, string>> = {
     "Unrestricted (no lock-in)": "Rajoittamaton (ei sitoutumista)",
     "Worldwide (via any MT5 broker)": "Maailmanlaajuisesti (minkä tahansa MT5-välittäjän kautta)",
     "Worldwide except restricted regions": "Maailmanlaajuisesti lukuun ottamatta rajoitettuja alueita",
+    "Monthly subscription": "Kuukausitilaus",
   },
 };
 
