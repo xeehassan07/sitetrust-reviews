@@ -3,6 +3,7 @@ import { reviews } from "@/lib/reviews";
 import { authors } from "@/lib/authors";
 import { comparisonPairs } from "@/lib/comparisons";
 import { locales, localePath, type Locale } from "@/lib/i18n/config";
+import { getAllDropPosts, postLocale } from "@/lib/drop/posts";
 
 type Changefreq =
   | "always"
@@ -92,7 +93,15 @@ function buildEntries(): Entry[] {
     ),
   );
 
-  return [...staticPages, ...authorPages, ...reviewPages, ...comparePages];
+  // Drop-folder posts exist in one language only, so one URL each.
+  const dropPages: Entry[] = getAllDropPosts().map((p) => ({
+    loc: urlFor(postLocale(p), `/articles/${p.slug}`),
+    lastModified: new Date(p.dateModified || p.date || STATIC_LAST_MODIFIED),
+    changefreq: "monthly",
+    priority: 0.7,
+  }));
+
+  return [...staticPages, ...authorPages, ...reviewPages, ...comparePages, ...dropPages];
 }
 
 /** Escape a string for use inside XML text / attribute values. */
