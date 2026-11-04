@@ -3,12 +3,12 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getReview, reviews, toComparisonRow, toReviewCardData } from "@/lib/reviews";
 import { getAuthorByName } from "@/lib/authors";
-import { buildMetadata, jsonLdReview, jsonLdFaq } from "@/lib/seo";
+import { absoluteUrl, buildMetadata, jsonLdReview, jsonLdFaq } from "@/lib/seo";
 import { getLocale } from "@/lib/i18n/get-locale";
 import { getMessages } from "@/lib/i18n/messages";
-import { localePath } from "@/lib/i18n/config";
+import { defaultLocale, localePath } from "@/lib/i18n/config";
 import { formatDate, interpolate } from "@/lib/i18n/format";
-import { getLocalizedReview, localizeReviews } from "@/lib/i18n/reviews";
+import { getLocalizedReview, isReviewLocalized, localizeReviews } from "@/lib/i18n/reviews";
 import { assetDisplay } from "@/lib/assets";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -38,7 +38,7 @@ export async function generateMetadata({
   if (!review) return {};
 
   const m = getMessages(locale);
-  return buildMetadata({
+  const meta = buildMetadata({
     title: review.title ?? `${review.name} ${m.common.reviewTitleSuffix}`,
     description:
       review.metaDescription ??
@@ -54,6 +54,23 @@ export async function generateMetadata({
     modifiedTime: review.updatedAt,
     ogImage: `/reviews/${review.slug}/opengraph-image`,
   });
+
+  // English-only reviews serve the same English source on every locale URL,
+  // which would otherwise read as duplicate content with a false hreflang
+  // map. Canonicalise to the English page and noindex the non-English URLs.
+  if (!isReviewLocalized(review.slug, locale)) {
+    const english = absoluteUrl(localePath(defaultLocale, `/reviews/${review.slug}`));
+    return {
+      ...meta,
+      alternates: {
+        canonical: english,
+        languages: { "x-default": english, en: english },
+      },
+      ...(locale !== defaultLocale ? { robots: { index: false, follow: true } } : {}),
+    };
+  }
+
+  return meta;
 }
 
 /** Reusable heading + paragraphs section with a consistent heading style. */

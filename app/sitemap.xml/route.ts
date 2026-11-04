@@ -1,5 +1,6 @@
 import { site } from "@/lib/site";
 import { reviews } from "@/lib/reviews";
+import { isReviewLocalized } from "@/lib/i18n/reviews";
 import { authors } from "@/lib/authors";
 import { comparisonPairs } from "@/lib/comparisons";
 import { locales, localePath, type Locale } from "@/lib/i18n/config";
@@ -79,8 +80,17 @@ function buildEntries(): Entry[] {
     localizedEntries(`/author/${a.slug}`, STATIC_LAST_MODIFIED, "monthly", 0.5),
   );
 
-  const reviewPages = reviews.flatMap((r) =>
-    localizedEntries(`/reviews/${r.slug}`, new Date(r.updatedAt), "weekly", 0.8),
+  // Only list the locales that actually have localized content, so
+  // English-only reviews do not publish duplicate sitemap URLs across locales.
+  const reviewPages: Entry[] = reviews.flatMap((r) =>
+    locales
+      .filter((locale) => isReviewLocalized(r.slug, locale))
+      .map((locale) => ({
+        loc: urlFor(locale, `/reviews/${r.slug}`),
+        lastModified: new Date(r.updatedAt),
+        changefreq: "weekly",
+        priority: 0.8,
+      })),
   );
 
   const comparePages = comparisonPairs().flatMap((p) =>

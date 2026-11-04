@@ -756,6 +756,14 @@ export function getLocalizedReview(slug: string, locale: Locale): Review | undef
   return review ? localizeReview(review, locale) : undefined;
 }
 
+/** Whether `slug` has real localized content for `locale`. The English source
+ *  is always available, so "en" always returns true. Used to noindex the
+ *  non-English fallback URLs of English-only reviews. */
+export function isReviewLocalized(slug: string, locale: Locale): boolean {
+  if (locale === "en") return true;
+  return Boolean(reviewL10n[locale]?.[slug]);
+}
+
 /** Localize a whole list of reviews (identity for "en"). */
 export function localizeReviews(list: Review[], locale: Locale): Review[] {
   if (locale === "en") return list;
