@@ -14,6 +14,7 @@ export default function CtaButton({
   label?: string;
   className?: string;
 }) {
+  if (!href) return null;
   return (
     <a
       href={href}
