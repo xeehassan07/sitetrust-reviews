@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { authors, getAuthor } from "@/lib/authors";
+import { authors, getAuthor, isAuthorLocalized } from "@/lib/authors";
 import { reviews, toReviewCardData } from "@/lib/reviews";
-import { buildMetadata, jsonLdPerson } from "@/lib/seo";
+import { absoluteUrl, buildMetadata, jsonLdPerson } from "@/lib/seo";
 import { getLocale } from "@/lib/i18n/get-locale";
 import { getMessages } from "@/lib/i18n/messages";
-import { localePath } from "@/lib/i18n/config";
+import { defaultLocale, localePath } from "@/lib/i18n/config";
 import { interpolate } from "@/lib/i18n/format";
 import { localizeReviews } from "@/lib/i18n/reviews";
 import JsonLd from "@/components/JsonLd";
@@ -27,7 +27,7 @@ export async function generateMetadata({
 
   const locale = await getLocale();
   const m = getMessages(locale);
-  return buildMetadata({
+  const meta = buildMetadata({
     title: `${author.name} | ${m.author.metaTitleSuffix}`,
     description: `${author.name} ${interpolate(m.author.metaDescription, {
       role: author.role,
@@ -35,6 +35,22 @@ export async function generateMetadata({
     path: `/author/${author.slug}`,
     locale,
   });
+
+  // Author bios are English-only, so the non-English URLs would serve the
+  // same English content. Canonicalise to the English page and noindex them.
+  if (!isAuthorLocalized(locale)) {
+    const english = absoluteUrl(localePath(defaultLocale, `/author/${author.slug}`));
+    return {
+      ...meta,
+      alternates: {
+        canonical: english,
+        languages: { "x-default": english, en: english },
+      },
+      ...(locale !== defaultLocale ? { robots: { index: false, follow: true } } : {}),
+    };
+  }
+
+  return meta;
 }
 
 export default async function AuthorPage({

@@ -7,6 +7,8 @@
 //     A fake author page is worse for trust than no author page at all.
 // ============================================================================
 
+import type { Locale } from "./i18n/config";
+
 export type Author = {
   slug: string;
   name: string;
@@ -39,4 +41,10 @@ export function getAuthor(slug: string): Author | undefined {
 
 export function getAuthorByName(name: string): Author | undefined {
   return authors.find((a) => a.name === name);
+}
+
+/** Whether an author has real localized content for `locale`. Author bios are
+ *  currently English-only, so only "en" returns true. */
+export function isAuthorLocalized(locale: Locale): boolean {
+  return locale === "en";
 }

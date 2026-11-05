@@ -1,7 +1,7 @@
 import { site } from "@/lib/site";
 import { reviews } from "@/lib/reviews";
 import { isReviewLocalized } from "@/lib/i18n/reviews";
-import { authors } from "@/lib/authors";
+import { authors, isAuthorLocalized } from "@/lib/authors";
 import { comparisonPairs } from "@/lib/comparisons";
 import { locales, localePath, type Locale } from "@/lib/i18n/config";
 
@@ -76,8 +76,15 @@ function buildEntries(): Entry[] {
     localizedEntries(p.path, p.lastModified, p.changefreq, p.priority),
   );
 
-  const authorPages = authors.flatMap((a) =>
-    localizedEntries(`/author/${a.slug}`, STATIC_LAST_MODIFIED, "monthly", 0.5),
+  const authorPages: Entry[] = authors.flatMap((a) =>
+    locales
+      .filter((locale) => isAuthorLocalized(locale))
+      .map((locale) => ({
+        loc: urlFor(locale, `/author/${a.slug}`),
+        lastModified: STATIC_LAST_MODIFIED,
+        changefreq: "monthly",
+        priority: 0.5,
+      })),
   );
 
   // Only list the locales that actually have localized content, so

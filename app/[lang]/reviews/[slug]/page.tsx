@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getReview, reviews, toComparisonRow, toReviewCardData } from "@/lib/reviews";
 import { getAuthorByName } from "@/lib/authors";
-import { absoluteUrl, buildMetadata, jsonLdReview, jsonLdFaq } from "@/lib/seo";
+import { absoluteUrl, buildMetadata, jsonLdBreadcrumbs, jsonLdReview, jsonLdFaq } from "@/lib/seo";
 import { getLocale } from "@/lib/i18n/get-locale";
 import { getMessages } from "@/lib/i18n/messages";
 import { defaultLocale, localePath } from "@/lib/i18n/config";
@@ -137,20 +137,25 @@ export default async function ReviewPage({
   );
   const comparisonRows = [review, ...topAlternatives];
   const author = getAuthorByName(review.author);
+  const breadcrumbItems = [
+    { name: m.common.home, path: localePath(locale, "/") },
+    { name: m.reviews.breadcrumb, path: localePath(locale, "/reviews") },
+    { name: review.name, path: localePath(locale, `/reviews/${review.slug}`) },
+  ];
 
   return (
     <>
-      <JsonLd data={[jsonLdReview(review, locale), jsonLdFaq(review.faq)]} />
+      <JsonLd
+        data={[
+          jsonLdReview(review, locale),
+          jsonLdFaq(review.faq),
+          jsonLdBreadcrumbs(breadcrumbItems),
+        ]}
+      />
       <ReadingProgress />
 
       <div className="mx-auto max-w-7xl px-4 pt-10 pb-28 sm:px-6 lg:pb-12">
-        <Breadcrumbs
-          items={[
-            { name: m.common.home, path: localePath(locale, "/") },
-            { name: m.reviews.breadcrumb, path: localePath(locale, "/reviews") },
-            { name: review.name, path: localePath(locale, `/reviews/${review.slug}`) },
-          ]}
-        />
+        <Breadcrumbs items={breadcrumbItems} />
 
         {/* ======================= HEADER ======================= */}
         <header className="mt-6 border-b border-slate-200 pb-8">
