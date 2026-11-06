@@ -114,7 +114,7 @@ export const reviews11a: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "Opening a Sorvelutik account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
         ],
       },
       {
@@ -155,7 +155,7 @@ export const reviews11a: Review[] = [
       {
         question: "Does Sorvelutik charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The recurring cost is the broker spread built into each trade.",
+          "Sorvelutik advertises no account or setup fees. The cost that actually applies is the broker spread built into every trade.",
       },
       {
         question: "Does Sorvelutik have a demo account?",
@@ -175,12 +175,12 @@ export const reviews11a: Review[] = [
       {
         question: "How long do withdrawals take on Sorvelutik?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before you fund.",
+          "Sorvelutik says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Sorvelutik?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up costs nothing.",
+          "To sign up for Sorvelutik, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
       },
     ],
   },
@@ -296,7 +296,7 @@ export const reviews11a: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Complete the short form with your name, email, phone and country, then click the activation link in your inbox. There is no sign-up fee.",
+          "Opening a Ren Flowdex account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
         ],
       },
       {
@@ -337,7 +337,7 @@ export const reviews11a: Review[] = [
       {
         question: "Does Ren Flowdex charge platform fees?",
         answer:
-          "There is no platform or account fee. The broker spread on each trade is the only recurring cost.",
+          "Joining Ren Flowdex is free of account and setup fees; the broker spread on each trade is the cost you actually pay.",
       },
       {
         question: "Does Ren Flowdex have a demo account?",
@@ -357,12 +357,12 @@ export const reviews11a: Review[] = [
       {
         question: "How long do withdrawals take on Ren Flowdex?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before funding.",
+          "Ren Flowdex advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Ren Flowdex?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "To open Ren Flowdex, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews11a: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Account creation is free.",
+          "Creating a Rezerva Invest account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
         ],
       },
       {
@@ -519,7 +519,7 @@ export const reviews11a: Review[] = [
       {
         question: "Does Rezerva Invest charge platform fees?",
         answer:
-          "No platform or account fee is charged. The broker spread on each trade is the only recurring cost.",
+          "Sign-up on Rezerva Invest carries no account or setup fee, yet the broker spread still applies to each order.",
       },
       {
         question: "Does Rezerva Invest have a demo account?",
@@ -539,12 +539,12 @@ export const reviews11a: Review[] = [
       {
         question: "How long do withdrawals take on Rezerva Invest?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before you deposit.",
+          "Rezerva Invest advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Rezerva Invest?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. There is no sign-up fee.",
+          "Start with Rezerva Invest by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
       },
     ],
   },
@@ -660,7 +660,7 @@ export const reviews11a: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Fill in your name, email, phone and country, then confirm the activation link from your inbox. Creating the account costs nothing.",
+          "To sign up for Wertoven, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
         ],
       },
       {
@@ -701,7 +701,7 @@ export const reviews11a: Review[] = [
       {
         question: "Does Wertoven charge platform fees?",
         answer:
-          "There is no platform or account fee. The broker spread on each trade is the only recurring cost.",
+          "Wertoven advertises no account or setup fees. The cost that actually applies is the broker spread built into every trade.",
       },
       {
         question: "Does Wertoven have a demo account?",
@@ -721,12 +721,12 @@ export const reviews11a: Review[] = [
       {
         question: "How long do withdrawals take on Wertoven?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "Wertoven says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Wertoven?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Opening a Wertoven account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },

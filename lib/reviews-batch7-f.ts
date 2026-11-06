@@ -115,13 +115,13 @@ export const reviews7f: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Creating the account costs nothing.",
+          "On the Lithvestor site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
         ],
       },
       {
         heading: "Fund the account",
         paragraphs: [
-          "Deposit at least $250 by card, bank transfer, PayPal or Skrill, and keep the first deposit at the minimum while you assess the engine.",
+          "Deposit the $250 minimum on Lithvestor using card, bank transfer or e-wallet. Keep the first deposit small while you learn.",
         ],
       },
       {
@@ -156,7 +156,7 @@ export const reviews7f: Review[] = [
       {
         question: "Does Lithvestor charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The cost that does apply is the broker spread built into every trade.",
+          "The account itself is free at Lithvestor; what you keep paying is the broker spread on each trade.",
       },
       {
         question: "Does Lithvestor have a demo account?",
@@ -176,12 +176,12 @@ export const reviews7f: Review[] = [
       {
         question: "How long do withdrawals take on Lithvestor?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "Lithvestor says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Lithvestor?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "Creating a Lithvestor account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
       },
     ],
   },
@@ -297,7 +297,7 @@ export const reviews7f: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Supply your name, email, phone and country, then confirm the activation link emailed to you. Sign-up is free.",
+          "Creating a Lodeminting account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
         ],
       },
       {
@@ -358,12 +358,12 @@ export const reviews7f: Review[] = [
       {
         question: "How long do withdrawals take on Lodeminting?",
         answer:
-          "The site advertises withdrawals within 24 hours. Because timing can vary by broker and region, confirm with support before funding.",
+          "Lodeminting says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Lodeminting?",
         answer:
-          "Register on the official site with your basic details, confirm the emailed link, and you are ready to fund the account. Sign-up is free.",
+          "On the Lodeminting site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
       },
     ],
   },
@@ -479,7 +479,7 @@ export const reviews7f: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Complete the form with your name, email, phone and country, then confirm the link that arrives by email. Registration is free.",
+          "To sign up for Loxaris, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
         ],
       },
       {
@@ -540,12 +540,12 @@ export const reviews7f: Review[] = [
       {
         question: "How long do withdrawals take on Loxaris?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "Loxaris says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Loxaris?",
         answer:
-          "Register on the official site with your basic details, confirm the emailed activation link, and you can fund the account. Sign-up is free.",
+          "Opening a Loxaris account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },
@@ -702,7 +702,7 @@ export const reviews7f: Review[] = [
       {
         question: "Does Meer Dividbrook charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The cost that does apply is the broker spread built into every trade.",
+          "Joining Meer Dividbrook is free of account and setup fees; the broker spread on each trade is the cost you actually pay.",
       },
       {
         question: "Does Meer Dividbrook have a demo account?",
@@ -722,7 +722,7 @@ export const reviews7f: Review[] = [
       {
         question: "How long do withdrawals take on Meer Dividbrook?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "Meer Dividbrook advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Meer Dividbrook?",

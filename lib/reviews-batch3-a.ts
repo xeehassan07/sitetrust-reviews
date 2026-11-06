@@ -171,7 +171,7 @@ export const reviews3a: Review[] = [
       },
       {
         "question": "How do I sign up for Britannia AI?",
-        "answer": "Register on the official site with your name, email, phone and country, then confirm via the emailed link. Sign-up is free."
+        "answer": "To open Britannia AI, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free."
       }
     ]
   },

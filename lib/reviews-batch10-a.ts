@@ -116,7 +116,7 @@ export const reviews10a: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "Opening a Cortex Trade account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
         ],
       },
       {
@@ -182,7 +182,7 @@ export const reviews10a: Review[] = [
       {
         question: "How do I sign up for Cortex Trade?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up costs nothing.",
+          "To sign up for Cortex Trade, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
       },
     ],
   },
@@ -366,7 +366,7 @@ export const reviews10a: Review[] = [
       {
         question: "How do I sign up for Havuno Weroxi?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Creating the account is free.",
+          "Opening a Havuno Weroxi account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },
@@ -550,7 +550,7 @@ export const reviews10a: Review[] = [
       {
         question: "How do I sign up for Krelix Barden?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Creating the account is free.",
+          "Registration on Krelix Barden costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
       },
     ],
   },
@@ -668,7 +668,7 @@ export const reviews10a: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Account creation is free.",
+          "Registration on Skarveldun costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
         ],
       },
       {
@@ -729,12 +729,12 @@ export const reviews10a: Review[] = [
       {
         question: "How long do withdrawals take on Skarveldun?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before funding.",
+          "Withdrawals from Skarveldun are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       },
       {
         question: "How do I sign up for Skarveldun?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "To sign up for Skarveldun, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
       },
     ],
   },

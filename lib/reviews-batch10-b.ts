@@ -114,7 +114,7 @@ export const reviews10b: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "On the Vexaril Cormedax site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
         ],
       },
       {
@@ -155,7 +155,7 @@ export const reviews10b: Review[] = [
       {
         question: "Does Vexaril Cormedax charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The recurring cost is the broker spread built into each trade.",
+          "No setup or account fee is advertised by Vexaril Cormedax. The real cost is the broker spread on every order.",
       },
       {
         question: "Does Vexaril Cormedax have a demo account?",
@@ -175,12 +175,12 @@ export const reviews10b: Review[] = [
       {
         question: "How long do withdrawals take on Vexaril Cormedax?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before you fund.",
+          "Withdrawals from Vexaril Cormedax are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       },
       {
         question: "How do I sign up for Vexaril Cormedax?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up costs nothing.",
+          "Sign up for Vexaril Cormedax with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },
@@ -296,7 +296,7 @@ export const reviews10b: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Account creation is free.",
+          "To sign up for Slurvenix, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
         ],
       },
       {
@@ -357,12 +357,12 @@ export const reviews10b: Review[] = [
       {
         question: "How long do withdrawals take on Slurvenix?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before funding.",
+          "Slurvenix says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Slurvenix?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Opening a Slurvenix account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews10b: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Sign-up costs nothing.",
+          "To open Zmurkenaun, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {
@@ -539,12 +539,12 @@ export const reviews10b: Review[] = [
       {
         question: "How long do withdrawals take on Zmurkenaun?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before you deposit.",
+          "The stated withdrawal time on Zmurkenaun is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Zmurkenaun?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. There is no sign-up fee.",
+          "Sign up for Zmurkenaun with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },

@@ -114,7 +114,7 @@ export const reviews11d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. There is no sign-up fee.",
+          "Registration on Seyle Dexeris costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
         ],
       },
       {
@@ -180,7 +180,7 @@ export const reviews11d: Review[] = [
       {
         question: "How do I sign up for Seyle Dexeris?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "To sign up for Seyle Dexeris, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
       },
     ],
   },
@@ -357,12 +357,12 @@ export const reviews11d: Review[] = [
       {
         question: "How long do withdrawals take on Vekst Fundoria?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "Vekst Fundoria says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Vekst Fundoria?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. There is no sign-up fee.",
+          "Opening a Vekst Fundoria account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews11d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "Sign up for Velstand Paynor with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
         ],
       },
       {
@@ -544,7 +544,7 @@ export const reviews11d: Review[] = [
       {
         question: "How do I sign up for Velstand Paynor?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "On the Velstand Paynor site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
       },
     ],
   },

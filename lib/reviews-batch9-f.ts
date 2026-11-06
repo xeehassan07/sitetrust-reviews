@@ -114,7 +114,7 @@ export const reviews9f: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Account creation is free.",
+          "On the CalvenRidge Trust site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
         ],
       },
       {
@@ -175,7 +175,7 @@ export const reviews9f: Review[] = [
       {
         question: "How long do withdrawals take on CalvenRidge Trust?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before you fund.",
+          "Withdrawals from CalvenRidge Trust are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       },
       {
         question: "How do I sign up for CalvenRidge Trust?",
@@ -296,7 +296,7 @@ export const reviews9f: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Complete the form with your name, email, phone and country, then confirm the activation link from your inbox. There is no sign-up fee.",
+          "Creating a Tervionis GPT account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
         ],
       },
       {
@@ -337,7 +337,7 @@ export const reviews9f: Review[] = [
       {
         question: "Does Tervionis GPT charge platform fees?",
         answer:
-          "No account or setup fee is charged. The broker spread on each trade is the recurring cost.",
+          "Sign-up on Tervionis GPT carries no account or setup fee, yet the broker spread still applies to each order.",
       },
       {
         question: "Does Tervionis GPT have a demo account?",
@@ -357,12 +357,12 @@ export const reviews9f: Review[] = [
       {
         question: "How long do withdrawals take on Tervionis GPT?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "Tervionis GPT advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Tervionis GPT?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Start with Tervionis GPT by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews9f: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then click the activation link sent to your inbox. Creating the account is free.",
+          "To sign up for Profit Metro, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
         ],
       },
       {
@@ -544,7 +544,7 @@ export const reviews9f: Review[] = [
       {
         question: "How do I sign up for Profit Metro?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Opening a Profit Metro account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },
@@ -701,7 +701,7 @@ export const reviews9f: Review[] = [
       {
         question: "Does Elidoro App charge platform fees?",
         answer:
-          "No account or setup fee is charged. The broker spread on each trade is the recurring cost.",
+          "Elidoro App charges no platform or account fee, so the broker spread on each trade is the only recurring cost.",
       },
       {
         question: "Does Elidoro App have a demo account?",
@@ -721,12 +721,12 @@ export const reviews9f: Review[] = [
       {
         question: "How long do withdrawals take on Elidoro App?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "The stated withdrawal time on Elidoro App is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Elidoro App?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Sign up for Elidoro App with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },

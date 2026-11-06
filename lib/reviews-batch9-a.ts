@@ -114,7 +114,7 @@ export const reviews9a: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "Start with Zorqelix by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
         ],
       },
       {
@@ -175,12 +175,12 @@ export const reviews9a: Review[] = [
       {
         question: "How long do withdrawals take on Zorqelix?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before funding.",
+          "The stated withdrawal time on Zorqelix is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Zorqelix?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Registration on Zorqelix costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
       },
     ],
   },
@@ -296,7 +296,7 @@ export const reviews9a: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Complete the form with your name, email, phone and country, then confirm the activation link from your inbox. There is no sign-up fee.",
+          "To open AutoWealthFX, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {
@@ -362,7 +362,7 @@ export const reviews9a: Review[] = [
       {
         question: "How do I sign up for AutoWealthFX?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Sign up for AutoWealthFX with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },
@@ -539,12 +539,12 @@ export const reviews9a: Review[] = [
       {
         question: "How long do withdrawals take on Vencimira?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "Vencimira says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Vencimira?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Opening a Vencimira account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },
@@ -666,7 +666,7 @@ export const reviews9a: Review[] = [
       {
         heading: "Fund the account",
         paragraphs: [
-          "Deposit at least $250 by card, bank transfer, PayPal or Skrill, and keep the first deposit at the minimum while you assess the feed.",
+          "Fund Grascattivaz with the $250 minimum by card or bank transfer, and keep that first deposit small while you get used to the platform.",
         ],
       },
       {
@@ -701,7 +701,7 @@ export const reviews9a: Review[] = [
       {
         question: "Does Grascattivaz charge platform fees?",
         answer:
-          "No platform or account fee is charged. The broker spread on each trade is the recurring cost.",
+          "There is no platform charge to join Grascattivaz, but the broker spread is still taken out of each order you place.",
       },
       {
         question: "Does Grascattivaz have a demo account?",
@@ -726,7 +726,7 @@ export const reviews9a: Review[] = [
       {
         question: "How do I sign up for Grascattivaz?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "To sign up for Grascattivaz, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
       },
     ],
   },

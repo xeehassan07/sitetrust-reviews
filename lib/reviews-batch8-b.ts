@@ -114,7 +114,7 @@ export const reviews8b: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "Start with Monstead by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
         ],
       },
       {
@@ -175,12 +175,12 @@ export const reviews8b: Review[] = [
       {
         question: "How long do withdrawals take on Monstead?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before you fund.",
+          "Monstead advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Monstead?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up costs nothing.",
+          "Creating a Monstead account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
       },
     ],
   },
@@ -337,7 +337,7 @@ export const reviews8b: Review[] = [
       {
         question: "Does Pixum AI charge platform fees?",
         answer:
-          "No account or setup fee is charged. The broker spread on each trade is the only recurring cost.",
+          "Pixum AI charges no platform or account fee, so the broker spread on each trade is the only recurring cost.",
       },
       {
         question: "Does Pixum AI have a demo account?",
@@ -357,12 +357,12 @@ export const reviews8b: Review[] = [
       {
         question: "How long do withdrawals take on Pixum AI?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before funding.",
+          "The stated withdrawal time on Pixum AI is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Pixum AI?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. There is no sign-up fee.",
+          "Sign up for Pixum AI with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },
@@ -539,12 +539,12 @@ export const reviews8b: Review[] = [
       {
         question: "How long do withdrawals take on Stone Credholm?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before funding.",
+          "The stated withdrawal time on Stone Credholm is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Stone Credholm?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Registration on Stone Credholm costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
       },
     ],
   },
@@ -701,7 +701,7 @@ export const reviews8b: Review[] = [
       {
         question: "Does Trilox AI charge platform fees?",
         answer:
-          "There is no account or setup fee. The broker spread on each trade is the only recurring cost.",
+          "Sign-up on Trilox AI carries no account or setup fee, yet the broker spread still applies to each order.",
       },
       {
         question: "Does Trilox AI have a demo account?",
@@ -721,7 +721,7 @@ export const reviews8b: Review[] = [
       {
         question: "How long do withdrawals take on Trilox AI?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before you fund.",
+          "Trilox AI advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Trilox AI?",

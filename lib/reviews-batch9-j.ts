@@ -181,7 +181,7 @@ export const reviews9j: Review[] = [
       {
         question: "How do I sign up for Bold Reckonavence UK?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "To sign up for Bold Reckonavence UK, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
       },
     ],
   },
@@ -359,12 +359,12 @@ export const reviews9j: Review[] = [
       {
         question: "How long do withdrawals take on AJ Trading Edge?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before depositing.",
+          "Withdrawals from AJ Trading Edge are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       },
       {
         question: "How do I sign up for AJ Trading Edge?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. There is no sign-up fee.",
+          "On the AJ Trading Edge site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
       },
     ],
   },
@@ -481,7 +481,7 @@ export const reviews9j: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Fill in your name, email, phone and country, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "To open Saras Energia IT, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {
@@ -522,7 +522,7 @@ export const reviews9j: Review[] = [
       {
         question: "Does Saras Energia IT charge platform fees?",
         answer:
-          "There is no platform or account fee. The broker spread on each trade is the only recurring cost.",
+          "Saras Energia IT charges no platform or account fee, so the broker spread on each trade is the only recurring cost.",
       },
       {
         question: "What is the rules layer on Saras Energia IT?",
@@ -542,12 +542,12 @@ export const reviews9j: Review[] = [
       {
         question: "How long do withdrawals take on Saras Energia IT?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "The stated withdrawal time on Saras Energia IT is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Saras Energia IT?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Sign up for Saras Energia IT with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },
@@ -664,7 +664,7 @@ export const reviews9j: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Registration is free.",
+          "Start with BTD Stock Mining by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
         ],
       },
       {
@@ -710,7 +710,7 @@ export const reviews9j: Review[] = [
       {
         question: "Does BTD Stock Mining charge platform fees?",
         answer:
-          "No platform or account fee is charged. The broker spread on each trade is the recurring cost.",
+          "BTD Stock Mining is free to open, and the only recurring cost is the broker spread applied to every trade.",
       },
       {
         question: "Does BTD Stock Mining have a demo account?",
@@ -730,7 +730,7 @@ export const reviews9j: Review[] = [
       {
         question: "How do I sign up for BTD Stock Mining?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. There is no sign-up fee.",
+          "Registration on BTD Stock Mining costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
       },
     ],
   },

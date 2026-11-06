@@ -114,7 +114,7 @@ export const reviews9i: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Account creation is free.",
+          "Creating a Zing Markbit account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
         ],
       },
       {
@@ -175,12 +175,12 @@ export const reviews9i: Review[] = [
       {
         question: "How long do withdrawals take on Zing Markbit?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before you deposit.",
+          "Zing Markbit advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Zing Markbit?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Start with Zing Markbit by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
       },
     ],
   },
@@ -362,7 +362,7 @@ export const reviews9i: Review[] = [
       {
         question: "How do I sign up for G-GlobalPraksen?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. There is no sign-up fee.",
+          "To open G-GlobalPraksen, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews9i: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "To open Trading Signals AI, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {
@@ -539,12 +539,12 @@ export const reviews9i: Review[] = [
       {
         question: "How long do withdrawals take on Trading Signals AI?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "The stated withdrawal time on Trading Signals AI is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Trading Signals AI?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Sign up for Trading Signals AI with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },
@@ -660,7 +660,7 @@ export const reviews9i: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Account creation is free.",
+          "Start with Bitcoin Profit AI by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
         ],
       },
       {
@@ -721,12 +721,12 @@ export const reviews9i: Review[] = [
       {
         question: "How long do withdrawals take on Bitcoin Profit AI?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "The stated withdrawal time on Bitcoin Profit AI is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Bitcoin Profit AI?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Registration on Bitcoin Profit AI costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
       },
     ],
   },

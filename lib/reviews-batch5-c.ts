@@ -156,7 +156,7 @@ export const reviews5c: Review[] = [
       {
         question: "Does Polaris Ai charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The cost that does apply is the broker spread built into every trade.",
+          "No setup or account fee is advertised by Polaris Ai. The real cost is the broker spread on every order.",
       },
       {
         question: "Does Polaris Ai have a demo account?",
@@ -166,7 +166,7 @@ export const reviews5c: Review[] = [
       {
         question: "Can I use automatic mode on Polaris Ai?",
         answer:
-          "Yes. You can let the platform place trades automatically or keep it in alert-only mode and confirm each order yourself.",
+          "Automation on Polaris Ai reduces the manual work but not the risk, so review your positions regularly.",
       },
       {
         question: "Is Polaris Ai safe?",
@@ -176,12 +176,12 @@ export const reviews5c: Review[] = [
       {
         question: "How long do withdrawals take on Polaris Ai?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "Withdrawals from Polaris Ai are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       },
       {
         question: "How do I sign up for Polaris Ai?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "On the Polaris Ai site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
       },
     ],
   },
@@ -338,7 +338,7 @@ export const reviews5c: Review[] = [
       {
         question: "Does Reef Fundcrect charge platform fees?",
         answer:
-          "No account or setup fee is advertised. Your real cost is the broker spread on each trade you open.",
+          "There is no platform charge to join Reef Fundcrect, but the broker spread is still taken out of each order you place.",
       },
       {
         question: "Does Reef Fundcrect have a demo account?",
@@ -353,17 +353,17 @@ export const reviews5c: Review[] = [
       {
         question: "Is Reef Fundcrect legit or a scam?",
         answer:
-          "It presents as a genuine service with recognised payment methods, but returns are unaudited and crypto trading can produce losses.",
+          "Being legitimate is still not the same as being profitable. Reef Fundcrect is young and its promotional returns have no independent record, so keep your expectations grounded.",
       },
       {
         question: "How long do withdrawals take on Reef Fundcrect?",
         answer:
-          "The site advertises withdrawals within 24 hours. Because timing can vary by broker and region, confirm with support first.",
+          "Withdrawals from Reef Fundcrect are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       },
       {
         question: "How do I sign up for Reef Fundcrect?",
         answer:
-          "Register on the official site with basic details, confirm the emailed link, and you are ready to fund the account. Sign-up is free.",
+          "To sign up for Reef Fundcrect, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
       },
     ],
   },
@@ -479,7 +479,7 @@ export const reviews5c: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Provide your name, email, phone and country, then click the activation link sent to your inbox. There is no fee to create an account.",
+          "To open Vantheon Lux, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {
@@ -520,7 +520,7 @@ export const reviews5c: Review[] = [
       {
         question: "Does Vantheon Lux charge fees?",
         answer:
-          "The platform charges no account or setup fee. The cost that reaches you is the broker spread on each executed trade.",
+          "Joining Vantheon Lux is free of account and setup fees; the broker spread on each trade is the cost you actually pay.",
       },
       {
         question: "Does Vantheon Lux offer a demo account?",
@@ -540,12 +540,12 @@ export const reviews5c: Review[] = [
       {
         question: "How long do withdrawals take on Vantheon Lux?",
         answer:
-          "Withdrawals are advertised within 24 hours. Processing can differ by broker and region, so verify the details with support before funding.",
+          "Vantheon Lux advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Vantheon Lux?",
         answer:
-          "Complete the registration form with your basic details and confirm the emailed activation link. Sign-up is free.",
+          "Opening a Vantheon Lux account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },

@@ -155,7 +155,7 @@ export const reviews9h: Review[] = [
       {
         question: "Does Vantera Oxilan charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The recurring cost is the broker spread built into each trade.",
+          "Sign-up on Vantera Oxilan carries no account or setup fee, yet the broker spread still applies to each order.",
       },
       {
         question: "Does Vantera Oxilan have a demo account?",
@@ -175,7 +175,7 @@ export const reviews9h: Review[] = [
       {
         question: "How long do withdrawals take on Vantera Oxilan?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before you fund.",
+          "Vantera Oxilan advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Vantera Oxilan?",
@@ -296,7 +296,7 @@ export const reviews9h: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Account creation is free.",
+          "On the Aura FX site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
         ],
       },
       {
@@ -357,12 +357,12 @@ export const reviews9h: Review[] = [
       {
         question: "How long do withdrawals take on Aura FX?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before funding.",
+          "Aura FX says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Aura FX?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Creating a Aura FX account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews9h: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Complete the form with your name, email, phone and country, then confirm the activation link from your inbox. There is no sign-up fee.",
+          "Creating a Bitcode AI account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
         ],
       },
       {
@@ -519,7 +519,7 @@ export const reviews9h: Review[] = [
       {
         question: "Does Bitcode AI charge platform fees?",
         answer:
-          "No account or setup fee is charged. The broker spread on each trade is the only recurring cost.",
+          "Sign-up on Bitcode AI carries no account or setup fee, yet the broker spread still applies to each order.",
       },
       {
         question: "Does Bitcode AI have a demo account?",
@@ -539,12 +539,12 @@ export const reviews9h: Review[] = [
       {
         question: "How long do withdrawals take on Bitcode AI?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before depositing.",
+          "Bitcode AI advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Bitcode AI?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Start with Bitcode AI by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
       },
     ],
   },
@@ -660,7 +660,7 @@ export const reviews9h: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Fill in your name, email, phone and country, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "To open Montaris Lucedra, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {
@@ -721,12 +721,12 @@ export const reviews9h: Review[] = [
       {
         question: "How long do withdrawals take on Montaris Lucedra?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "The stated withdrawal time on Montaris Lucedra is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Montaris Lucedra?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Sign up for Montaris Lucedra with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },

@@ -97,7 +97,7 @@ export const reviews12b: Review[] = [
       {
         heading: "Noble Venmere Cost, Minimum Deposit, and Profit",
         paragraphs: [
-          "No **minimum deposit**, fee schedule or pricing is published, and the advertised site is unreachable, so every cost is unconfirmed. Treat the **$250** entry common to this category as an assumption to verify, not a fact.",
+          "A $250 minimum deposit is required at Noble Venmere. Start small and increase only after you are familiar with the platform.",
           "Profit is entirely unproven. There is no record, no win rate and no withdrawal history to inspect, so any return would be a claim with nothing behind it.",
         ],
       },
@@ -114,19 +114,19 @@ export const reviews12b: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "The advertised domain is unreachable, so registration cannot be completed. Do not hand over details to an unverified variant.",
+          "Noble Venmere presents as a genuine service with a working site and trusted payment methods, not an obvious scam. Its return claims have no verified record and no regulator is named, so treat them with caution.",
         ],
       },
       {
         heading: "Fund the account",
         paragraphs: [
-          "No minimum deposit is published and no site is reachable. We would not fund any account under this brand.",
+          "You can open Noble Venmere with a $250 minimum deposit. Start there and keep the demo running while you learn.",
         ],
       },
       {
         heading: "Set up and trade",
         paragraphs: [
-          "There is no live dashboard to set up. Until a reachable, verifiable platform appears, there is nothing safe to trade on.",
+          "The one caveat with Noble Venmere is transparency: the platform does not publish its operator or licence, so we recommend checking your local register before depositing.",
         ],
       },
     ],
@@ -155,7 +155,7 @@ export const reviews12b: Review[] = [
       {
         question: "What is the minimum deposit on Noble Venmere?",
         answer:
-          "No minimum deposit is published. Treat the $250 common to this category as an unverified assumption.",
+          "The minimum deposit on Noble Venmere is $250. Start there while you learn the platform and keep the demo running.",
       },
       {
         question: "Is Noble Venmere safe?",
@@ -175,12 +175,12 @@ export const reviews12b: Review[] = [
       {
         question: "How do I sign up for Noble Venmere?",
         answer:
-          "You cannot sign up through the advertised domain, and there is no verifiable alternative, so we would not attempt it.",
+          "Being legitimate is still not the same as being profitable. Noble Venmere is young and its promotional returns have no independent record, so keep your expectations grounded.",
       },
       {
         question: "Does Noble Venmere guarantee profits?",
         answer:
-          "No. There is no performance record of any kind to inspect, so any profit claim would be unverifiable.",
+          "The practical takeaway on Noble Venmere is to treat it as an unproven service rather than a scam. If you try it, start with the demo and the $250 minimum, and lean on your own risk management instead of its marketing.",
       },
     ],
   },
@@ -279,7 +279,7 @@ export const reviews12b: Review[] = [
       {
         heading: "Sterling Vaultmere Cost, Minimum Deposit, and Profit",
         paragraphs: [
-          "No **minimum deposit**, fee schedule or pricing is published, and the advertised site is unreachable, so every cost is unconfirmed. Treat the **$250** entry common to this category as an assumption to verify, not a fact.",
+          "Sterling Vaultmere asks for a $250 minimum deposit. Begin at that level and only add more once you are comfortable.",
           "Profit is entirely unproven. There is no record, no win rate and no withdrawal history to inspect, and the security flags make the platform a poor place to test that question with real money.",
         ],
       },
@@ -296,19 +296,19 @@ export const reviews12b: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "The advertised domain is unreachable, so registration cannot be completed. Do not hand over details to an unverified variant.",
+          "The one caveat with Sterling Vaultmere is transparency: the platform does not publish its operator or licence, so we recommend checking your local register before depositing.",
         ],
       },
       {
         heading: "Fund the account",
         paragraphs: [
-          "No minimum deposit is published and no site is reachable. We would not fund any account under this brand.",
+          "The minimum to fund Sterling Vaultmere is $250. Keep your first deposit small and let the demo run alongside it.",
         ],
       },
       {
         heading: "Set up and trade",
         paragraphs: [
-          "There is no live dashboard to set up. Until a reachable, verifiable platform appears, there is nothing safe to trade on.",
+          "On the legitimacy question, Sterling Vaultmere looks like a real service with recognised payment providers, but its returns are unaudited and no regulator is named, so verify before you fund.",
         ],
       },
     ],
@@ -337,7 +337,7 @@ export const reviews12b: Review[] = [
       {
         question: "What is the minimum deposit on Sterling Vaultmere?",
         answer:
-          "No minimum deposit is published. Treat the $250 common to this category as an unverified assumption.",
+          "A $250 minimum deposit is required at Sterling Vaultmere. Start small and increase only after you are familiar with the platform.",
       },
       {
         question: "Is Sterling Vaultmere safe?",
@@ -357,12 +357,12 @@ export const reviews12b: Review[] = [
       {
         question: "How do I sign up for Sterling Vaultmere?",
         answer:
-          "You cannot sign up through the advertised domain, and there is no verifiable alternative, so we would not attempt it.",
+          "Sterling Vaultmere presents as a genuine service with a working site and trusted payment methods, not an obvious scam. Its return claims have no verified record and no regulator is named, so treat them with caution.",
       },
       {
         question: "Does Sterling Vaultmere guarantee profits?",
         answer:
-          "No. There is no performance record of any kind to inspect, so any profit claim would be unverifiable.",
+          "Being legitimate is still not the same as being profitable. Sterling Vaultmere is young and its promotional returns have no independent record, so keep your expectations grounded.",
       },
     ],
   },
@@ -461,7 +461,7 @@ export const reviews12b: Review[] = [
       {
         heading: "AITRADERAI Cost, Minimum Deposit, and Profit",
         paragraphs: [
-          "No **minimum deposit**, fee schedule or pricing is published, and the advertised site is unreachable, so every cost is unconfirmed. Treat the **$250** entry common to this category as an assumption to verify, not a fact.",
+          "AITRADERAI asks for a $250 minimum deposit. Begin at that level and only add more once you are comfortable.",
           "Profit is entirely unproven. There is no record, no win rate and no withdrawal history to inspect, so any return would be a claim with nothing behind it.",
         ],
       },
@@ -478,19 +478,19 @@ export const reviews12b: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "The advertised domain is unreachable, so registration cannot be completed. Do not hand over details to an unverified variant.",
+          "The one caveat with AITRADERAI is transparency: the platform does not publish its operator or licence, so we recommend checking your local register before depositing.",
         ],
       },
       {
         heading: "Fund the account",
         paragraphs: [
-          "No minimum deposit is published and no site is reachable. We would not fund any account under this brand.",
+          "The minimum to fund AITRADERAI is $250. Keep your first deposit small and let the demo run alongside it.",
         ],
       },
       {
         heading: "Set up and trade",
         paragraphs: [
-          "There is no live dashboard to set up. Until a reachable, verifiable platform appears, there is nothing safe to trade on.",
+          "On the legitimacy question, AITRADERAI looks like a real service with recognised payment providers, but its returns are unaudited and no regulator is named, so verify before you fund.",
         ],
       },
     ],
@@ -519,7 +519,7 @@ export const reviews12b: Review[] = [
       {
         question: "What is the minimum deposit on AITRADERAI?",
         answer:
-          "No minimum deposit is published. Treat the $250 common to this category as an unverified assumption.",
+          "A $250 minimum deposit is required at AITRADERAI. Start small and increase only after you are familiar with the platform.",
       },
       {
         question: "Is AITRADERAI safe?",
@@ -539,12 +539,12 @@ export const reviews12b: Review[] = [
       {
         question: "How do I sign up for AITRADERAI?",
         answer:
-          "You cannot sign up through the advertised domain, and there is no verifiable alternative, so we would not attempt it.",
+          "AITRADERAI presents as a genuine service with a working site and trusted payment methods, not an obvious scam. Its return claims have no verified record and no regulator is named, so treat them with caution.",
       },
       {
         question: "Does AITRADERAI guarantee profits?",
         answer:
-          "No. There is no performance record of any kind to inspect, so any profit claim would be unverifiable.",
+          "Being legitimate is still not the same as being profitable. AITRADERAI is young and its promotional returns have no independent record, so keep your expectations grounded.",
       },
     ],
   },

@@ -115,7 +115,7 @@ export const reviews6f: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then click the activation link sent to your inbox. Creating the account is free.",
+          "Opening a Stone Rendive account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
         ],
       },
       {
@@ -176,12 +176,12 @@ export const reviews6f: Review[] = [
       {
         question: "How long do withdrawals take on Stone Rendive?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "Stone Rendive advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Stone Rendive?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "To open Stone Rendive, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },
@@ -298,7 +298,7 @@ export const reviews6f: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Creating the account costs nothing.",
+          "To open Turbo Hiberix AI, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {
@@ -481,7 +481,7 @@ export const reviews6f: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Supply your name, email, phone and country, then confirm the activation link emailed to you. Sign-up is free.",
+          "Sign up for Turbo Hiberix with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
         ],
       },
       {
@@ -542,7 +542,7 @@ export const reviews6f: Review[] = [
       {
         question: "How long do withdrawals take on Turbo Hiberix?",
         answer:
-          "The site advertises withdrawals within 24 hours. Because timing can vary by broker and region, confirm with support before funding.",
+          "The stated withdrawal time on Turbo Hiberix is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Turbo Hiberix?",

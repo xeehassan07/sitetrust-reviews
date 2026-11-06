@@ -181,7 +181,7 @@ export const reviews7c: Review[] = [
       {
         question: "How do I sign up for Cytcrop?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "Sign up for Cytcrop with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },
@@ -727,7 +727,7 @@ export const reviews7c: Review[] = [
       {
         question: "How do I sign up for Echo Intelligence?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation link. There is no sign-up fee.",
+          "To open Echo Intelligence, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },

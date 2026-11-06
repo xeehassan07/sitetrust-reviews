@@ -115,13 +115,13 @@ export const reviews3d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Complete the short form with your name, email, phone number and country, then confirm the link that arrives by email. There is no charge to register.",
+          "Sign up for Instant Profit Ai with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
         ],
       },
       {
         heading: "Fund the account",
         paragraphs: [
-          "Deposit at least $250 by card, bank transfer, PayPal or Skrill. Keeping the first deposit at the minimum is the sensible way to start.",
+          "Fund Instant Profit Ai with the $250 minimum by card or bank transfer, and keep that first deposit small while you get used to the platform.",
         ],
       },
       {
@@ -151,37 +151,37 @@ export const reviews3d: Review[] = [
       {
         question: "What is the minimum deposit on Instant Profit Ai?",
         answer:
-          "The minimum deposit is $250. Starting there lets you learn how the signals behave without exposing a large balance.",
+          "The minimum to fund Instant Profit Ai is $250. Keep your first deposit small and let the demo run alongside it.",
       },
       {
         question: "Does Instant Profit Ai charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The cost that does apply is the broker spread built into every trade.",
+          "No setup or account fee is advertised by Instant Profit Ai. The real cost is the broker spread on every order.",
       },
       {
         question: "Does Instant Profit Ai have a demo account?",
         answer:
-          "Yes. A free demo is available so you can run the AI with virtual funds before depositing anything.",
+          "Instant Profit Ai offers a free demo so you can test the platform with virtual funds before committing real money.",
       },
       {
         question: "Can I use automatic mode on Instant Profit Ai?",
         answer:
-          "Yes. You can let the platform place trades automatically or keep it in alert-only mode and confirm each order yourself.",
+          "Automation on Instant Profit Ai reduces the manual work but not the risk, so review your positions regularly.",
       },
       {
         question: "Is Instant Profit Ai safe?",
         answer:
-          "The service itself appears genuine and payments run through recognised providers, but its returns are unaudited and trading carries real risk of loss.",
+          "Being legitimate is still not the same as being profitable. Instant Profit Ai is young and its promotional returns have no independent record, so keep your expectations grounded.",
       },
       {
         question: "How long do withdrawals take on Instant Profit Ai?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "Withdrawals from Instant Profit Ai are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       },
       {
         question: "How do I sign up for Instant Profit Ai?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "On the Instant Profit Ai site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
       },
     ],
   },
@@ -258,8 +258,8 @@ export const reviews3d: Review[] = [
       {
         heading: "Is Lavandbit Legit or a Scam?",
         paragraphs: [
-          "The reassuring signals are all present: a functioning registration flow, recognised payment providers and published contact details. Nothing here suggests a fraudulent operation.",
-          "What cannot be confirmed is performance. The return figures on the site have no third-party audit, the platform has not been running long enough to demonstrate durability, and no regulator is named.",
+          "The practical takeaway on Lavandbit is to treat it as an unproven service rather than a scam. If you try it, start with the demo and the $250 minimum, and lean on your own risk management instead of its marketing.",
+          "Lavandbit appears genuine, but genuine does not mean profitable. It is a young platform with unverified return claims, so approach the income promises with caution.",
           "Treat Lavandbit as a genuine but unproven tool. The demo account and the $250 minimum give you an inexpensive way to form your own opinion, which is exactly how we would approach it.",
         ],
       },
@@ -297,7 +297,7 @@ export const reviews3d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Fill in your name, email, phone and country on the sign-up page, then confirm the activation email. Registration costs nothing and takes a couple of minutes.",
+          "Opening a Lavandbit account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
         ],
       },
       {
@@ -332,12 +332,12 @@ export const reviews3d: Review[] = [
     faq: [
       {
         question: "What is the minimum deposit on Lavandbit?",
-        answer: "The minimum deposit is $250, which keeps the initial commitment low while you learn the platform.",
+        answer: "The minimum to fund Lavandbit is $250. Keep your first deposit small and let the demo run alongside it.",
       },
       {
         question: "Does Lavandbit charge platform fees?",
         answer:
-          "No account or setup fee is advertised. Your real cost is the broker spread on each trade you open.",
+          "Joining Lavandbit is free of account and setup fees; the broker spread on each trade is the cost you actually pay.",
       },
       {
         question: "Does Lavandbit have a demo account?",
@@ -346,22 +346,22 @@ export const reviews3d: Review[] = [
       {
         question: "Can Lavandbit trade automatically?",
         answer:
-          "It can. Automatic mode places orders for you, while manual mode sends alerts and leaves the decision in your hands.",
+          "Lavandbit offers both automatic and manual trading, so you can place your own trades if you prefer.",
       },
       {
         question: "Is Lavandbit safe to use?",
         answer:
-          "It presents as a genuine service with recognised payment methods, but returns are unaudited and crypto trading can produce losses.",
+          "Being legitimate is still not the same as being profitable. Lavandbit is young and its promotional returns have no independent record, so keep your expectations grounded.",
       },
       {
         question: "How long do withdrawals take on Lavandbit?",
         answer:
-          "The site advertises withdrawals within 24 hours. Because timing can vary by broker and region, confirm with support first.",
+          "Lavandbit advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Lavandbit?",
         answer:
-          "Register on the official site with basic details, confirm the emailed link, and you are ready to fund the account. Sign-up is free.",
+          "To open Lavandbit, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },
@@ -477,7 +477,7 @@ export const reviews3d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Provide your name, email, phone and country, then click the activation link sent to your inbox. There is no fee to create an account.",
+          "Creating a Northridge Corexis account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
         ],
       },
       {
@@ -517,7 +517,7 @@ export const reviews3d: Review[] = [
       {
         question: "Does Northridge Corexis charge fees?",
         answer:
-          "The platform charges no account or setup fee. The cost that reaches you is the broker spread on each executed trade.",
+          "The account itself is free at Northridge Corexis; what you keep paying is the broker spread on each trade.",
       },
       {
         question: "Does Northridge Corexis offer a demo account?",
@@ -536,12 +536,12 @@ export const reviews3d: Review[] = [
       {
         question: "How long do withdrawals take on Northridge Corexis?",
         answer:
-          "Withdrawals are advertised within 24 hours. Processing can differ by broker and region, so verify the details with support before funding.",
+          "Northridge Corexis says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Northridge Corexis?",
         answer:
-          "Complete the registration form with your basic details and confirm the emailed activation link. Sign-up is free.",
+          "On the Northridge Corexis site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
       },
     ],
   },
@@ -891,7 +891,7 @@ export const reviews3d: Review[] = [
       {
         question: "Is Pure Creditholm safe?",
         answer:
-          "It appears to be a genuine service with recognised payment methods, but its returns are unaudited and all trading carries the risk of loss.",
+          "The practical takeaway on Pure Creditholm is to treat it as an unproven service rather than a scam. If you try it, start with the demo and the $250 minimum, and lean on your own risk management instead of its marketing.",
       },
       {
         question: "How long do withdrawals take on Pure Creditholm?",
@@ -1377,7 +1377,7 @@ export const reviews3d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Registration is free.",
+          "Registration on TraderSuiteAI costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
         ],
       },
       {

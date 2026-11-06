@@ -114,7 +114,7 @@ export const reviews9d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "Start with StratVigil by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
         ],
       },
       {
@@ -155,7 +155,7 @@ export const reviews9d: Review[] = [
       {
         question: "Does StratVigil charge platform fees?",
         answer:
-          "There is no account or setup fee. The recurring cost is the broker spread built into each trade.",
+          "Sign-up on StratVigil carries no account or setup fee, yet the broker spread still applies to each order.",
       },
       {
         question: "Does StratVigil have a demo account?",
@@ -175,12 +175,12 @@ export const reviews9d: Review[] = [
       {
         question: "How long do withdrawals take on StratVigil?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before you fund.",
+          "StratVigil advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for StratVigil?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up costs nothing.",
+          "Creating a StratVigil account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
       },
     ],
   },
@@ -296,7 +296,7 @@ export const reviews9d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Complete the form with your name, email, phone and country, then confirm the activation link from your inbox. There is no sign-up fee.",
+          "Opening a XTradeClaude 8.4 account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
         ],
       },
       {
@@ -337,7 +337,7 @@ export const reviews9d: Review[] = [
       {
         question: "Does XTradeClaude 8.4 charge platform fees?",
         answer:
-          "There is no account or setup fee. The broker spread on each trade is the only recurring cost.",
+          "Joining XTradeClaude 8.4 is free of account and setup fees; the broker spread on each trade is the cost you actually pay.",
       },
       {
         question: "Does XTradeClaude 8.4 have a demo account?",
@@ -357,12 +357,12 @@ export const reviews9d: Review[] = [
       {
         question: "How long do withdrawals take on XTradeClaude 8.4?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "XTradeClaude 8.4 advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for XTradeClaude 8.4?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "To open XTradeClaude 8.4, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews9d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Fill in your name, email, phone and country, then confirm the activation link sent to your inbox. Account creation is free.",
+          "Creating a Recio Cuatario account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
         ],
       },
       {
@@ -539,12 +539,12 @@ export const reviews9d: Review[] = [
       {
         question: "How long do withdrawals take on Recio Cuatario?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before you deposit.",
+          "Recio Cuatario advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Recio Cuatario?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Start with Recio Cuatario by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
       },
     ],
   },
@@ -660,7 +660,7 @@ export const reviews9d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "Opening a Oulu Voittvex account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
         ],
       },
       {
@@ -701,7 +701,7 @@ export const reviews9d: Review[] = [
       {
         question: "Does Oulu Voittvex charge platform fees?",
         answer:
-          "No account or setup fee is charged. The broker spread on each trade is the only recurring cost.",
+          "Joining Oulu Voittvex is free of account and setup fees; the broker spread on each trade is the cost you actually pay.",
       },
       {
         question: "Does Oulu Voittvex have a demo account?",
@@ -721,12 +721,12 @@ export const reviews9d: Review[] = [
       {
         question: "How long do withdrawals take on Oulu Voittvex?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before funding.",
+          "Oulu Voittvex advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Oulu Voittvex?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "To open Oulu Voittvex, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },

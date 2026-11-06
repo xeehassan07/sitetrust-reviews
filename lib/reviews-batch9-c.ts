@@ -114,7 +114,7 @@ export const reviews9c: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Account creation is free.",
+          "To open Baatelatuur, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {
@@ -175,12 +175,12 @@ export const reviews9c: Review[] = [
       {
         question: "How long do withdrawals take on Baatelatuur?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before you fund.",
+          "The stated withdrawal time on Baatelatuur is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Baatelatuur?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up costs nothing.",
+          "Sign up for Baatelatuur with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },
@@ -337,7 +337,7 @@ export const reviews9c: Review[] = [
       {
         question: "Does Quantexltalica charge platform fees?",
         answer:
-          "No account or setup fee is charged. The broker spread on each trade is the recurring cost.",
+          "Quantexltalica charges no platform or account fee, so the broker spread on each trade is the only recurring cost.",
       },
       {
         question: "Does Quantexltalica have a demo account?",
@@ -478,7 +478,7 @@ export const reviews9c: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "Registration on Baatelheid costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
         ],
       },
       {
@@ -544,7 +544,7 @@ export const reviews9c: Review[] = [
       {
         question: "How do I sign up for Baatelheid?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "To sign up for Baatelheid, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
       },
     ],
   },
@@ -701,7 +701,7 @@ export const reviews9c: Review[] = [
       {
         question: "Does Borziron charge platform fees?",
         answer:
-          "No platform or account fee is charged. The broker spread on each trade is the only recurring cost.",
+          "No setup or account fee is advertised by Borziron. The real cost is the broker spread on every order.",
       },
       {
         question: "Does Borziron have a demo account?",
@@ -721,12 +721,12 @@ export const reviews9c: Review[] = [
       {
         question: "How long do withdrawals take on Borziron?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "Withdrawals from Borziron are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       },
       {
         question: "How do I sign up for Borziron?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "On the Borziron site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
       },
     ],
   },

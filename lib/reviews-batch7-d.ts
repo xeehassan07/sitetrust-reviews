@@ -114,13 +114,13 @@ export const reviews7d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Creating the account costs nothing.",
+          "Opening a Eisnouvo AI account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
         ],
       },
       {
         heading: "Fund the account",
         paragraphs: [
-          "Deposit at least $250 by card, bank transfer, PayPal or Skrill, and keep the first deposit at the minimum while you assess the engine.",
+          "Move the $250 minimum into Eisnouvo AI with a card, bank transfer or e-wallet, then keep the first deposit small while you learn the ropes.",
         ],
       },
       {
@@ -155,7 +155,7 @@ export const reviews7d: Review[] = [
       {
         question: "Does Eisnouvo AI charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The cost that does apply is the broker spread built into every trade.",
+          "Joining Eisnouvo AI is free of account and setup fees; the broker spread on each trade is the cost you actually pay.",
       },
       {
         question: "Does Eisnouvo AI have a demo account?",
@@ -175,12 +175,12 @@ export const reviews7d: Review[] = [
       {
         question: "How long do withdrawals take on Eisnouvo AI?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "Eisnouvo AI advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Eisnouvo AI?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "To open Eisnouvo AI, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },
@@ -296,7 +296,7 @@ export const reviews7d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Supply your name, email, phone and country, then confirm the activation link emailed to you. Sign-up is free.",
+          "Start with Ewarookad by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
         ],
       },
       {
@@ -337,7 +337,7 @@ export const reviews7d: Review[] = [
       {
         question: "Does Ewarookad charge platform fees?",
         answer:
-          "No account or setup fee is charged. The cost that actually applies is the broker spread on each trade you open.",
+          "Sign-up on Ewarookad carries no account or setup fee, yet the broker spread still applies to each order.",
       },
       {
         question: "Does Ewarookad have a demo account?",
@@ -347,7 +347,7 @@ export const reviews7d: Review[] = [
       {
         question: "Can Ewarookad trade automatically?",
         answer:
-          "It can. Automatic mode places orders for you, while manual mode sends the alert and leaves the decision in your hands.",
+          "Ewarookad offers both automatic and manual trading, so you can place your own trades if you prefer.",
       },
       {
         question: "Is Ewarookad legit or a scam?",
@@ -357,12 +357,12 @@ export const reviews7d: Review[] = [
       {
         question: "How long do withdrawals take on Ewarookad?",
         answer:
-          "The site advertises withdrawals within 24 hours. Because timing can vary by broker and region, confirm with support before funding.",
+          "Ewarookad advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Ewarookad?",
         answer:
-          "Register on the official site with your basic details, confirm the emailed link, and you are ready to fund the account. Sign-up is free.",
+          "Creating a Ewarookad account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews7d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Complete the form with your name, email, phone and country, then confirm the link that arrives by email. Registration is free.",
+          "Creating a Granite Equitorage account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
         ],
       },
       {
@@ -519,7 +519,7 @@ export const reviews7d: Review[] = [
       {
         question: "Does Granite Equitorage charge platform fees?",
         answer:
-          "No platform or account fee is charged. The expense that matters is the broker spread on each executed trade.",
+          "Sign-up on Granite Equitorage carries no account or setup fee, yet the broker spread still applies to each order.",
       },
       {
         question: "Does Granite Equitorage have a demo account?",
@@ -539,12 +539,12 @@ export const reviews7d: Review[] = [
       {
         question: "How long do withdrawals take on Granite Equitorage?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Timings can differ by broker and region, so check with support before depositing.",
+          "Granite Equitorage advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Granite Equitorage?",
         answer:
-          "Register on the official site with your basic details, confirm the emailed activation link, and you can fund the account. Sign-up is free.",
+          "Start with Granite Equitorage by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
       },
     ],
   },
@@ -660,13 +660,13 @@ export const reviews7d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Creating the account costs nothing.",
+          "To open Gyors Piacitar, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {
         heading: "Fund the account",
         paragraphs: [
-          "Deposit at least $250 by card, bank transfer, PayPal or Skrill, and keep the first deposit at the minimum while you assess the feed.",
+          "Add the $250 minimum to Gyors Piacitar via card, bank transfer or e-wallet, and keep the first deposit modest.",
         ],
       },
       {
@@ -701,7 +701,7 @@ export const reviews7d: Review[] = [
       {
         question: "Does Gyors Piacitar charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The cost that does apply is the broker spread built into every trade.",
+          "Gyors Piacitar charges no platform or account fee, so the broker spread on each trade is the only recurring cost.",
       },
       {
         question: "Does Gyors Piacitar have a demo account?",
@@ -721,12 +721,12 @@ export const reviews7d: Review[] = [
       {
         question: "How long do withdrawals take on Gyors Piacitar?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "The stated withdrawal time on Gyors Piacitar is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Gyors Piacitar?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "Sign up for Gyors Piacitar with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },

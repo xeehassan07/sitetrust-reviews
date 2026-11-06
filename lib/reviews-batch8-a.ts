@@ -362,7 +362,7 @@ export const reviews8a: Review[] = [
       {
         question: "How do I sign up for Exolventra?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Creating a Exolventra account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
       },
     ],
   },

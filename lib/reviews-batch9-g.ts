@@ -180,7 +180,7 @@ export const reviews9g: Review[] = [
       {
         question: "How do I sign up for Avec Trade?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Registration on Avec Trade costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
       },
     ],
   },
@@ -357,12 +357,12 @@ export const reviews9g: Review[] = [
       {
         question: "How long do withdrawals take on Chiaro Fondovio?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before you fund.",
+          "Chiaro Fondovio advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Chiaro Fondovio?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "To open Chiaro Fondovio, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },
@@ -484,7 +484,7 @@ export const reviews9g: Review[] = [
       {
         heading: "Fund the account",
         paragraphs: [
-          "Deposit at least $250 by card, bank transfer, PayPal or Skrill, and keep the first deposit at the minimum while you compare spreads across asset classes.",
+          "Add the $250 minimum to Riyadh Capital via card, bank transfer or e-wallet, and keep the first deposit modest.",
         ],
       },
       {
@@ -544,7 +544,7 @@ export const reviews9g: Review[] = [
       {
         question: "How do I sign up for Riyadh Capital?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Sign up for Riyadh Capital with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },
@@ -660,7 +660,7 @@ export const reviews9g: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Fill in your name, email, phone and country, then confirm the activation link sent to your inbox. Account creation is free.",
+          "Start with Xanvado AI by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
         ],
       },
       {
@@ -701,7 +701,7 @@ export const reviews9g: Review[] = [
       {
         question: "Does Xanvado AI charge platform fees?",
         answer:
-          "No platform or account fee is charged. The broker spread on each trade is the only recurring cost.",
+          "Xanvado AI is free to open, and the only recurring cost is the broker spread applied to every trade.",
       },
       {
         question: "Does Xanvado AI have a demo account?",
@@ -721,12 +721,12 @@ export const reviews9g: Review[] = [
       {
         question: "How long do withdrawals take on Xanvado AI?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before depositing.",
+          "The stated withdrawal time on Xanvado AI is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Xanvado AI?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Registration on Xanvado AI costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
       },
     ],
   },

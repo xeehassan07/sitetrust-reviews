@@ -114,7 +114,7 @@ export const reviews11c: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "Creating a Frostmark Tradewise account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
         ],
       },
       {
@@ -155,7 +155,7 @@ export const reviews11c: Review[] = [
       {
         question: "Does Frostmark Tradewise charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The recurring cost is the broker spread built into each trade.",
+          "The account itself is free at Frostmark Tradewise; what you keep paying is the broker spread on each trade.",
       },
       {
         question: "Does Frostmark Tradewise have a demo account?",
@@ -175,12 +175,12 @@ export const reviews11c: Review[] = [
       {
         question: "How long do withdrawals take on Frostmark Tradewise?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before you fund.",
+          "Frostmark Tradewise says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Frostmark Tradewise?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up costs nothing.",
+          "On the Frostmark Tradewise site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
       },
     ],
   },
@@ -296,7 +296,7 @@ export const reviews11c: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Complete the form with your name, email, phone and country, then confirm the activation link from your inbox. There is no sign-up fee.",
+          "Creating a Kjerne Finevox account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
         ],
       },
       {
@@ -357,12 +357,12 @@ export const reviews11c: Review[] = [
       {
         question: "How long do withdrawals take on Kjerne Finevox?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "Kjerne Finevox advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Kjerne Finevox?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Start with Kjerne Finevox by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews11c: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "To open Ren Sparevoll, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {
@@ -539,12 +539,12 @@ export const reviews11c: Review[] = [
       {
         question: "How long do withdrawals take on Ren Sparevoll?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before you fund.",
+          "The stated withdrawal time on Ren Sparevoll is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Ren Sparevoll?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Sign up for Ren Sparevoll with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },

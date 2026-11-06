@@ -180,7 +180,7 @@ export const reviews11b: Review[] = [
       {
         question: "How do I sign up for Bersbrygge?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Opening a Bersbrygge account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },
@@ -296,7 +296,7 @@ export const reviews11b: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Account creation is free.",
+          "On the Evig Flowmex site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
         ],
       },
       {
@@ -357,12 +357,12 @@ export const reviews11b: Review[] = [
       {
         question: "How long do withdrawals take on Evig Flowmex?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "Evig Flowmex says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Evig Flowmex?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Creating a Evig Flowmex account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews11b: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Complete the form with your name, email, phone and country, then confirm the activation link from your inbox. There is no sign-up fee.",
+          "On the Verdisverd site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
         ],
       },
       {
@@ -544,7 +544,7 @@ export const reviews11b: Review[] = [
       {
         question: "How do I sign up for Verdisverd?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up costs nothing.",
+          "Creating a Verdisverd account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
       },
     ],
   },

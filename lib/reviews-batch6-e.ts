@@ -115,7 +115,7 @@ export const reviews6e: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Creating the account costs nothing.",
+          "Start with Profectus AI by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
         ],
       },
       {
@@ -176,12 +176,12 @@ export const reviews6e: Review[] = [
       {
         question: "How long do withdrawals take on Profectus AI?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours, though processing can vary by broker and region.",
+          "The stated withdrawal time on Profectus AI is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Profectus AI?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "Registration on Profectus AI costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
       },
     ],
   },
@@ -481,7 +481,7 @@ export const reviews6e: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. There is no charge to register.",
+          "Creating a Sovereign Wertholm account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
         ],
       },
       {
@@ -542,12 +542,12 @@ export const reviews6e: Review[] = [
       {
         question: "How long do withdrawals take on Sovereign Wertholm?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours, though processing can vary by broker and region.",
+          "Sovereign Wertholm advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Sovereign Wertholm?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "Start with Sovereign Wertholm by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
       },
     ],
   },

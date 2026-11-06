@@ -180,7 +180,7 @@ export const reviews5b: Review[] = [
       {
         question: "How do I sign up for Stakemoor Equity?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "Start with Stakemoor Equity by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
       },
     ],
   },

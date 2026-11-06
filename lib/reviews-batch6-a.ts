@@ -180,7 +180,7 @@ export const reviews6a: Review[] = [
       {
         question: "How do I sign up for Anchor Equimere?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. There is no sign-up fee.",
+          "Start with Anchor Equimere by entering your name, email, phone and country on the official site, then confirming the activation email. Sign-up is free.",
       },
     ],
   },
@@ -362,7 +362,7 @@ export const reviews6a: Review[] = [
       {
         question: "How do I sign up for Bitzonex Cylora?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. There is no sign-up fee.",
+          "Sign up for Bitzonex Cylora with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },
@@ -544,7 +544,7 @@ export const reviews6a: Review[] = [
       {
         question: "How do I sign up for Bright Mintwarrant?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. There is no sign-up fee.",
+          "Opening a Bright Mintwarrant account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },

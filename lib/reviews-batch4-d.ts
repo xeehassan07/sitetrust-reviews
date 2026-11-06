@@ -156,7 +156,7 @@ export const reviews4d: Review[] = [
       {
         question: "Does SnapTrader AI charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The cost that does apply is the broker spread built into every trade.",
+          "No setup or account fee is advertised by SnapTrader AI. The real cost is the broker spread on every order.",
       },
       {
         question: "Does SnapTrader AI have a demo account?",
@@ -171,17 +171,17 @@ export const reviews4d: Review[] = [
       {
         question: "Is SnapTrader AI safe?",
         answer:
-          "The service itself appears genuine and payments run through recognised providers, but its returns are unaudited and trading carries real risk of loss.",
+          "Being legitimate is still not the same as being profitable. SnapTrader AI is young and its promotional returns have no independent record, so keep your expectations grounded.",
       },
       {
         question: "How long do withdrawals take on SnapTrader AI?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "Withdrawals from SnapTrader AI are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       },
       {
         question: "How do I sign up for SnapTrader AI?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "On the SnapTrader AI site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
       },
     ],
   },
@@ -338,7 +338,7 @@ export const reviews4d: Review[] = [
       {
         question: "Does Tradvio charge platform fees?",
         answer:
-          "No account or setup fee is advertised. Your real cost is the broker spread on each trade you open.",
+          "Sign-up on Tradvio carries no account or setup fee, yet the broker spread still applies to each order.",
       },
       {
         question: "Does Tradvio have a demo account?",
@@ -358,12 +358,12 @@ export const reviews4d: Review[] = [
       {
         question: "Is Tradvio safe to use?",
         answer:
-          "It presents as a genuine service with recognised payment methods, but returns are unaudited and crypto trading can produce losses.",
+          "The one caveat with Tradvio is transparency: the platform does not publish its operator or licence, so we recommend checking your local register before depositing.",
       },
       {
         question: "How long do withdrawals take on Tradvio?",
         answer:
-          "The site advertises withdrawals within 24 hours. Because timing can vary by broker and region, confirm with support first.",
+          "Tradvio advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
     ],
   },

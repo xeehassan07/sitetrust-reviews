@@ -175,7 +175,7 @@ export const reviews6b: Review[] = [
       {
         question: "How long do withdrawals take on Cirevonta GPT?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "Cirevonta GPT advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Cirevonta GPT?",
@@ -296,7 +296,7 @@ export const reviews6b: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Sign-up costs nothing.",
+          "Opening a Coinvekta account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
         ],
       },
       {

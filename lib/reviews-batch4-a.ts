@@ -155,11 +155,11 @@ export const reviews4a: Review[] = [
       {
         question: "Does Vault Wealthholm charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The cost that does apply is the broker spread built into every trade.",
+          "Vault Wealthholm advertises no account or setup fees. The cost that actually applies is the broker spread built into every trade.",
       },
       {
         question: "Does Vault Wealthholm have a demo account?",
-        answer: "Yes. A free demo is available so you can run the AI with virtual funds before depositing anything.",
+        answer: "There is a free demo at Vault Wealthholm that lets you practise with virtual funds before you deposit.",
       },
       {
         question: "Can Vault Wealthholm trade automatically?",
@@ -174,12 +174,12 @@ export const reviews4a: Review[] = [
       {
         question: "How long do withdrawals take on Vault Wealthholm?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "Vault Wealthholm says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Vault Wealthholm?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "Opening a Vault Wealthholm account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },
@@ -354,12 +354,12 @@ export const reviews4a: Review[] = [
       {
         question: "How long do withdrawals take on Fianca Noxis?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "The stated withdrawal time on Fianca Noxis is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Fianca Noxis?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "Registration on Fianca Noxis costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
       },
     ],
   },

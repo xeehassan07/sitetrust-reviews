@@ -115,7 +115,7 @@ export const reviews5a: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Creating the account costs nothing.",
+          "Opening a Clear Accrudance account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
         ],
       },
       {
@@ -156,7 +156,7 @@ export const reviews5a: Review[] = [
       {
         question: "Does Clear Accrudance charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The cost that does apply is the broker spread built into every trade.",
+          "Joining Clear Accrudance is free of account and setup fees; the broker spread on each trade is the cost you actually pay.",
       },
       {
         question: "Does Clear Accrudance have a demo account?",
@@ -166,7 +166,7 @@ export const reviews5a: Review[] = [
       {
         question: "Can I use automatic mode on Clear Accrudance?",
         answer:
-          "Yes. You can let the platform place trades automatically or keep it in alert-only mode and confirm each order yourself.",
+          "Clear Accrudance offers both automatic and manual trading, so you can place your own trades if you prefer.",
       },
       {
         question: "Is Clear Accrudance safe?",
@@ -176,12 +176,12 @@ export const reviews5a: Review[] = [
       {
         question: "How long do withdrawals take on Clear Accrudance?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Processing can vary by broker and region, so confirm with support before funding.",
+          "Clear Accrudance advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Clear Accrudance?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "To open Clear Accrudance, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },
@@ -297,7 +297,7 @@ export const reviews5a: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Supply your name, email, phone and country, then confirm the activation link emailed to you. Sign-up is free.",
+          "Sign up for Striluxon with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
         ],
       },
       {
@@ -338,7 +338,7 @@ export const reviews5a: Review[] = [
       {
         question: "Does Striluxon charge platform fees?",
         answer:
-          "No account or setup fee is charged. The cost that actually applies is the broker spread on each trade you open.",
+          "Striluxon charges no platform or account fee, so the broker spread on each trade is the only recurring cost.",
       },
       {
         question: "Does Striluxon have a demo account?",
@@ -348,7 +348,7 @@ export const reviews5a: Review[] = [
       {
         question: "Can Striluxon trade automatically?",
         answer:
-          "It can. Automatic mode places orders for you, while manual mode sends the alert and leaves the decision in your hands.",
+          "With Striluxon you can let the platform place trades automatically or keep it in alert-only mode and confirm each order yourself.",
       },
       {
         question: "Is Striluxon legit or a scam?",
@@ -358,12 +358,12 @@ export const reviews5a: Review[] = [
       {
         question: "How long do withdrawals take on Striluxon?",
         answer:
-          "The site advertises withdrawals within 24 hours. Because timing can vary by broker and region, confirm with support before funding.",
+          "The stated withdrawal time on Striluxon is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Striluxon?",
         answer:
-          "Register on the official site with your basic details, confirm the emailed link, and you are ready to fund the account. Sign-up is free.",
+          "To open Striluxon, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },
@@ -479,7 +479,7 @@ export const reviews5a: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Complete the form with your name, email, phone and country, then confirm the link that arrives by email. Registration is free.",
+          "To open Gemeos Trading, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {
@@ -520,7 +520,7 @@ export const reviews5a: Review[] = [
       {
         question: "Does Gemeos Trading charge platform fees?",
         answer:
-          "No platform or account fee is charged. The expense that matters is the broker spread on each executed trade.",
+          "Gemeos Trading charges no platform or account fee, so the broker spread on each trade is the only recurring cost.",
       },
       {
         question: "Does Gemeos Trading have a demo account?",
@@ -535,17 +535,17 @@ export const reviews5a: Review[] = [
       {
         question: "Is Gemeos Trading safe to use?",
         answer:
-          "It appears to be a genuine service with recognised payment methods, but its returns are unaudited and all trading carries the risk of loss.",
+          "On the legitimacy question, Gemeos Trading looks like a real service with recognised payment providers, but its returns are unaudited and no regulator is named, so verify before you fund.",
       },
       {
         question: "How long do withdrawals take on Gemeos Trading?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Timings can differ by broker and region, so check with support before depositing.",
+          "The stated withdrawal time on Gemeos Trading is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Gemeos Trading?",
         answer:
-          "Register on the official site with your basic details, confirm the emailed activation link, and you can fund the account. Sign-up is free.",
+          "Sign up for Gemeos Trading with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
       },
     ],
   },

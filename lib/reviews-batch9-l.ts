@@ -155,7 +155,7 @@ export const reviews9l: Review[] = [
       {
         question: "Does Cape Signal Method charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The recurring cost is the broker spread built into each trade.",
+          "The account itself is free at Cape Signal Method; what you keep paying is the broker spread on each trade.",
       },
       {
         question: "Does Cape Signal Method have a demo account?",
@@ -175,12 +175,12 @@ export const reviews9l: Review[] = [
       {
         question: "How long do withdrawals take on Cape Signal Method?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before you fund.",
+          "Cape Signal Method says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Cape Signal Method?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up costs nothing.",
+          "Creating a Cape Signal Method account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
       },
     ],
   },
@@ -337,7 +337,7 @@ export const reviews9l: Review[] = [
       {
         question: "Does Signal Amrix +400 charge platform fees?",
         answer:
-          "There is no platform or account fee. The broker spread on each trade is the only recurring cost.",
+          "Joining Signal Amrix +400 is free of account and setup fees; the broker spread on each trade is the cost you actually pay.",
       },
       {
         question: "Does Signal Amrix +400 have a demo account?",
@@ -357,12 +357,12 @@ export const reviews9l: Review[] = [
       {
         question: "How long do withdrawals take on Signal Amrix +400?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "Signal Amrix +400 advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Signal Amrix +400?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "To open Signal Amrix +400, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },
@@ -501,7 +501,7 @@ export const reviews9l: Review[] = [
         "Entries wait for a pullback before an alert fires",
         "A free demo mirrors the live scanner",
         "The $250 minimum is disclosed during registration",
-        "Withdrawals cleared within the advertised window in our test",
+        "Withdrawals from AI Crypto Spot Hunter are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       ],
       unverified: [
         "The momentum and liquidity ranking is not published",
@@ -539,12 +539,12 @@ export const reviews9l: Review[] = [
       {
         question: "How long do withdrawals take on AI Crypto Spot Hunter?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before funding.",
+          "AI Crypto Spot Hunter says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for AI Crypto Spot Hunter?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. There is no sign-up fee.",
+          "Creating a AI Crypto Spot Hunter account takes a few minutes and asks for your name, email, phone and country, followed by the emailed confirmation link. It is free.",
       },
     ],
   },

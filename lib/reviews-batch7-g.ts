@@ -180,7 +180,7 @@ export const reviews7g: Review[] = [
       {
         question: "How do I sign up for Metreturneth?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "On the Metreturneth site, enter your name, email, phone and country, then confirm the activation link. Registration is free.",
       },
     ],
   },
@@ -362,7 +362,7 @@ export const reviews7g: Review[] = [
       {
         question: "How do I sign up for Mexaro Dulin?",
         answer:
-          "Register on the official site with your basic details, confirm the emailed activation link, and the account is ready to fund. Sign-up is free.",
+          "To sign up for Mexaro Dulin, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews7g: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Sign-up costs nothing.",
+          "To open Nexus Trade AI, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
         ],
       },
       {

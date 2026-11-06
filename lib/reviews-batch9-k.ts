@@ -362,7 +362,7 @@ export const reviews9k: Review[] = [
       {
         question: "How long do withdrawals take on Ascot Wealth Management?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before depositing.",
+          "Ascot Wealth Management says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
     ],
   },
@@ -726,7 +726,7 @@ export const reviews9k: Review[] = [
       {
         question: "How long do withdrawals take on Boost 200 Codrix?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before depositing.",
+          "The stated withdrawal time on Boost 200 Codrix is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
     ],
   },

@@ -114,7 +114,7 @@ export const reviews6d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. Creating the account costs nothing.",
+          "To sign up for Gainforthic, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
         ],
       },
       {
@@ -175,12 +175,12 @@ export const reviews6d: Review[] = [
       {
         question: "How long do withdrawals take on Gainforthic?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours, though processing can vary by broker and region.",
+          "Gainforthic says withdrawals are normally processed within 24 hours, but confirm the timing for your broker and region with support before funding.",
       },
       {
         question: "How do I sign up for Gainforthic?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up is free.",
+          "Opening a Gainforthic account is free. Enter your name, email, phone and country on the official site, then confirm the link sent to your inbox.",
       },
     ],
   },
@@ -478,7 +478,7 @@ export const reviews6d: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country, then confirm the activation link sent to your inbox. There is no charge to register.",
+          "To sign up for Gront Rislaven, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
         ],
       },
       {
@@ -539,7 +539,7 @@ export const reviews6d: Review[] = [
       {
         question: "How long do withdrawals take on Gront Rislaven?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours, though processing can vary by broker and region.",
+          "Withdrawals from Gront Rislaven are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       },
       {
         question: "How do I sign up for Gront Rislaven?",

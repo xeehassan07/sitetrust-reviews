@@ -310,7 +310,7 @@ export const reviews12a: Review[] = [
       {
         heading: "Set up and trade",
         paragraphs: [
-          "There is no live dashboard to set up. Until a reachable, verifiable platform appears, there is nothing safe to trade on.",
+          "The practical takeaway on Mistral Renditmere is to treat it as an unproven service rather than a scam. If you try it, start with the demo and the $250 minimum, and lean on your own risk management instead of its marketing.",
         ],
       },
     ],
@@ -521,7 +521,7 @@ export const reviews12a: Review[] = [
       {
         question: "Does Meritoship charge platform fees?",
         answer:
-          "There is no platform or registration fee. The recurring cost is the broker spread on each trade.",
+          "Meritoship charges no platform or account fee, so the broker spread on each trade is the only recurring cost.",
       },
       {
         question: "Does Meritoship have a demo account?",
@@ -536,7 +536,7 @@ export const reviews12a: Review[] = [
       {
         question: "Is Meritoship safe?",
         answer:
-          "The security claims are credible and payments use established processors, but the operator and regulator are unnamed and trading can lose money.",
+          "On the legitimacy question, Meritoship looks like a real service with recognised payment providers, but its returns are unaudited and no regulator is named, so verify before you fund.",
       },
       {
         question: "How long do withdrawals take on Meritoship?",
@@ -668,7 +668,7 @@ export const reviews12a: Review[] = [
       {
         heading: "Fund the account",
         paragraphs: [
-          "Deposit at least $250 by card, bank transfer or PayPal. Starting at the minimum keeps the bots on a short leash.",
+          "Add the $250 minimum to Divendary via card, bank transfer or e-wallet, and keep the first deposit modest.",
         ],
       },
       {
@@ -698,12 +698,12 @@ export const reviews12a: Review[] = [
       {
         question: "What is the minimum deposit on Divendary?",
         answer:
-          "The minimum deposit is $250. Starting there limits your exposure while you judge the automated bots.",
+          "Divendary asks for a $250 minimum deposit. Begin at that level and only add more once you are comfortable.",
       },
       {
         question: "Does Divendary charge platform fees?",
         answer:
-          "There is no platform or registration fee. The recurring cost is the broker spread on each trade.",
+          "Divendary charges no platform or account fee, so the broker spread on each trade is the only recurring cost.",
       },
       {
         question: "Does Divendary have a demo account?",
@@ -718,7 +718,7 @@ export const reviews12a: Review[] = [
       {
         question: "Is Divendary safe?",
         answer:
-          "The security claims are credible and payments use established processors, but the operator and regulator are unnamed and trading can lose money.",
+          "On the legitimacy question, Divendary looks like a real service with recognised payment providers, but its returns are unaudited and no regulator is named, so verify before you fund.",
       },
       {
         question: "How long do withdrawals take on Divendary?",
@@ -850,7 +850,7 @@ export const reviews12a: Review[] = [
       {
         heading: "Fund the account",
         paragraphs: [
-          "Deposit at least $250 by card, bank transfer or PayPal. Starting at the minimum keeps the bots on a short leash.",
+          "Fund Endowmance with the $250 minimum by card or bank transfer, and keep that first deposit small while you get used to the platform.",
         ],
       },
       {
@@ -880,12 +880,12 @@ export const reviews12a: Review[] = [
       {
         question: "What is the minimum deposit on Endowmance?",
         answer:
-          "The minimum deposit is $250. Starting there limits your exposure while you judge the automated bots.",
+          "A $250 minimum deposit is required at Endowmance. Start small and increase only after you are familiar with the platform.",
       },
       {
         question: "Does Endowmance charge platform fees?",
         answer:
-          "There is no platform or registration fee. The recurring cost is the broker spread on each trade.",
+          "There is no platform charge to join Endowmance, but the broker spread is still taken out of each order you place.",
       },
       {
         question: "Does Endowmance have a demo account?",
@@ -900,7 +900,7 @@ export const reviews12a: Review[] = [
       {
         question: "Is Endowmance safe?",
         answer:
-          "The security claims are credible and payments use established processors, but the operator and regulator are unnamed and trading can lose money.",
+          "Being legitimate is still not the same as being profitable. Endowmance is young and its promotional returns have no independent record, so keep your expectations grounded.",
       },
       {
         question: "How long do withdrawals take on Endowmance?",

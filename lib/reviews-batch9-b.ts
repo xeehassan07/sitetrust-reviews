@@ -155,7 +155,7 @@ export const reviews9b: Review[] = [
       {
         question: "Does Pattuizanza charge platform fees?",
         answer:
-          "There is no account fee or setup charge. The recurring cost is the broker spread built into each trade.",
+          "There is no platform charge to join Pattuizanza, but the broker spread is still taken out of each order you place.",
       },
       {
         question: "Does Pattuizanza have a demo account?",
@@ -337,7 +337,7 @@ export const reviews9b: Review[] = [
       {
         question: "Does Vestagioren charge platform fees?",
         answer:
-          "No platform or account fee is charged. The broker spread on each trade is the only recurring cost.",
+          "Joining Vestagioren is free of account and setup fees; the broker spread on each trade is the cost you actually pay.",
       },
       {
         question: "Does Vestagioren have a demo account?",
@@ -539,12 +539,12 @@ export const reviews9b: Review[] = [
       {
         question: "How long do withdrawals take on Axilonp?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "Axilonp advertises withdrawals that clear within 24 hours, but processing can vary by broker and region, so confirm with support before funding.",
       },
       {
         question: "How do I sign up for Axilonp?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "To open Axilonp, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },

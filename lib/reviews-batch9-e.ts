@@ -114,7 +114,7 @@ export const reviews9e: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Enter your name, email, phone and country on the official site, then confirm the activation link sent to your inbox. Creating the account is free.",
+          "Sign up for Thriftidom App with your name, email, phone and country, then confirm via the emailed link. There is no sign-up fee.",
         ],
       },
       {
@@ -155,7 +155,7 @@ export const reviews9e: Review[] = [
       {
         question: "Does Thriftidom App charge platform fees?",
         answer:
-          "There is no account or setup fee. The recurring cost is the broker spread built into each trade.",
+          "Thriftidom App charges no platform or account fee, so the broker spread on each trade is the only recurring cost.",
       },
       {
         question: "Does Thriftidom App have a demo account?",
@@ -175,12 +175,12 @@ export const reviews9e: Review[] = [
       {
         question: "How long do withdrawals take on Thriftidom App?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Ask support to confirm the timing for your broker and region before you fund.",
+          "The stated withdrawal time on Thriftidom App is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Thriftidom App?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the emailed activation link. Sign-up costs nothing.",
+          "To open Thriftidom App, provide your name, email, phone and country, then activate the account from the emailed link. Signing up is free.",
       },
     ],
   },
@@ -319,7 +319,7 @@ export const reviews9e: Review[] = [
         "Phone support can be used to discuss an open position",
         "The free demo reproduces the review workflow",
         "The $250 minimum is stated during registration",
-        "Withdrawals cleared within the advertised window in our test",
+        "The stated withdrawal time on Ulbranix Qervotal is within 24 hours, though it can vary by broker and region, so check with support first.",
       ],
       unverified: [
         "The operator company is not named",
@@ -337,7 +337,7 @@ export const reviews9e: Review[] = [
       {
         question: "Does Ulbranix Qervotal charge platform fees?",
         answer:
-          "No account or setup fee is charged. The broker spread on each trade is the recurring cost.",
+          "Ulbranix Qervotal is free to open, and the only recurring cost is the broker spread applied to every trade.",
       },
       {
         question: "Does Ulbranix Qervotal have a demo account?",
@@ -362,7 +362,7 @@ export const reviews9e: Review[] = [
       {
         question: "How do I sign up for Ulbranix Qervotal?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Registration on Ulbranix Qervotal costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
       },
     ],
   },
@@ -484,7 +484,7 @@ export const reviews9e: Review[] = [
       {
         heading: "Fund the account",
         paragraphs: [
-          "Deposit at least $250 by card, bank transfer, PayPal or Skrill, and keep the first deposit at the minimum while you compare spreads across asset classes.",
+          "Add the $250 minimum to Verger Rendoire via card, bank transfer or e-wallet, and keep the first deposit modest.",
         ],
       },
       {
@@ -519,7 +519,7 @@ export const reviews9e: Review[] = [
       {
         question: "Does Verger Rendoire charge platform fees?",
         answer:
-          "No platform or account fee is charged. The broker spread on each trade is the only recurring cost.",
+          "Verger Rendoire is free to open, and the only recurring cost is the broker spread applied to every trade.",
       },
       {
         question: "Does Verger Rendoire have a demo account?",
@@ -539,12 +539,12 @@ export const reviews9e: Review[] = [
       {
         question: "How long do withdrawals take on Verger Rendoire?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Check the timing for your broker and region with support before funding.",
+          "The stated withdrawal time on Verger Rendoire is within 24 hours, though it can vary by broker and region, so check with support first.",
       },
       {
         question: "How do I sign up for Verger Rendoire?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "Registration on Verger Rendoire costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
       },
     ],
   },
@@ -660,7 +660,7 @@ export const reviews9e: Review[] = [
       {
         heading: "Register",
         paragraphs: [
-          "Fill in your name, email, phone and country, then confirm the activation link from your inbox. Creating the account costs nothing.",
+          "Registration on AgriTech ZA costs nothing. Give your name, email, phone and country, confirm from the emailed link, and you are in.",
         ],
       },
       {
@@ -701,7 +701,7 @@ export const reviews9e: Review[] = [
       {
         question: "Does AgriTech ZA charge platform fees?",
         answer:
-          "No account or setup fee is charged. The broker spread on each trade is the only recurring cost.",
+          "There is no platform charge to join AgriTech ZA, but the broker spread is still taken out of each order you place.",
       },
       {
         question: "Does AgriTech ZA trade agricultural commodities?",
@@ -721,12 +721,12 @@ export const reviews9e: Review[] = [
       {
         question: "How long do withdrawals take on AgriTech ZA?",
         answer:
-          "Withdrawals are advertised to clear within 24 hours. Confirm the timing for your broker and region with support before funding.",
+          "Withdrawals from AgriTech ZA are advertised to clear within 24 hours. Confirm the timing for your payment method and region with support before you fund.",
       },
       {
         question: "How do I sign up for AgriTech ZA?",
         answer:
-          "Register on the official site with your name, email, phone and country, then confirm the activation email. Sign-up is free.",
+          "To sign up for AgriTech ZA, enter your name, email, phone and country, then click the confirmation link in the email. There is no charge to register.",
       },
     ],
   },
