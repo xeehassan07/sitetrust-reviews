@@ -7,9 +7,10 @@ import { getMessages } from "@/lib/i18n/messages";
 import { localePath } from "@/lib/i18n/config";
 import { localizeReviews } from "@/lib/i18n/reviews";
 import JsonLd from "@/components/JsonLd";
+import BestPlatformsTable from "@/components/BestPlatformsTable";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import PaginatedReviewGrid from "@/components/PaginatedReviewGrid";
 import RatingStars from "@/components/RatingStars";
-import ReviewCard from "@/components/ReviewCard";
 import Quiz from "@/components/Quiz";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -125,69 +126,7 @@ export default async function BestPlatformsPage() {
             {m.hub.compareAllA} {all.length} {m.hub.compareAllB}
           </h2>
           <p className="mt-2 text-slate-600">{m.hub.compareAllDesc}</p>
-          <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-            <div className="overflow-x-auto">
-              <table className="w-full min-w-[640px] text-left text-sm">
-                <thead>
-                  <tr className="border-b border-slate-200 bg-slate-50 text-xs uppercase tracking-wide text-slate-500">
-                    <th className="px-5 py-3.5 font-semibold">
-                      {m.hub.tablePlatform}
-                    </th>
-                    <th className="px-5 py-3.5 font-semibold">
-                      {m.hub.tableRating}
-                    </th>
-                    <th className="px-5 py-3.5 font-semibold">
-                      {m.hub.tableBestFor}
-                    </th>
-                    <th className="px-5 py-3.5 font-semibold">
-                      {m.hub.tableMinDeposit}
-                    </th>
-                    <th className="px-5 py-3.5 text-right font-semibold">
-                      {m.hub.tableAction}
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100">
-                  {byRating.map((r) => (
-                    <tr key={r.slug} className="hover:bg-slate-50/60">
-                      <td className="px-5 py-4">
-                        <Link
-                          href={localePath(locale, `/reviews/${r.slug}`)}
-                          className="focus-ring font-semibold text-slate-900 hover:text-brand-700"
-                        >
-                          {r.name}
-                        </Link>
-                        <span className="block text-xs text-slate-400">
-                          {r.category}
-                        </span>
-                      </td>
-                      <td className="px-5 py-4">
-                        <span className="font-bold text-slate-900">
-                          {r.rating.toFixed(1)}
-                        </span>
-                        <RatingStars rating={r.rating} className="h-3 w-3" />
-                      </td>
-                      <td className="px-5 py-4 text-slate-600">
-                        {r.bestFor[0]}
-                      </td>
-                      <td className="px-5 py-4 text-slate-600">
-                        {r.minimumDeposit ?? "N/A"}
-                      </td>
-                      <td className="px-5 py-4 text-right">
-                        <Link
-                          href={localePath(locale, `/reviews/${r.slug}`)}
-                          className="focus-ring inline-flex items-center gap-1.5 rounded-lg text-sm font-semibold text-brand-700 hover:text-brand-800"
-                        >
-                          {m.hub.review}
-                          <span aria-hidden="true">→</span>
-                        </Link>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
+          <BestPlatformsTable reviews={byRating} locale={locale} hub={m.hub} />
         </section>
 
         {/* How we picked */}
@@ -222,16 +161,12 @@ export default async function BestPlatformsPage() {
           <h2 className="text-2xl font-bold tracking-tight text-slate-900">
             {m.hub.everyTitle}
           </h2>
-          <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {all.map((r) => (
-              <ReviewCard
-                key={r.slug}
-                review={toReviewCardData(r)}
-                locale={locale}
-                common={m.common}
-              />
-            ))}
-          </div>
+          <PaginatedReviewGrid
+            reviews={all.map(toReviewCardData)}
+            locale={locale}
+            hub={m.hub}
+            common={m.common}
+          />
         </section>
 
         {/* FAQ */}

@@ -330,11 +330,14 @@ export const de: Messages = {
     compareAllB: "Plattformen vergleichen",
     compareAllDesc:
       "Ein Überblick über jede von uns geprüfte Plattform, sortiert nach Bewertung.",
-    tablePlatform: "Plattform",
+    tablePlatform: "Plattformname",
     tableRating: "Bewertung",
     tableBestFor: "Am besten für",
     tableMinDeposit: "Mindesteinzahlung",
     tableAction: "Aktion",
+    tableShowing: "Zeige {start}–{end} von {total}",
+    tablePrev: "Zurück",
+    tableNext: "Weiter",
     review: "Bewertung",
     howPickedTitle: "Wie wir diese Plattformen ausgewählt haben",
     howPickedBody:

@@ -333,11 +333,14 @@ export const fi: Messages = {
     compareAllB: "alustoja",
     compareAllDesc:
       "Katsaus kaikista arvioimistamme alustoista arvosanan mukaan järjestettynä.",
-    tablePlatform: "Alusta",
+    tablePlatform: "Alustan nimi",
     tableRating: "Arvosana",
     tableBestFor: "Sopii parhaiten",
     tableMinDeposit: "Väh. talletus",
     tableAction: "Toiminto",
+    tableShowing: "Näytetään {start}–{end} / {total}",
+    tablePrev: "Edellinen",
+    tableNext: "Seuraava",
     review: "Arvostelu",
     howPickedTitle: "Näin valitsimme nämä alustat",
     howPickedBody:

@@ -331,11 +331,14 @@ export const sv: Messages = {
     compareAllB: "plattformar",
     compareAllDesc:
       "En ögonblicksbild av alla plattformar vi har recenserat, rangordnade efter betyg.",
-    tablePlatform: "Plattform",
+    tablePlatform: "Plattformsnamn",
     tableRating: "Betyg",
     tableBestFor: "Bäst för",
     tableMinDeposit: "Minsta insättning",
     tableAction: "Åtgärd",
+    tableShowing: "Visar {start}–{end} av {total}",
+    tablePrev: "Föregående",
+    tableNext: "Nästa",
     review: "Recension",
     howPickedTitle: "Så valde vi dessa plattformar",
     howPickedBody:

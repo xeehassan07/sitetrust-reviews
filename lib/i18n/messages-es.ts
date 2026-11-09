@@ -329,11 +329,14 @@ export const es: Messages = {
     compareAllB: "plataformas",
     compareAllDesc:
       "Un resumen de cada plataforma que hemos probado, ordenado por valoración.",
-    tablePlatform: "Plataforma",
+    tablePlatform: "Nombre de la plataforma",
     tableRating: "Valoración",
     tableBestFor: "Ideal para",
     tableMinDeposit: "Depósito mínimo",
     tableAction: "Acción",
+    tableShowing: "Mostrando {start}–{end} de {total}",
+    tablePrev: "Anterior",
+    tableNext: "Siguiente",
     review: "Reseña",
     howPickedTitle: "Cómo elegimos estas plataformas",
     howPickedBody:

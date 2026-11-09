@@ -329,11 +329,14 @@ export const en = {
     compareAllB: "platforms",
     compareAllDesc:
       "A snapshot of every platform we have reviewed, ranked by rating.",
-    tablePlatform: "Platform",
+    tablePlatform: "Platform Name",
     tableRating: "Rating",
     tableBestFor: "Best for",
     tableMinDeposit: "Min deposit",
     tableAction: "Action",
+    tableShowing: "Showing {start}–{end} of {total}",
+    tablePrev: "Previous",
+    tableNext: "Next",
     review: "Review",
     howPickedTitle: "How we picked these platforms",
     howPickedBody:

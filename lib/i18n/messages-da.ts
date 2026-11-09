@@ -330,11 +330,14 @@ export const da: Messages = {
     compareAllB: "platforme",
     compareAllDesc:
       "Et øjebliksbillede af alle platforme, vi har anmeldt, rangeret efter bedømmelse.",
-    tablePlatform: "Platform",
+    tablePlatform: "Platformnavn",
     tableRating: "Bedømmelse",
     tableBestFor: "Bedst til",
     tableMinDeposit: "Min. indbetaling",
     tableAction: "Handling",
+    tableShowing: "Viser {start}–{end} af {total}",
+    tablePrev: "Forrige",
+    tableNext: "Næste",
     review: "Anmeldelse",
     howPickedTitle: "Sådan valgte vi disse platforme",
     howPickedBody:

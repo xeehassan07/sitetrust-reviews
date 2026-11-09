@@ -331,11 +331,14 @@ export const no: Messages = {
     compareAllB: "plattformer",
     compareAllDesc:
       "Et øyeblikksbilde av alle plattformer vi har anmeldt, rangert etter vurdering.",
-    tablePlatform: "Plattform",
+    tablePlatform: "Plattformnavn",
     tableRating: "Vurdering",
     tableBestFor: "Best for",
     tableMinDeposit: "Min. innskudd",
     tableAction: "Handling",
+    tableShowing: "Viser {start}–{end} av {total}",
+    tablePrev: "Forrige",
+    tableNext: "Neste",
     review: "Anmeldelse",
     howPickedTitle: "Slik valgte vi disse plattformene",
     howPickedBody:
