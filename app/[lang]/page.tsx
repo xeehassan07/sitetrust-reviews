@@ -169,6 +169,7 @@ export default async function HomePage() {
           eyebrow={m.home.compareEyebrow}
           title={m.home.compareTitle}
           description={m.home.compareDescription}
+          wide
         />
         <ComparisonTable
           reviews={all.map(toComparisonRow)}
