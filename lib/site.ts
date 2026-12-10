@@ -17,9 +17,9 @@ export const site = {
   stats: {
     updated: "September 2026",
   },
-  // Google Analytics 4 measurement ID.
+  // Google Tag Manager container ID (loads GA4 via GTM).
   analytics: {
-    google: "G-9T7JX8RNWD",
+    google: "GTM-N2RRKXRC",
     // Microsoft Clarity project ID (session recording + heatmaps).
     clarity: "zqqjknr5bn",
   },
