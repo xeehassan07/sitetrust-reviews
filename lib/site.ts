@@ -25,7 +25,7 @@ export const site = {
   },
   // Google Search Console ownership verification token.
   verification: {
-    google: "iOjo8EPTNq0SvqtFmTmYNuCTtqtsg_DNiSrINfIieLo",
+    google: "orT8Wkb_JJGBCdYJ4iYfFDGk3XhooHLzA-M7DaNxS1U",
   },
   leadForm: {
     // Form handler that receives lead-capture submissions (POST, JSON).
