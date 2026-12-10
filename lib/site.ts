@@ -21,7 +21,7 @@ export const site = {
   analytics: {
     google: "G-9T7JX8RNWD",
     // Microsoft Clarity project ID (session recording + heatmaps).
-    clarity: "yui6y5awvn",
+    clarity: "zqqjknr5bn",
   },
   // Google Search Console ownership verification token.
   verification: {
