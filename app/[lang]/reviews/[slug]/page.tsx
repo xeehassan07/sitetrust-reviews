@@ -21,6 +21,7 @@ import FloatingCta from "@/components/FloatingCta";
 import SectionHeading from "@/components/SectionHeading";
 import FactCheck from "@/components/FactCheck";
 import ReadingProgress from "@/components/ReadingProgress";
+import ReviewLeadForm from "@/components/ReviewLeadForm";
 import { Check, ChevronRight } from "@/components/icons";
 
 export function generateStaticParams() {
@@ -486,6 +487,9 @@ export default async function ReviewPage({
                 ))}
               </div>
             </section>
+
+            {/* Lead capture, English reviews only */}
+            {locale === "en" ? <ReviewLeadForm slug={slug} /> : null}
 
             {/* How it compares to top platforms */}
             <section id="compare" className="scroll-mt-24">
