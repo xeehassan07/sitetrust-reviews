@@ -16,7 +16,7 @@ import { useEffect, useRef } from "react";
 
 const html = (slug: string) => String.raw`<div id="ms-lead" data-variant="" data-slug="${slug}">
 <style>
-#ms-lead{--msl-brand:#4f46e5;--msl-brand-d:#4338ca;--msl-ink:#12203a;--msl-muted:#6b7c93;--msl-line:#e2e9f1;--msl-bg:#f6f9fc;--msl-dark:#0b1220;max-width:560px;margin:24px 0;font-family:inherit}
+#ms-lead{--msl-brand:#4f46e5;--msl-brand-d:#4338ca;--msl-ink:#12203a;--msl-muted:#6b7c93;--msl-line:#e2e9f1;--msl-bg:#f6f9fc;--msl-dark:#0b1220;max-width:560px;margin:24px auto;font-family:inherit}
 #ms-lead *{box-sizing:border-box}
 #ms-lead .msl-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
 #ms-lead .msl-msg{margin:0;font-size:14px;font-weight:600}
