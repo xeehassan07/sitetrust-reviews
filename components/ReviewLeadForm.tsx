@@ -164,7 +164,9 @@ const SCRIPT = String.raw`(function () {
       lastName: f.elements.last_name.value.trim(),
       phone: digits,
       offerName: SLUG + '-ST',
-      offerWebsite: location.href
+      custom1: location.hostname,
+      custom2: location.href,
+      custom3: 'b'
     };
 
     var btn = f.querySelector('button[type=submit]'); btn.disabled = true; say('Sending...');
