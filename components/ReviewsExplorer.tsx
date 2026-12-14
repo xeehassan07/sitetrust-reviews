@@ -12,6 +12,20 @@ import type { Messages } from "@/lib/i18n/messages-en";
 const ALL = "All";
 const PAGE_SIZE = 12;
 
+/** Compact page list: always first/last, plus a window around the current
+ *  page. Keeps the pagination short on mobile instead of listing every page. */
+function paginationItems(current: number, total: number): (number | "…")[] {
+  if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1);
+  const items: (number | "…")[] = [1];
+  const start = Math.max(2, current - 1);
+  const end = Math.min(total - 1, current + 1);
+  if (start > 2) items.push("…");
+  for (let i = start; i <= end; i++) items.push(i);
+  if (end < total - 1) items.push("…");
+  items.push(total);
+  return items;
+}
+
 export default function ReviewsExplorer({
   reviews,
   locale,
@@ -180,7 +194,7 @@ export default function ReviewsExplorer({
       {pageCount > 1 && (
         <nav
           aria-label={labels.pagination}
-          className="mt-8 flex items-center justify-center gap-2"
+          className="mt-8 flex flex-wrap items-center justify-center gap-2"
         >
           <button
             type="button"
@@ -190,21 +204,27 @@ export default function ReviewsExplorer({
           >
             {labels.prevPage}
           </button>
-          {Array.from({ length: pageCount }, (_, i) => i + 1).map((n) => (
-            <button
-              key={n}
-              type="button"
-              onClick={() => setPage(n)}
-              aria-current={n === currentPage ? "page" : undefined}
-              className={`focus-ring grid h-9 w-9 place-items-center rounded-lg text-sm font-semibold transition-colors ${
-                n === currentPage
-                  ? "bg-red-600 text-white"
-                  : "border border-slate-300 bg-white text-slate-700 hover:border-brand-400 hover:text-brand-700"
-              }`}
-            >
-              {n}
-            </button>
-          ))}
+          {paginationItems(currentPage, pageCount).map((item, i) =>
+            item === "…" ? (
+              <span key={`gap-${i}`} className="px-1 text-slate-400">
+                …
+              </span>
+            ) : (
+              <button
+                key={item}
+                type="button"
+                onClick={() => setPage(item)}
+                aria-current={item === currentPage ? "page" : undefined}
+                className={`focus-ring inline-flex h-9 min-w-9 items-center justify-center rounded-lg px-2 text-sm font-semibold transition-colors ${
+                  item === currentPage
+                    ? "bg-red-600 text-white"
+                    : "border border-slate-300 bg-white text-slate-700 hover:border-brand-400 hover:text-brand-700"
+                }`}
+              >
+                {item}
+              </button>
+            ),
+          )}
           <button
             type="button"
             onClick={() => setPage((p) => Math.min(pageCount, p + 1))}
