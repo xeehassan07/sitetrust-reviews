@@ -71,10 +71,9 @@ export default function PaginatedReviewGrid({
               type="button"
               onClick={() => setPage(currentPage - 1)}
               disabled={currentPage === 1}
-              aria-label={hub.tablePrev}
               className={buttonBase}
             >
-              ‹
+              {hub.tablePrev}
             </button>
             {pageItems(currentPage, totalPages).map((item, i) =>
               item === "…" ? (
@@ -101,10 +100,9 @@ export default function PaginatedReviewGrid({
               type="button"
               onClick={() => setPage(currentPage + 1)}
               disabled={currentPage === totalPages}
-              aria-label={hub.tableNext}
               className={buttonBase}
             >
-              ›
+              {hub.tableNext}
             </button>
           </div>
         </div>

@@ -172,10 +172,9 @@ export default function ComparisonTable({
               type="button"
               onClick={() => setPage(currentPage - 1)}
               disabled={currentPage === 1}
-              aria-label={home.tablePrev}
               className={buttonBase}
             >
-              ‹
+              {home.tablePrev}
             </button>
             {pageItems(currentPage, totalPages).map((item, i) =>
               item === "…" ? (
@@ -202,10 +201,9 @@ export default function ComparisonTable({
               type="button"
               onClick={() => setPage(currentPage + 1)}
               disabled={currentPage === totalPages}
-              aria-label={home.tableNext}
               className={buttonBase}
             >
-              ›
+              {home.tableNext}
             </button>
           </div>
         </div>
