@@ -114,7 +114,7 @@ export default function BestPlatformsTable({
               total: String(reviews.length),
             })}
           </p>
-          <div className="flex items-center gap-1">
+          <div className="flex flex-wrap items-center gap-1">
             <button
               type="button"
               onClick={() => setPage(currentPage - 1)}
