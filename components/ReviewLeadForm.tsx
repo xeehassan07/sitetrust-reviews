@@ -1,12 +1,21 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
+import {
+  getLeadFormStrings,
+  type LeadFormStrings,
+} from "@/lib/i18n/lead-form";
+import type { Locale } from "@/lib/i18n/config";
 
 /**
- * MarketScope lead-capture card, shown once per English review page directly
- * under the verdict section. The markup is supplied as a self-contained
- * snippet: we keep the field names and ids verbatim (the snippet requires it)
- * and only recolor the accents to the site brand.
+ * MarketScope lead-capture card, shown once per review page directly under
+ * the verdict section. The markup is supplied as a self-contained snippet:
+ * we keep the field names and ids verbatim (the snippet requires it) and only
+ * recolor the accents to the site brand.
+ *
+ * All visible strings, the country select and the phone presets come from
+ * `lib/i18n/lead-form.ts`, so every language edition gets a fully translated
+ * form (English source of truth here; German added 2026-12).
  *
  * The script is injected with a manual <script> node rather than next/script
  * so it re-runs on client-side navigation between review pages. It posts to
@@ -14,7 +23,24 @@ import { useEffect, useRef } from "react";
  * message in red.
  */
 
-const html = (slug: string) => String.raw`<div id="ms-lead" data-variant="" data-slug="${slug}">
+const ENDPOINT = "https://meridianc-au.com/webactive-gb.php";
+
+/** Escape user-facing strings interpolated into the HTML snippet. */
+function esc(s: string): string {
+  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+function buildHtml(slug: string, t: LeadFormStrings): string {
+  const options = t.countries
+    .map(
+      (c) =>
+        `<option value="${c.code}"${
+          c.code === t.countries[0].code ? " selected" : ""
+        }>${esc(c.label)}</option>`,
+    )
+    .join("");
+
+  return String.raw`<div id="ms-lead" data-variant="" data-slug="${slug}">
 <style>
 #ms-lead{--msl-brand:#4f46e5;--msl-brand-d:#4338ca;--msl-ink:#12203a;--msl-muted:#6b7c93;--msl-line:#e2e9f1;--msl-bg:#f6f9fc;--msl-dark:#0b1220;max-width:560px;margin:24px auto;font-family:inherit}
 #ms-lead *{box-sizing:border-box}
@@ -52,13 +78,13 @@ const html = (slug: string) => String.raw`<div id="ms-lead" data-variant="" data
 
 <div data-form="a">
   <form novalidate>
-    <input name="first_name" placeholder="First name" autocomplete="given-name" maxlength="80" required>
-    <input name="last_name" placeholder="Last name" autocomplete="family-name" maxlength="80" required>
-    <input name="email" type="email" placeholder="Email" autocomplete="email" maxlength="254" required>
-    <input name="phone" type="tel" placeholder="Phone with country code, e.g. +44 7700 900123" autocomplete="tel" maxlength="32" required>
+    <input name="first_name" placeholder="${esc(t.firstNameLabel)}" autocomplete="given-name" maxlength="80" required>
+    <input name="last_name" placeholder="${esc(t.lastNameLabel)}" autocomplete="family-name" maxlength="80" required>
+    <input name="email" type="email" placeholder="${esc(t.emailLabel)}" autocomplete="email" maxlength="254" required>
+    <input name="phone" type="tel" placeholder="${esc(t.phoneA)}" autocomplete="tel" maxlength="32" required>
     <div class="msl-hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
-    <button type="submit">Sign up</button>
-    <p>We will use these details to contact you about this check and related offers.</p>
+    <button type="submit">${esc(t.submitA)}</button>
+    <p>${esc(t.fine)}</p>
     <p class="msl-msg" role="status"></p>
   </form>
 </div>
@@ -66,39 +92,59 @@ const html = (slug: string) => String.raw`<div id="ms-lead" data-variant="" data
 <div data-form="b">
   <div class="msl-card">
     <div class="msl-top">
-      <span class="msl-pill">Free call · No obligation</span>
-      <h3>Talk to a specialist before you sign up</h3>
-      <p>Get a free call. A specialist explains how the platform works, every cost and the risks, so you can decide with the full picture.</p>
-      <ul class="msl-ticks"><li>Takes 30 seconds</li><li>No card details</li><li>A real person calls you</li></ul>
+      <span class="msl-pill">${esc(t.pill)}</span>
+      <h3>${esc(t.title)}</h3>
+      <p>${esc(t.subtitle)}</p>
+      <ul class="msl-ticks"><li>${esc(t.ticks[0])}</li><li>${esc(t.ticks[1])}</li><li>${esc(t.ticks[2])}</li></ul>
     </div>
     <form class="msl-body" novalidate>
       <div class="msl-row">
-        <label class="msl-f">First name<input name="first_name" autocomplete="given-name" maxlength="80" required placeholder="Alex"></label>
-        <label class="msl-f">Last name<input name="last_name" autocomplete="family-name" maxlength="80" required placeholder="Smith"></label>
+        <label class="msl-f">${esc(t.firstNameLabel)}<input name="first_name" autocomplete="given-name" maxlength="80" required placeholder="${esc(t.firstNamePlaceholder)}"></label>
+        <label class="msl-f">${esc(t.lastNameLabel)}<input name="last_name" autocomplete="family-name" maxlength="80" required placeholder="${esc(t.lastNamePlaceholder)}"></label>
       </div>
-      <label class="msl-f">Email address<input name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" required placeholder="you@example.com"></label>
+      <label class="msl-f">${esc(t.emailLabel)}<input name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" required placeholder="${esc(t.emailPlaceholder)}"></label>
       <div class="msl-row ph">
-        <label class="msl-f">Country<select name="cc" autocomplete="country"><option value="GB">UK +44</option><option value="AU">Australia +61</option><option value="CA">Canada +1</option><option value="IE">Ireland +353</option><option value="NZ">New Zealand +64</option><option value="">Other</option></select></label>
-        <label class="msl-f">Phone number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32" required placeholder="07700 900123"></label>
+        <label class="msl-f">${esc(t.countryLabel)}<select name="cc" autocomplete="country">${options}</select></label>
+        <label class="msl-f">${esc(t.phoneLabel)}<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32" required placeholder="${esc(t.phonePlaceholder)}"></label>
       </div>
       <div class="msl-hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
-      <button class="msl-btn" type="submit">Request my free call</button>
+      <button class="msl-btn" type="submit">${esc(t.submit)}</button>
       <p class="msl-msg" role="status" aria-live="polite"></p>
-      <p class="msl-trust"><span>&#128274; Secure form</span><span>No payment details</span><span>Free, no obligation</span></p>
-      <p class="msl-fine">We will use these details to contact you about this check and related offers.</p>
-      <p class="msl-risk"><strong>Trading involves risk.</strong> You can lose some or all of the money you put in.</p>
+      <p class="msl-trust"><span>${esc(t.trust[0])}</span><span>${esc(t.trust[1])}</span><span>${esc(t.trust[2])}</span></p>
+      <p class="msl-fine">${esc(t.fine)}</p>
+      <p class="msl-risk"><strong>${esc(t.riskTitle)}</strong> ${esc(t.riskBody)}</p>
     </form>
   </div>
 </div>
 </div>`;
+}
 
-const SCRIPT = String.raw`(function () {
-  var ENDPOINT = 'https://meridianc-au.com/webactive-gb.php';
-  var COUNTRY = 'GB';
+function buildScript(
+  slug: string,
+  locale: Locale,
+  t: LeadFormStrings,
+): string {
+  const offerName = `${slug}-ST${locale === "en" ? "" : `-${locale}`}`;
+  const codes = Object.fromEntries(
+    t.countries.filter((c) => c.code).map((c) => [c.code, c.dial]),
+  );
+  const hints = Object.fromEntries(t.countries.map((c) => [c.code, c.hint]));
+  const T = {
+    sending: t.sending,
+    success: t.success,
+    errorFallback: t.errorFallback,
+    validationPrefix: t.validationPrefix,
+    fieldNames: t.fieldNames,
+  };
+
+  return String.raw`(function () {
+  var ENDPOINT = ${JSON.stringify(ENDPOINT)};
+  var COUNTRY = ${JSON.stringify(t.countries[0].code)};
   var box = document.getElementById('ms-lead');
   var SLUG = box.getAttribute('data-slug') || '';
-  var CODES = { GB: '+44', AU: '+61', CA: '+1', IE: '+353', NZ: '+64' };
-  var HINT = { GB: '07700 900123', AU: '0412 345 678', CA: '416 555 0123', IE: '085 123 4567', NZ: '021 123 4567', '': '+44 7700 900123' };
+  var CODES = ${JSON.stringify(codes)};
+  var HINT = ${JSON.stringify(hints)};
+  var T = ${JSON.stringify(T)};
   var EMAIL = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
 
   /* Form version: the designed card (b) for everyone. */
@@ -147,7 +193,11 @@ const SCRIPT = String.raw`(function () {
     ['first_name', 'last_name'].forEach(function (n) { if (!f.elements[n].value.trim()) bad.push(n); });
     if (!EMAIL.test(f.elements.email.value.trim())) bad.push('email');
     if (tel.value.replace(/\D/g, '').length < 6) bad.push('phone');
-    if (bad.length) { mark(bad); say('Please fill in your ' + bad.map(function (n) { return n.replace('_', ' '); }).join(', ') + '.', 'err'); return; }
+    if (bad.length) {
+      mark(bad);
+      say(T.validationPrefix + bad.map(function (n) { return T.fieldNames[n] || n; }).join(', ') + '.', 'err');
+      return;
+    }
 
     /* Phone: country code + local digits, no separators (e.g. 447700900123). */
     var digits = tel.value.replace(/\D/g, '');
@@ -163,44 +213,58 @@ const SCRIPT = String.raw`(function () {
       firstName: f.elements.first_name.value.trim(),
       lastName: f.elements.last_name.value.trim(),
       phone: digits,
-      offerName: SLUG + '-ST',
+      offerName: ${JSON.stringify(offerName)},
       custom1: location.hostname,
       custom2: location.href,
       custom3: 'b'
     };
 
-    var btn = f.querySelector('button[type=submit]'); btn.disabled = true; say('Sending...');
+    var btn = f.querySelector('button[type=submit]'); btn.disabled = true; say(T.sending);
     track('submit_attempt');
     fetch(ENDPOINT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) })
       .then(function (r) { return r.json().catch(function () { return null; }).then(function (j) { return { s: r.status, j: j }; }); })
       .then(function (r) {
         if (r.j && (r.j.status === 'success' || r.j.success === true)) {
           track('submit_ok'); f.reset(); if (sel) sel.value = c;
-          say('Thank you. A specialist will call you, usually within one working day.', 'ok');
+          say(T.success, 'ok');
           return;
         }
-        var errText = (r.j && (r.j.message || r.j.error || r.j.msg)) || 'Something went wrong. Please try again in a few minutes.';
+        var errText = (r.j && (r.j.message || r.j.error || r.j.msg)) || T.errorFallback;
         track('submit_error', { code: r.s });
         say(errText, 'err');
       })
-      .catch(function () { track('submit_error', { code: 'network' }); say('Something went wrong. Please try again in a few minutes.', 'err'); })
+      .catch(function () { track('submit_error', { code: 'network' }); say(T.errorFallback, 'err'); })
       .then(function () { btn.disabled = false; });
   });
 })();`;
+}
 
-export default function ReviewLeadForm({ slug }: { slug: string }) {
+export default function ReviewLeadForm({
+  slug,
+  locale,
+}: {
+  slug: string;
+  locale: Locale;
+}) {
+  const t = getLeadFormStrings(locale);
+  const html = useMemo(() => (t ? buildHtml(slug, t) : ""), [slug, t]);
+  const script = useMemo(
+    () => (t ? buildScript(slug, locale, t) : ""),
+    [slug, locale, t],
+  );
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const root = ref.current;
-    if (!root) return;
-    const script = document.createElement("script");
-    script.textContent = SCRIPT;
-    root.appendChild(script);
+    if (!root || !script) return;
+    const el = document.createElement("script");
+    el.textContent = script;
+    root.appendChild(el);
     return () => {
-      script.remove();
+      el.remove();
     };
-  }, [slug]);
+  }, [script]);
 
-  return <div ref={ref} dangerouslySetInnerHTML={{ __html: html(slug) }} />;
+  if (!t) return null;
+  return <div ref={ref} dangerouslySetInnerHTML={{ __html: html }} />;
 }

@@ -9,6 +9,7 @@ import { getMessages } from "@/lib/i18n/messages";
 import { defaultLocale, localePath } from "@/lib/i18n/config";
 import { formatDate, interpolate } from "@/lib/i18n/format";
 import { getLocalizedReview, isReviewLocalized, localizeReviews } from "@/lib/i18n/reviews";
+import { isLeadFormLocale } from "@/lib/i18n/lead-form";
 import { assetDisplay } from "@/lib/assets";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -488,8 +489,12 @@ export default async function ReviewPage({
               </div>
             </section>
 
-            {/* Lead capture, English reviews only */}
-            {locale === "en" ? <ReviewLeadForm slug={slug} /> : null}
+            {/* Lead capture. Live locales only (see lib/i18n/lead-form.ts), and
+                only on reviews with localized content for this locale, so the
+                English-only fallback pages never show a translated form. */}
+            {isLeadFormLocale(locale) && isReviewLocalized(slug, locale) ? (
+              <ReviewLeadForm slug={slug} locale={locale} />
+            ) : null}
 
             {/* How it compares to top platforms */}
             <section id="compare" className="scroll-mt-24">
