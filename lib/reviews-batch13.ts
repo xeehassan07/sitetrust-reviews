@@ -39,7 +39,7 @@ export const batch13: Review[] = [
     bestFor: ["Avoid entirely", "Scam awareness", "Regulator reporting"],
     pricing: "A fake tax is demanded at withdrawal (reported around 20%)",
     minimumDeposit: "$250",
-    url: "",
+    url: "https://vectorai360.com/?f=immediate-chainx-ai&subid=BIT&src=ST",
     summary:
       "Immediate ChainX AI is not one platform but a cluster of near-identical clone domains tied to the Immediate Chenix and Immediate X Ai network, flagged by the FCA and IOSCO and built around a fake-withdrawal-tax scam, which is why we rate it 1.5/5 and say avoid.",
     intro: [
@@ -218,7 +218,7 @@ export const batch13: Review[] = [
     bestFor: ["Complete beginners", "Traders who learn by practising", "Browser-only users"],
     pricing: "No registration, deposit or withdrawal fees stated",
     minimumDeposit: "$250",
-    url: "",
+    url: "https://vectorai360.com/?f=immediate-akpro&subid=BIT&src=ST",
     summary:
       "Immediate Akpro is a browser-based AI platform aimed at beginners, with a demo account, learning materials and a $250 entry point, which is why we rate it 4.5/5, while noting it does not publish its operator or licence.",
     intro: [
@@ -391,7 +391,7 @@ export const batch13: Review[] = [
     bestFor: ["Hands-off traders", "Fans of bot automation", "Traders who want hybrid logic"],
     pricing: "No platform fee stated beyond the deposit",
     minimumDeposit: "$250",
-    url: "",
+    url: "https://vectorai360.com/?f=elite-trader-review&subid=BIT&src=ST",
     summary:
       "Elite Trader is a hybrid AI and rule-based trading bot that automates signals with a demo mode and a $250 minimum, which is why we rate it 4.5/5, while noting it does not publish its operator or licence.",
     intro: [
@@ -565,7 +565,7 @@ export const batch13: Review[] = [
     bestFor: ["Signal followers", "Traders who value speed", "Newcomers to automated trading"],
     pricing: "No fees stated for registration, deposits or withdrawals",
     minimumDeposit: "$250",
-    url: "",
+    url: "https://vectorai360.com/?f=fantatrade-review&subid=BIT&src=ST",
     summary:
       "FantaTrade is a newly launched AI platform built around instant market analysis and automated signals, with a demo account and a $250 minimum, which is why we rate it 4.5/5, while noting it does not publish its operator or licence.",
     intro: [
@@ -739,7 +739,7 @@ export const batch13: Review[] = [
     bestFor: ["Research-oriented traders", "Digital asset traders", "Fans of machine learning"],
     pricing: "No fees stated for registration, deposits or withdrawals",
     minimumDeposit: "$250",
-    url: "",
+    url: "https://vectorai360.com/?f=quantrix-elite-review&subid=BIT&src=ST",
     summary:
       "Quantrix Elite is a machine-learning platform built by blockchain enthusiasts, focused on in-depth market research with a trial mode and a $250 minimum, which is why we rate it 4.5/5, while noting it does not publish its operator or licence.",
     intro: [
@@ -913,7 +913,7 @@ export const batch13: Review[] = [
     bestFor: ["Crypto-focused traders", "Indicator users", "Traders who want price analysis"],
     pricing: "No fees stated for registration, deposits or withdrawals",
     minimumDeposit: "$250",
-    url: "",
+    url: "https://vectorai360.com/?f=avoirgence-review&subid=BIT&src=ST",
     summary:
       "Avoirgence is an automated tool built by crypto enthusiasts, focused on price evaluation and trading indicators, with a trial mode and a $250 minimum, which is why we rate it 4.5/5, while noting it does not publish its operator or licence.",
     intro: [
