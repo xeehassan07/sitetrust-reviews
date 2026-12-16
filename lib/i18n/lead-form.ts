@@ -166,64 +166,10 @@ const de: LeadFormStrings = {
   ],
 };
 
-const fr: LeadFormStrings = {
-  pill: "Appel gratuit · Sans engagement",
-  title: "Parlez à un spécialiste avant de vous inscrire",
-  subtitle:
-    "Recevez un appel gratuit. Un spécialiste vous explique le fonctionnement de la plateforme, tous les coûts et les risques, pour que vous puissiez décider en toute connaissance de cause.",
-  ticks: [
-    "Prend 30 secondes",
-    "Aucune carte requise",
-    "Une vraie personne vous appelle",
-  ],
-  firstNameLabel: "Prénom",
-  firstNamePlaceholder: "Jean",
-  lastNameLabel: "Nom",
-  lastNamePlaceholder: "Dupont",
-  emailLabel: "Adresse e-mail",
-  emailPlaceholder: "vous@exemple.fr",
-  countryLabel: "Pays",
-  phoneLabel: "Numéro de téléphone",
-  phonePlaceholder: "06 12 34 56 78",
-  phoneA: "Numéro de téléphone avec indicatif pays, ex. +33 6 12 34 56 78",
-  submit: "Demander mon appel gratuit",
-  submitA: "S'inscrire",
-  trust: [
-    "\u{1F512} Formulaire sécurisé",
-    "Aucune donnée de paiement",
-    "Gratuit et sans engagement",
-  ],
-  fine: "Nous utiliserons ces informations pour vous contacter au sujet de cette vérification et des offres associées.",
-  riskTitle: "Le trading comporte des risques.",
-  riskBody:
-    "Vous pouvez perdre une partie ou la totalité de l'argent investi.",
-  sending: "Envoi en cours...",
-  success:
-    "Merci. Un spécialiste vous appellera, généralement sous un jour ouvré.",
-  errorFallback:
-    "Une erreur s'est produite. Veuillez réessayer dans quelques minutes.",
-  validationPrefix: "Veuillez remplir les champs suivants : ",
-  fieldNames: {
-    first_name: "Prénom",
-    last_name: "Nom",
-    email: "Adresse e-mail",
-    phone: "Numéro de téléphone",
-  },
-  countries: [
-    { code: "FR", label: "France +33", dial: "+33", hint: "06 12 34 56 78" },
-    { code: "GB", label: "Royaume-Uni +44", dial: "+44", hint: "07700 900123" },
-    { code: "AU", label: "Australie +61", dial: "+61", hint: "0412 345 678" },
-    { code: "CA", label: "Canada +1", dial: "+1", hint: "416 555 0123" },
-    { code: "IE", label: "Irlande +353", dial: "+353", hint: "085 123 4567" },
-    { code: "NZ", label: "Nouvelle-Zélande +64", dial: "+64", hint: "021 123 4567" },
-    { code: "", label: "Autre", dial: "", hint: "+33 6 12 34 56 78" },
-  ],
-};
-
-export const leadFormStrings: Partial<Record<Locale, LeadFormStrings>> = { en, de, fr };
+export const leadFormStrings: Partial<Record<Locale, LeadFormStrings>> = { en, de };
 
 /** Locales whose review pages currently render the #ms-lead form. */
-export const LEAD_FORM_LOCALES: readonly Locale[] = ["en", "de", "fr"];
+export const LEAD_FORM_LOCALES: readonly Locale[] = ["en", "de"];
 
 export function getLeadFormStrings(locale: Locale): LeadFormStrings | undefined {
   return leadFormStrings[locale];
