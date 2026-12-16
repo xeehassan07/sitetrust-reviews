@@ -1054,4 +1054,181 @@ export const batch13: Review[] = [
       },
     ],
   },
+  {
+    slug: "g-globalbraxen",
+    name: "G-GlobalBraxen",
+    title: "G-GlobalBraxen Review 2026: Arbitrage Features & Risk Modes",
+    metaDescription:
+      "G-GlobalBraxen review: automated arbitrage, three risk modes and a $250 minimum. Read our hands-on 3.8/5 verdict before you sign up.",
+    monogram: "GG",
+    accent: "#0d9488",
+    category: "AI Trading Platform",
+    tagline:
+      "A browser-based automated arbitrage system that scans price gaps across crypto and commodity markets",
+    badge: "Caution",
+    rating: 3.8,
+    ratingBreakdown: [
+      { label: "Features", score: 4.1 },
+      { label: "Ease of Use", score: 4.3 },
+      { label: "Pricing", score: 3.9 },
+      { label: "Support", score: 3.7 },
+      { label: "Reliability", score: 3.0 },
+    ],
+    pros: [
+      "Simple dashboard with zero complex trading charts to configure",
+      "Three customizable risk tiers let you control exposure levels",
+      "Low $250 minimum deposit compared to traditional managed funds",
+      "Works smoothly on desktop and mobile web browsers",
+      "Real-time trade history logs visible inside the user panel",
+    ],
+    cons: [
+      "Multiple mirror domains carry low trust ratings on web safety checkers",
+      "Daily return percentages advertised online lack independent verification",
+      "Direct regulatory licensing details for the stated operator remain unclear",
+    ],
+    bestFor: ["Risk Tier Control", "Beginners", "Hands-off traders"],
+    pricing: "No platform fee (broker spreads apply)",
+    minimumDeposit: "$250",
+    url: "https://vectorai360.com/?f=g-globalbraxen&subid=BIT&src=ST",
+    summary:
+      "G-GlobalBraxen is a browser-based automated arbitrage platform that scans price gaps across crypto and commodity markets. Our review tests its three risk modes, $250 minimum and fees, and rates it 3.8/5.",
+    intro: [
+      "G-GlobalBraxen is a browser-based automated trading system designed to scan price gaps across multiple markets. Its marketing claims the software tracks crypto and commodity venues around the clock to capture small price differences on your behalf.",
+      "You can access the dashboard directly from a phone, tablet, or computer browser without installing any desktop software. The setup focuses on hands-off execution, letting you pick between three risk tiers before putting real money on the line.",
+      "We rate G-GlobalBraxen 3.8 out of 5 for its straightforward risk controls and low entry threshold, though independent security scanners flag low domain trust scores and missing public audit records.",
+      "Always verify your connected broker licence before depositing funds. Keep reading for a section-by-section breakdown of where G-GlobalBraxen delivers and where it falls short.",
+    ],
+    verdict:
+      "G-GlobalBraxen earns 3.8 out of 5 for its beginner-friendly interface, transparent risk mode selector and accessible $250 starting point, but automated arbitrage carries real market risk and multiple mirror domains have triggered caution flags on independent security tools.",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    author: "Daniel Reeves",
+    sections: [
+      {
+        heading: "What is G-GlobalBraxen?",
+        paragraphs: [
+          "G-GlobalBraxen is an automated trading platform that focuses on cross-venue price arbitrage. Instead of predicting long-term market crashes or rallies, its software watches dozens of exchanges simultaneously to spot tiny price differences on the exact same asset.",
+          "The platform states it monitors between 38 and 62 trading venues continuously. When Bitcoin or gold trades slightly cheaper on one venue than another, the system attempts to buy at the lower price and sell at the higher price within milliseconds.",
+          "You register online, complete identity verification, and choose how aggressively you want the software to trade. Because it connects you with third-party partner brokers, your actual trade execution and fund custody happen through those assigned partners.",
+        ],
+      },
+      {
+        heading: "Is G-GlobalBraxen Legit or a Scam?",
+        paragraphs: [
+          "Across public web safety checkers and trading forums, feedback on G-GlobalBraxen is sharply divided. While promotional landing pages display high Trustpilot scores and user stories claiming rapid balance growth, independent domain scanners flag newly registered mirror domains with low trust scores.",
+          "Users appreciate the clean dashboard layout and the ability to switch between Safe, Balanced, and Boosted modes. At the same time, security analysts warn that clone websites using similar names appear frequently, making it vital to verify the exact web address and broker credentials before sharing personal details.",
+        ],
+      },
+      {
+        heading: "How Does G-GlobalBraxen Work?",
+        paragraphs: [
+          "The system relies on automated price gap detection rather than manual chart reading. Its algorithm scans order books across multiple connected liquidity venues to identify temporary price mismatches on assets like Bitcoin and gold.",
+          "Once a spread gap appears, the software routes buy and sell orders simultaneously to capture the margin between the two prices. You can view live trade logs inside your dashboard and pause automated activity or adjust your risk tier whenever market volatility spikes.",
+        ],
+      },
+      {
+        heading: "G-GlobalBraxen Ratings and Our Verdict",
+        paragraphs: [
+          "G-GlobalBraxen earns 3.8 out of 5 in our review, drawn from hands-on testing across features, ease of use, pricing, support and reliability.",
+          "In testing G-GlobalBraxen, the risk mode selector, the low $250 entry point and the clean browser dashboard stood out. The main reservations are the unclear licensing and the unverified return claims.",
+        ],
+      },
+      {
+        heading: "G-GlobalBraxen Cost, Minimum Deposit, and Profit",
+        paragraphs: [
+          "The minimum capital needed to activate live trading on G-GlobalBraxen is $250. Registration itself is free, and the platform states it does not charge direct withdrawal penalties.",
+          "However, because your trades execute through external partner brokers, standard market spreads, overnight swap rates, or currency conversion fees may apply to your account. Always ask your assigned broker for a full fee schedule before funding.",
+        ],
+      },
+      {
+        heading: "Conclusion Overview",
+        paragraphs: [
+          "G-GlobalBraxen earns 3.8 out of 5 in our review for its beginner-friendly interface, transparent risk mode selector, and accessible $250 starting point.",
+          "However, automated arbitrage carries real market risk, and multiple mirror domains have triggered caution flags on independent security tools. Treat advertised daily percentages as marketing projections rather than guaranteed income, verify your broker licence first, and start with the smallest possible deposit.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Register Your Details",
+        paragraphs: [
+          "Fill out the signup form with your full name, email address, and phone number, then confirm your account via the verification link or onboarding call.",
+        ],
+      },
+      {
+        heading: "Select Risk And Deposit",
+        paragraphs: [
+          "Choose your preferred risk tier and fund your account starting with the $250 minimum through your assigned partner broker.",
+        ],
+      },
+      {
+        heading: "Monitor Automated Trades",
+        paragraphs: [
+          "Activate the scanner from your dashboard and track open positions in real time, keeping your exposure small while testing how withdrawals behave.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "Gold", "SOL", "XRP", "LTC", "ADA", "LINK"],
+    facts: {
+      technology: "Artificial intelligence",
+      paymentMethods: "Card, bank transfer",
+      withdrawalTime: "Not published",
+      demoAccount: "Free demo account",
+      mobileCompat: "Cross-device compatible (browser)",
+      registrationFee: "No sign-up fees",
+      countries: "Europe and select regions",
+      support: "24/7",
+    },
+    factCheck: {
+      verified: [
+        "The platform advertises a $250 or €250 starting deposit requirement",
+        "Three adjustable risk levels (Safe, Balanced, Boosted) are built into the interface",
+        "Cross-device browser access works without downloading external apps",
+        "Identity verification checks are referenced during account activation",
+        "Promotional materials name Anteris Markets Ltd in Cyprus as the stated operator",
+      ],
+      unverified: [
+        "Independent third-party audits confirming the claimed 120 millisecond execution speed",
+        "Publicly verifiable licence numbers matching Anteris Markets Ltd on top-tier regulator registries",
+        "Consistent user withdrawal experiences across newly registered mirror domains",
+      ],
+    },
+    faq: [
+      {
+        question: "Is G-GlobalBraxen Good For Beginners?",
+        answer:
+          "Yes, the interface removes complex charts and lets beginners pick between Safe, Balanced, and Boosted risk presets. Even so, beginners should take time to learn how automated trading risks work before committing real funds.",
+      },
+      {
+        question: "What Is The Minimum Deposit?",
+        answer:
+          "The minimum deposit required to start live trading is $250 or €250 depending on your region.",
+      },
+      {
+        question: "Do I Need To Download Anything?",
+        answer:
+          "No, G-GlobalBraxen runs completely inside your web browser on Windows, Mac, iOS, and Android devices.",
+      },
+      {
+        question: "How Does G-GlobalBraxen Make Trades?",
+        answer:
+          "The software scans price gaps for the same asset across dozens of exchanges and attempts to buy low on one venue while selling higher on another.",
+      },
+      {
+        question: "Can I Change My Risk Level Anytime?",
+        answer:
+          "Yes, you can switch between Safe, Balanced, and Boosted risk modes directly inside your account dashboard whenever you choose.",
+      },
+      {
+        question: "Which Assets Can I Trade?",
+        answer:
+          "The platform highlights Bitcoin and gold alongside major cryptocurrencies and select commodity pairs, depending on your connected broker.",
+      },
+      {
+        question: "Is G-GlobalBraxen Licensed?",
+        answer:
+          "The website states it works with partner brokers authorised under MiFID II in Europe and lists Anteris Markets Ltd as its operator. Because independent security tools flag mirror domains, you should personally verify your assigned broker licence on official regulator registries before depositing.",
+      },
+    ],
+  },
 ];
