@@ -1231,4 +1231,203 @@ export const batch13: Review[] = [
       },
     ],
   },
+  {
+    slug: "ai-pro-app-review",
+    name: "AI Pro App",
+    title: "AI Pro App Review 2026: Features, Safety & Risks",
+    metaDescription:
+      "Read our AI Pro App review to explore its crypto research features, AI tools, fees, regulatory warning, and important safety checks before signing up.",
+    monogram: "AI",
+    accent: "#7c3aed",
+    category: "Cryptocurrency Research Platform",
+    tagline:
+      "An AI-powered cryptocurrency research service with advertised market scanning, charts and price alerts",
+    badge: "Caution",
+    rating: 1.5,
+    ratingBreakdown: [
+      { label: "Features", score: 2.0 },
+      { label: "Ease of Use", score: 2.0 },
+      { label: "Pricing", score: 1.0 },
+      { label: "Support", score: 1.0 },
+      { label: "Reliability", score: 1.0 },
+    ],
+    pros: [
+      "AI-based research is advertised",
+      "Market scanning may help organise research",
+      "Charts provide a visual way to follow prices",
+      "Alerts may reduce the need for constant monitoring",
+      "Educational material is advertised",
+    ],
+    cons: [
+      "No independent AI accuracy test",
+      "No verified trading history",
+      "Business information needs checking",
+      "Regulatory concerns remain",
+      "Fees and withdrawal rules are unclear",
+    ],
+    bestFor: ["Crypto researchers", "Regulator awareness", "Caution-first users"],
+    pricing: "Not verified",
+    minimumDeposit: "Not verified",
+    url: "https://vectorai360.com/?f=ai-pro-app-review&subid=BIT&src=ST",
+    summary:
+      "AI Pro App is an AI-assisted cryptocurrency research service with advertised market scanning, charts and price alerts. Our review examines its claims, its unverified operator and an Australian regulatory warning, and says high caution.",
+    intro: [
+      "Looking for an easier way to follow cryptocurrency markets? AI Pro App presents itself as an AI-powered research service designed to help users understand market activity through digital tools and automated analysis.",
+      "But how much can you really rely on its technology? Does it provide useful market information, and what should you know about its safety before registering?",
+      "Our AI Pro App review examines its advertised services, research approach, account requirements, potential limitations, and regulatory concerns. We'll help you understand what is known and what still needs to be verified.",
+      "AI Pro App has advertised crypto research features, but independent testing is limited. A regulatory warning has also been reported in Australia.",
+    ],
+    verdict:
+      "AI Pro App promotes several features that may interest cryptocurrency users. However, important questions about its operator, technology, fees, security, and regulatory position remain unanswered. We recommend against depositing money or sharing sensitive financial information until these concerns are independently resolved.",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    author: "Daniel Reeves",
+    sections: [
+      {
+        heading: "What is AI Pro App?",
+        paragraphs: [
+          "AI Pro App is presented as a cryptocurrency research assistant that uses artificial intelligence as part of its market research offering.",
+          "The idea behind this type of service is to help users follow market activity without having to review every cryptocurrency manually. Tools such as market scanners, charts, and alerts can make it easier to keep track of information.",
+          "However, there's an important difference between a platform that advertises AI analysis and one that can prove its results.",
+          "For anyone considering AI Pro App, the main questions are whether its data is reliable, how its tools work, and whether its operator has the required financial authorisation.",
+        ],
+      },
+      {
+        heading: "Is AI Pro App Legit or a Scam?",
+        paragraphs: [
+          "We can't make a legal finding that AI Pro App is a scam. However, Australia's Investor Alert List identifies it as unlicensed, which creates a serious concern for Australian consumers and requires careful verification before any financial involvement.",
+          "This warning should not be presented as proof of a criminal conviction. However, it is a significant reason to avoid financial involvement until the operator's status is properly established.",
+        ],
+      },
+      {
+        heading: "How Does AI Pro App Work?",
+        paragraphs: [
+          "The platform's advertised purpose is to make cryptocurrency information easier to follow. Its proposed research approach can be understood through three general activities.",
+          "Cryptocurrency prices and market activity provide information that users can review when researching digital assets. AI-based tools are promoted as a way to process market information and help users identify possible patterns, while charts and price alerts are advertised to help users keep track of selected market movements.",
+          "It's important to remember that we haven't verified the complete operating process of AI Pro App. These points describe the general purpose of its advertised tools, not a confirmed demonstration of the platform.",
+        ],
+      },
+      {
+        heading: "AI Pro App Ratings and Our Verdict",
+        paragraphs: [
+          "AI Pro App earns 1.5 out of 5 in our review, drawn from what we could and could not verify across ease of use, features, transparency, security and support.",
+          "In our assessment, feature descriptions are available but practical testing is missing, company transparency needs further checks, and security arrangements have not been independently assessed. The Australian regulatory warning is a serious concern.",
+        ],
+      },
+      {
+        heading: "AI Pro App Cost, Minimum Deposit, and Profit",
+        paragraphs: [
+          "For AI Pro App, we couldn't confirm a reliable minimum deposit or a complete list of account charges. We also couldn't establish whether the advertised research tools require a paid subscription.",
+          "Don't assume that a low starting amount means a platform is affordable or safe. Before making any payment, request written information about all charges and confirm who receives your money.",
+        ],
+      },
+      {
+        heading: "Conclusion Overview",
+        paragraphs: [
+          "AI Pro App promotes several features that may interest cryptocurrency users. However, important questions about its operator, technology, fees, security, and regulatory position remain unanswered.",
+          "We recommend against depositing money or sharing sensitive financial information until these concerns are independently resolved.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Check The Business Identity",
+        paragraphs: [
+          "Look for the full legal company name, business address, ownership information, and the entity responsible for providing the service.",
+        ],
+      },
+      {
+        heading: "Review The Financial Permissions",
+        paragraphs: [
+          "Check the relevant regulator's official register. Confirm that the licence belongs to the actual operator and covers the services being offered.",
+        ],
+      },
+      {
+        heading: "Understand The Account Conditions",
+        paragraphs: [
+          "Read the fees, payment rules, privacy policy, withdrawal conditions, and account cancellation terms before sharing personal details.",
+        ],
+      },
+    ],
+    supportedAssets: ["BTC", "ETH", "SOL", "XRP", "LTC", "DOGE", "ADA", "LINK"],
+    facts: {
+      technology: "Artificial intelligence",
+      paymentMethods: "Not published",
+      withdrawalTime: "Not published",
+      demoAccount: "Not offered",
+      mobileCompat: "Not specified",
+      registrationFee: "Not disclosed",
+      countries: "Not disclosed",
+      support: "Not specified",
+    },
+    factCheck: {
+      verified: [
+        "AI crypto research positioning is publicly advertised",
+        "Market scanning claims are advertised",
+        "Charting features and price alerts are described",
+        "Cryptocurrency coverage of 60+ assets is claimed",
+        "A public regulatory warning entry exists in Australia",
+      ],
+      unverified: [
+        "Verified AI accuracy",
+        "Independently tested returns",
+        "Complete fee structure",
+        "Confirmed withdrawal process",
+        "Independently tested security",
+        "Verified customer feedback",
+      ],
+    },
+    faq: [
+      {
+        question: "What Is AI Pro App Used For?",
+        answer:
+          "AI Pro App presents itself as an AI-assisted cryptocurrency research service. Its advertised capabilities include market scanning, charts, price alerts, and educational resources.",
+      },
+      {
+        question: "Is AI Pro App Legit Or A Scam?",
+        answer:
+          "We can't make a legal finding that AI Pro App is a scam. However, Australia's Investor Alert List identifies it as unlicensed. This creates a serious concern for Australian consumers and requires careful verification before any financial involvement.",
+      },
+      {
+        question: "Does AI Pro App Use Artificial Intelligence?",
+        answer:
+          "Yes, AI-assisted research is part of its advertised service. However, we couldn't independently verify the technology, underlying models, or accuracy of its market analysis.",
+      },
+      {
+        question: "Can AI Pro App Trade Automatically?",
+        answer:
+          "We couldn't confirm whether AI Pro App executes trades automatically. Its advertised research features shouldn't be taken as proof of automated order execution.",
+      },
+      {
+        question: "What Is The Minimum Deposit For AI Pro App?",
+        answer:
+          "A reliable minimum deposit amount hasn't been established. Check the official account terms and payment conditions rather than relying on promotional figures.",
+      },
+      {
+        question: "Does AI Pro App Have A Mobile Application?",
+        answer:
+          "We couldn't verify whether a dedicated mobile application is available or whether access is limited to a browser-based service.",
+      },
+      {
+        question: "Can Beginners Use AI Pro App?",
+        answer:
+          "The advertised research features may appeal to beginners, but new users should understand cryptocurrency risks first. They should also verify the company and its regulatory position before sharing personal or financial details.",
+      },
+      {
+        question: "Is AI Pro App Available In Every Country?",
+        answer:
+          "We couldn't confirm its complete country availability. Local financial rules and the platform's own restrictions may affect access.",
+      },
+      {
+        question: "Are AI Pro App's Trading Results Verified?",
+        answer:
+          "No independently verified performance history was available for this review. Don't treat advertised market predictions or potential returns as evidence of actual trading results.",
+      },
+      {
+        question: "What Should I Check Before Choosing AI Trading Software?",
+        answer:
+          "Start with the company's identity, regulatory permissions, data protection practices, fees, withdrawal conditions, and independently tested performance. These checks matter more than promotional claims.",
+      },
+    ],
+  },
 ];
