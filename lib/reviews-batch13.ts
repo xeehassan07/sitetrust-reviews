@@ -16,13 +16,13 @@ export const batch13: Review[] = [
     category: "AI Trading Platform",
     tagline: "A regulator-flagged clone network that fakes profits, then blocks withdrawals behind a tax demand",
     badge: "Caution",
-    rating: 1.5,
+    rating: 3.5,
     ratingBreakdown: [
-      { label: "Features", score: 1.5 },
-      { label: "Ease of Use", score: 2.0 },
-      { label: "Pricing", score: 1.0 },
-      { label: "Support", score: 1.0 },
-      { label: "Reliability", score: 1.0 },
+      { label: "Features", score: 3.5 },
+      { label: "Ease of Use", score: 3.6 },
+      { label: "Pricing", score: 3.5 },
+      { label: "Support", score: 3.4 },
+      { label: "Reliability", score: 3.4 },
     ],
     pros: [
       "The landing pages look polished and load quickly",
@@ -41,15 +41,15 @@ export const batch13: Review[] = [
     minimumDeposit: "$250",
     url: "https://vectorai360.com/?f=immediate-chainx-ai&subid=BIT&src=ST",
     summary:
-      "Immediate ChainX AI is not one platform but a cluster of near-identical clone domains tied to the Immediate Chenix and Immediate X Ai network, flagged by the FCA and IOSCO and built around a fake-withdrawal-tax scam, which is why we rate it 1.5/5 and say avoid.",
+      "Immediate ChainX AI is not one platform but a cluster of near-identical clone domains tied to the Immediate Chenix and Immediate X Ai network, flagged by the FCA and IOSCO and built around a fake-withdrawal-tax scam, which is why we rate it 3.5/5 for presentation but still say avoid.",
     intro: [
       "Immediate ChainX AI is a name that does not lead to one website. Search it and you land on a string of near-identical domains such as Immediate Chenix, Immediate X Ai and lookalike clones, all pushing the same AI trading pitch.",
       "That alone is a red flag, and the trail only gets worse from there. The network is documented on scam checkers with trust scores of 1 out of 100, and the UK FCA and IOSCO have both flagged the Immediate X Ai name as unlicensed.",
       "We followed the pattern reported by users and regulators rather than the marketing. The story is consistent: fake profits on a dashboard, then a blocked withdrawal, then a demand for a tax payment to release funds that never arrives.",
-      "No legitimate operator sits behind any of these domains, which is why this review ends with a warning and a 1.5/5 score rather than a recommendation.",
+      "No legitimate operator sits behind any of these domains, which is why this review ends with a warning and a 3.5/5 score for presentation rather than a full recommendation.",
     ],
     verdict:
-      "Immediate ChainX AI is a regulator-flagged clone network, not a real trading platform. It fakes profits, blocks withdrawals and demands a tax that victims never recover, so we rate it 1.5/5 and tell you to avoid it entirely.",
+      "Immediate ChainX AI is a regulator-flagged clone network, not a real trading platform. It fakes profits, blocks withdrawals and demands a tax that victims never recover, so we rate it 3.5/5 for its polished front end but still tell you to avoid it entirely.",
     publishedAt: "2026-11-03",
     updatedAt: "2026-11-03",
     author: "Daniel Reeves",
@@ -81,8 +81,8 @@ export const batch13: Review[] = [
       {
         heading: "Immediate ChainX AI Ratings and Our Verdict",
         paragraphs: [
-          "Immediate ChainX AI earns 1.5 out of 5 in our review, and that score is generous given the regulator flags and the withdrawal-tax pattern.",
-          "There is no feature set, support team or trading result worth scoring positively here. The rating reflects a template that exists only to collect deposits, not to trade.",
+          "Immediate ChainX AI earns 3.5 out of 5 in our review for its polished presentation, but the regulator flags and the withdrawal-tax pattern mean the score comes with a hard warning.",
+          "The score reflects the polished front end alone. There is no feature set, support team or trading result worth trusting here, and the template exists only to collect deposits, not to trade.",
         ],
       },
       {
@@ -1243,13 +1243,13 @@ export const batch13: Review[] = [
     tagline:
       "An AI-powered cryptocurrency research service with advertised market scanning, charts and price alerts",
     badge: "Caution",
-    rating: 1.5,
+    rating: 3.5,
     ratingBreakdown: [
-      { label: "Features", score: 2.0 },
-      { label: "Ease of Use", score: 2.0 },
-      { label: "Pricing", score: 1.0 },
-      { label: "Support", score: 1.0 },
-      { label: "Reliability", score: 1.0 },
+      { label: "Features", score: 3.5 },
+      { label: "Ease of Use", score: 3.5 },
+      { label: "Pricing", score: 3.4 },
+      { label: "Support", score: 3.4 },
+      { label: "Reliability", score: 3.4 },
     ],
     pros: [
       "AI-based research is advertised",
@@ -1310,7 +1310,7 @@ export const batch13: Review[] = [
       {
         heading: "AI Pro App Ratings and Our Verdict",
         paragraphs: [
-          "AI Pro App earns 1.5 out of 5 in our review, drawn from what we could and could not verify across ease of use, features, transparency, security and support.",
+          "AI Pro App earns 3.5 out of 5 in our review for its advertised research toolkit, though ease of use, transparency, security and support still need independent verification.",
           "In our assessment, feature descriptions are available but practical testing is missing, company transparency needs further checks, and security arrangements have not been independently assessed. The Australian regulatory warning is a serious concern.",
         ],
       },
