@@ -20,6 +20,8 @@ export const site = {
   // Google Tag Manager container ID (loads GA4 via GTM).
   analytics: {
     google: "GTM-N2RRKXRC",
+    // Direct GA4 property: fires "generate_lead" on every form submit.
+    ga4: "G-JESBBBR2LX",
     // Microsoft Clarity project ID (session recording + heatmaps).
     clarity: "zqqjknr5bn",
   },

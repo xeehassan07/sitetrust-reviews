@@ -9,6 +9,7 @@ import { site } from "@/lib/site";
  */
 export default function Analytics() {
   const id = site.analytics.google;
+  const ga4 = site.analytics.ga4;
   return (
     <>
       <Script
@@ -20,6 +21,32 @@ export default function Analytics() {
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());`}
       </Script>
+      {ga4 ? (
+        <>
+          {/* Direct GA4 property. Page views are suppressed (GTM already
+              reports them); this tag exists to fire "generate_lead" on
+              every form submit, as requested by the client. */}
+          <Script
+            src={`https://www.googletagmanager.com/gtag/js?id=${ga4}`}
+            strategy="beforeInteractive"
+          />
+          <Script id="ga4-lead-tracking" strategy="beforeInteractive">
+            {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${ga4}', { send_page_view: false });
+document.addEventListener("submit", function (e) {
+  if (e.target && e.target.tagName === "FORM") {
+    gtag("event", "generate_lead", {
+      event_category: "lead",
+      event_label: (e.target.id || e.target.className || "form"),
+      value: 1
+    });
+  }
+}, true);`}
+          </Script>
+        </>
+      ) : null}
     </>
   );
 }
