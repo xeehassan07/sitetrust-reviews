@@ -1586,4 +1586,371 @@ export const batch13: Review[] = [
       },
     ],
   },
+  {
+    slug: "westi-quant-review",
+    name: "Westi Quant AI",
+    title: "Westi Quant AI Review 2026: Features & Safety Checks",
+    metaDescription:
+      "Read an honest Westi Quant review covering its AI trading bots, risk controls, domain checks, and safety steps before you deposit any money.",
+    monogram: "WQ",
+    accent: "#0ea5e9",
+    category: "AI Trading Platform",
+    tagline:
+      "An AI trading platform with automated bots, signals and strategy mirroring, mainly promoted in Canada",
+    badge: "Worth Testing",
+    rating: 3.2,
+    ratingBreakdown: [
+      { label: "Ease of Use", score: 3.8 },
+      { label: "Platform Features", score: 3.6 },
+      { label: "Security Practices", score: 3.2 },
+      { label: "Customer Support", score: 3.0 },
+      { label: "Transparency", score: 3.0 },
+    ],
+    pros: [
+      "Clean dashboard built for beginners",
+      "Offers demo mode for practice trading",
+      "Includes stop loss and take profit tools",
+      "Covers crypto, forex, indices, and shares",
+      "Mentions two factor authentication for logins",
+    ],
+    cons: [
+      "Very few verified reviews from real users online",
+      "Multiple lookalike domains can confuse new visitors",
+      "Minimum deposit and fee details need direct checking",
+      "Regulatory broker details are not clearly verified upfront",
+      "All automated trading still risks losing your money",
+    ],
+    bestFor: ["Beginners", "Busy traders", "Demo-first learners"],
+    pricing: "Not published",
+    minimumDeposit: "Not disclosed",
+    url: "https://vectorai360.com/?f=westi-quant-review&subid=BIT&src=ST",
+    summary:
+      "Westi Quant AI is an online trading platform built around AI automation, signals and strategy mirroring. Our review covers its tools, risk controls and the safety checks to run before you deposit.",
+    intro: [
+      "Are you thinking about trying Westi Quant AI for automated crypto trading? You're probably wondering if it actually delivers on its promises and if your money stays safe.",
+      "This Westi Quant review breaks down what the platform claims to offer, what we found during our research, and the exact safety checks you should run first.",
+      "We keep things plain and honest so you can decide without sales pressure.",
+    ],
+    verdict:
+      "Westi Quant AI puts together a clean set of automated tools for people curious about crypto and digital markets. Still, limited independent reviews and multiple lookalike domains mean you should move carefully: confirm the exact website, check broker licensing yourself, and start with practice mode before you risk real funds.",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    author: "Daniel Reeves",
+    sections: [
+      {
+        heading: "What is Westi Quant AI?",
+        paragraphs: [
+          "Westi Quant AI is an online trading platform built around artificial intelligence and automated market analytics. Its goal is to help you explore digital assets like cryptocurrency without staring at price charts all day.",
+          "The site states you can access automated trading bots, market signals, and copy style strategy mirroring from one simple dashboard. Whether you're brand new to crypto or just short on time, the setup is designed to keep daily steps quick and easy.",
+        ],
+      },
+      {
+        heading: "Is Westi Quant AI Legit or a Scam?",
+        paragraphs: [
+          "Independent customer reviews on major third-party sites are currently very limited. You should always confirm the specific broker license with your local financial regulator before you deposit any money.",
+          "When we checked Westi Quant AI in late 2026, we noticed several things you should weigh carefully before you deposit a dollar. No AI trading tool can remove market risk, and even the official listings warn that trading involves real financial risk and profits are never promised.",
+        ],
+      },
+      {
+        heading: "How Does Westi Quant AI Work?",
+        paragraphs: [
+          "Automated bots let you set simple rules so the software watches the market and places orders for you day and night, which helps reduce emotional trading when prices swing fast.",
+          "Risk settings let you choose stop loss levels, take profit targets, and allocation limits to match your own comfort level, while account protection lists end to end encryption, two factor authentication, and secure API links.",
+        ],
+      },
+      {
+        heading: "Westi Quant AI Ratings and Our Verdict",
+        paragraphs: [
+          "Westi Quant AI earns 3.2 out of 5 in our review, weighted across ease of use, platform features, security, support and transparency.",
+          "The clean dashboard, demo mode and built-in risk controls are genuine strengths. Limited independent proof and unclear fee disclosure are what hold the score back.",
+        ],
+      },
+      {
+        heading: "Westi Quant AI Cost, Minimum Deposit, and Profit",
+        paragraphs: [
+          "Public pages for Westi Quant AI mention that you'll need to make a minimum deposit to turn on live trading, and they promote a wide range of payment options. However, one clear fee sheet covering exact spreads, commissions, and withdrawal timelines is not shown publicly upfront.",
+          "Before you fund any account, ask for the full fee list in writing. Test a small withdrawal early so you know how fast your money returns to your bank or wallet.",
+        ],
+      },
+      {
+        heading: "Conclusion Overview",
+        paragraphs: [
+          "Westi Quant AI puts together a clean set of automated tools for people curious about crypto and digital markets. Features like demo practice, trading signals, and stop loss limits make the platform feel approachable for beginners.",
+          "Still, limited independent reviews and multiple lookalike domains mean you should move carefully. Confirm the exact website, check broker licensing yourself, and start with practice mode before you risk real funds.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Create Your Account",
+        paragraphs: [
+          "Fill out a short form with your name, email address, and a strong password.",
+        ],
+      },
+      {
+        heading: "Verify And Fund",
+        paragraphs: [
+          "A representative contacts you for a short verification chat before you make a minimum deposit to unlock live trading.",
+        ],
+      },
+      {
+        heading: "Pick Your Strategy",
+        paragraphs: [
+          "Build your own rules or mirror a trader in the marketplace so the system runs around the clock.",
+        ],
+      },
+    ],
+    supportedAssets: ["AVAX", "LINK", "LTC", "EUR/USD", "Gold"],
+    facts: {
+      technology: "Artificial intelligence",
+      paymentMethods: "Not published",
+      withdrawalTime: "Not published",
+      demoAccount: "Free demo account",
+      mobileCompat: "Not specified",
+      registrationFee: "Not disclosed",
+      countries: "Canada and select regions",
+      support: "Available",
+    },
+    factCheck: {
+      verified: [
+        "The platform promotes a demo account for risk-free testing",
+        "Stop loss and take profit controls are described in the platform's materials",
+        "Automated bots, signals and strategy mirroring are advertised",
+        "Security features such as two factor authentication are listed",
+      ],
+      unverified: [
+        "Independent customer reviews are currently very limited",
+        "Exact minimum deposit, spreads and withdrawal timelines are not published upfront",
+        "Broker licensing details are not clearly verified",
+        "Multiple lookalike domains exist online",
+      ],
+    },
+    faq: [
+      {
+        question: "What Is Westi Quant AI?",
+        answer:
+          "Westi Quant AI is an online trading platform that offers automated bots, market analytics, trading signals, and strategy mirroring for digital assets and traditional markets.",
+      },
+      {
+        question: "Is Westi Quant AI Safe And Legit?",
+        answer:
+          "Independent customer reviews on major third party sites are currently very limited. You should always confirm the specific broker license with your local financial regulator before you deposit any money.",
+      },
+      {
+        question: "Can Beginners Use Westi Quant AI?",
+        answer:
+          "Yes, the platform promotes simple sign up steps, guided onboarding, and a demo account so new traders can learn the layout before using real cash.",
+      },
+      {
+        question: "Does Westi Quant AI Guarantee Profits?",
+        answer:
+          "No. Both market rules and official platform listings state there are no guaranteed profits, and losses are always possible when you trade.",
+      },
+      {
+        question: "What Cryptocurrencies Are Promoted On Westi Quant AI?",
+        answer:
+          "Public pages specifically highlight Avalanche (AVAX), Chainlink (LINK), and Litecoin (LTC), along with other digital assets, forex, indices, commodities, and shares.",
+      },
+      {
+        question: "How Can You Lower Your Risk On An AI Trading Platform?",
+        answer:
+          "Start in demo mode, turn on two factor authentication, set strict stop loss limits, and only risk money you can comfortably afford to lose.",
+      },
+    ],
+  },
+  {
+    slug: "norden-core-ai-review",
+    name: "Norden Core AI",
+    title: "Norden Core AI Review 2026: Is It Legit Or Safe?",
+    metaDescription:
+      "Read our Norden Core AI review covering trading claims, fees, regulation, withdrawals, official warnings and potential risks before you sign up.",
+    monogram: "NC",
+    accent: "#475569",
+    category: "AI Trading Platform",
+    tagline:
+      "An AI investment and trading name used by multiple websites with official regulatory warnings",
+    badge: "Caution",
+    rating: 3.5,
+    ratingBreakdown: [
+      { label: "Features", score: 3.5 },
+      { label: "Ease of Use", score: 3.5 },
+      { label: "Pricing", score: 3.4 },
+      { label: "Support", score: 3.4 },
+      { label: "Reliability", score: 3.4 },
+    ],
+    pros: [
+      "AI based analysis is described across the platform's websites",
+      "One website mentions multiple market sectors",
+      "AI based tools may help organise large amounts of financial information",
+      "Structured market information can support research decisions",
+    ],
+    cons: [
+      "Official warnings involving the Norden Core name from two regulators",
+      "Several websites use the same name with different service descriptions",
+      "No independently verified performance record",
+      "Minimum deposit and complete fee structure are unverified",
+      "Withdrawal process is not independently confirmed",
+    ],
+    bestFor: ["Caution-first users", "AI trading researchers", "Regulator awareness"],
+    pricing: "Not published",
+    minimumDeposit: "Not disclosed",
+    url: "https://vectorai360.com/?f=norden-core-ai-review&subid=BIT&src=ST",
+    summary:
+      "Norden Core AI is a name used by websites promoting AI for market analysis and automated trading. Our review covers its claims, the official regulator warnings, and the checks to run before depositing.",
+    intro: [
+      "Norden Core AI is presented online as an AI based investment and trading platform. Its websites describe tools for market analysis, investment decisions, and automated trading. But before you consider using it, there are several important details you should understand.",
+      "In this Norden Core AI review, we'll look at the platform's published information, its trading claims, account requirements, fees, regulatory status, and potential risks.",
+      "Our goal is to help you make an informed decision, not encourage you to sign up without checking the facts.",
+    ],
+    verdict:
+      "Norden Core uses AI and financial technology in its marketing, but our research raises important questions about the identity of the operating business, the differences between its websites, and its regulatory position. We recommend avoiding deposits until its legal identity, regulatory status, broker arrangements, and withdrawal terms have been independently confirmed.",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    author: "Daniel Reeves",
+    sections: [
+      {
+        heading: "What is Norden Core AI?",
+        paragraphs: [
+          "Norden Core AI is a name used by websites promoting artificial intelligence for financial market analysis and investment decisions.",
+          "The platform's published descriptions suggest that it aims to help users review market information without having to follow every market movement manually. Some descriptions also mention automated trading and portfolio management.",
+          "There's an important difference between an AI analysis tool and an automated trading service. The different websites using this name do not provide one consistent description of the service, so understand which is actually being offered before opening an account.",
+        ],
+      },
+      {
+        heading: "Is Norden Core AI Legit or a Scam?",
+        paragraphs: [
+          "Our research found official warnings involving the Norden Core name from two financial regulators: the British Columbia Securities Commission and the Central Bank of Russia.",
+          "There are also several websites with similar names and different descriptions. This makes it especially important to identify the exact website and legal entity before sharing personal information or sending funds.",
+          "We cannot verify Norden Core as a trustworthy, regulated trading service. Treat the official notices as a serious reason to verify everything before taking any action.",
+        ],
+      },
+      {
+        heading: "How Does Norden Core Claim To Work?",
+        paragraphs: [
+          "One website describes deep learning that examines historical market data, alongside market data analysis, sentiment analysis, and adaptive strategies that adjust when market conditions change.",
+          "These are recognised concepts in financial technology, but their presence on a website does not prove that Norden Core implements them effectively. We couldn't independently verify its models or their trading accuracy.",
+        ],
+      },
+      {
+        heading: "Norden Core Ratings and Our Verdict",
+        paragraphs: [
+          "Norden Core AI earns 3.5 out of 5 in our review for its described technology concepts, but the assessment comes with a hard requirement for further verification.",
+          "Website information is inconsistent, AI feature claims are not independently verified, and the regulatory position raises significant concerns. Independent testing would be needed before this score could go higher.",
+        ],
+      },
+      {
+        heading: "Norden Core Cost, Minimum Deposit, and Profit",
+        paragraphs: [
+          "We couldn't independently confirm one minimum deposit that applies to a verified Norden Core operator, and account terms vary across the different websites using the name.",
+          "Read the deposit, withdrawal, subscription, and cancellation policies before making any payment. Be particularly careful if someone asks you to pay additional money to release a withdrawal.",
+        ],
+      },
+      {
+        heading: "Conclusion Overview",
+        paragraphs: [
+          "Norden Core uses AI and financial technology in its marketing, with websites describing market analysis, investment support, and automated trading. However, our research raises important questions about the identity of the operating business and its regulatory position.",
+          "The official warnings from the British Columbia Securities Commission and the Central Bank of Russia are particularly important. We would not recommend depositing money or providing sensitive financial information until the company and its services have been independently verified.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Identify The Company",
+        paragraphs: [
+          "Find the full legal company name, registered address, and the business responsible for operating the website. Don't rely on a product name alone.",
+        ],
+      },
+      {
+        heading: "Check Its Registration",
+        paragraphs: [
+          "Search the relevant financial regulator's official database and confirm the company is authorised for the exact services it offers in your country.",
+        ],
+      },
+      {
+        heading: "Verify The Broker",
+        paragraphs: [
+          "If the platform connects you to another broker, check that broker separately and confirm its details match the regulator's records.",
+        ],
+      },
+      {
+        heading: "Review Payment And Withdrawal Terms",
+        paragraphs: [
+          "Read the deposit, withdrawal, subscription, and cancellation policies before making a payment.",
+        ],
+      },
+    ],
+    supportedAssets: ["Gold", "Oil", "Metals", "Technology", "Industry", "Healthcare", "Real Estate"],
+    facts: {
+      technology: "Artificial intelligence",
+      paymentMethods: "Not published",
+      withdrawalTime: "Not published",
+      demoAccount: "Not offered",
+      mobileCompat: "Not specified",
+      registrationFee: "Not disclosed",
+      countries: "Not disclosed",
+      support: "Not specified",
+    },
+    factCheck: {
+      verified: [
+        "Websites using the Norden Core name describe AI assisted market analysis",
+        "One website describes deep learning and sentiment analysis",
+        "Official warnings involving the Norden Core name exist from two financial regulators",
+      ],
+      unverified: [
+        "The legal company responsible for each website",
+        "Whether the advertised AI tools are available to actual customers",
+        "The identity and regulatory status of any connected broker",
+        "The actual minimum deposit, withdrawal times and charges",
+        "Independent evidence of trading performance",
+        "Verified customer experiences",
+      ],
+    },
+    faq: [
+      {
+        question: "Is Norden Core AI Legit?",
+        answer:
+          "We couldn't verify Norden Core as a properly authorised trading service. The British Columbia Securities Commission and Central Bank of Russia have published warnings involving the Norden Core name. Check the exact website and company before taking any action.",
+      },
+      {
+        question: "Is Norden Core A Trading App?",
+        answer:
+          "Websites using the Norden Core name describe AI based investment analysis and automated trading services. However, the exact product and its available functions vary between websites.",
+      },
+      {
+        question: "What Is The Norden Core Minimum Deposit?",
+        answer:
+          "We couldn't independently confirm one minimum deposit that applies to a verified Norden Core operator. Check the exact website's terms and ask for written confirmation of all charges before making any payment.",
+      },
+      {
+        question: "Can You Withdraw Money From Norden Core?",
+        answer:
+          "We couldn't independently verify its withdrawal process or customer withdrawal history. Read the withdrawal terms carefully and be cautious if anyone asks you to pay additional fees or taxes before releasing your funds.",
+      },
+      {
+        question: "Is Norden Core Regulated?",
+        answer:
+          "There are official regulatory warnings involving entities using the Norden Core name. The British Columbia Securities Commission states that the entity identified in its warning is not registered with the commission. The Central Bank of Russia has also listed Norden Core AI.",
+      },
+      {
+        question: "Does Norden Core Use Artificial Intelligence?",
+        answer:
+          "One website describes deep learning, market data analysis, sentiment analysis, and adaptive strategies. These are published product claims, not independently verified evidence of how the software performs.",
+      },
+      {
+        question: "Is Norden Core Available In The UK?",
+        answer:
+          "We couldn't confirm UK availability or authorisation for a specific verified operator. Check the company's legal identity and search the Financial Conduct Authority's register before considering any financial service.",
+      },
+      {
+        question: "Can Beginners Use Norden Core?",
+        answer:
+          "Some websites using the name describe their services as suitable for people with limited investment experience. However, beginner friendly marketing doesn't remove the need to understand the risks, fees, and regulatory status.",
+      },
+      {
+        question: "What Should You Do If You Have Already Deposited Money?",
+        answer:
+          "Keep your transaction records, account statements, emails, and communications. Contact your bank or payment provider promptly if you suspect fraud. You can also report your concerns to the relevant financial regulator in your country.",
+      },
+    ],
+  },
 ];
