@@ -1953,4 +1953,312 @@ export const batch13: Review[] = [
       },
     ],
   },
+  {
+    slug: "fundsmart-ai-review",
+    name: "Fundsmart AI",
+    title: "Fundsmart AI Review 2026: Security Alerts & Risks",
+    metaDescription:
+      "Read our Fundsmart AI review covering phishing alerts, suspicious domains, security risks, business funding claims, and checks to make before signing up.",
+    monogram: "FA",
+    accent: "#9333ea",
+    category: "AI Trading Platform",
+    tagline:
+      "One name, two very different services: a UK funding matcher and AI trading domains flagged for phishing",
+    badge: "Caution",
+    rating: 3.5,
+    ratingBreakdown: [
+      { label: "Features", score: 3.5 },
+      { label: "Ease of Use", score: 3.5 },
+      { label: "Pricing", score: 3.4 },
+      { label: "Support", score: 3.4 },
+      { label: "Reliability", score: 3.4 },
+    ],
+    pros: [
+      "Structured comparison tools can save time when you already know the verified provider",
+      "Early scanner checks help you spot risky links before any loss happens",
+    ],
+    cons: [
+      "Name confusion can send you to a phishing copycat instead of a real company",
+      "Unverified trading venues carry severe loss and withdrawal risks",
+      "Shared data across weak sites can trigger spam, cold calls, or account theft",
+    ],
+    bestFor: ["Caution-first users", "UK business owners", "Security-conscious traders"],
+    pricing: "Not published",
+    minimumDeposit: "Not disclosed",
+    url: "https://vectorai360.com/?f=fundsmart-ai-review&subid=BIT&src=ST",
+    summary:
+      "Fundsmart AI is a name shared by a UK business funding matcher and AI trading domains flagged by security scanners. Our review splits the brand claims and lists the checks to run first.",
+    intro: [
+      "If you searched for a Fundsmart AI review, you are likely trying to separate real financial tools from risky copycats. One name can point to very different websites online, so checking the exact domain matters before you share data or money.",
+      "Public records show a sharp split around this brand. On one side, there is a UK business funding matching service, while security scanners have flagged unrelated trading domains using similar AI branding for phishing and very low trust scores.",
+      "This review walks through both sides of the name and the exact checks to run before signing up anywhere.",
+    ],
+    verdict:
+      "This Fundsmart AI review calls for strict caution, especially around AI trading domains with phishing or low trust alerts. Separate real business finance tools from unverified trading offers before you share a single detail.",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    author: "Daniel Reeves",
+    sections: [
+      {
+        heading: "What is Fundsmart AI?",
+        paragraphs: [
+          "People run into Fundsmart AI in two very different contexts. One is a business funding platform aimed at UK companies looking for lender matches, soft credit checks, and finance options.",
+          "The other is AI trading pitch pages and lookalike domains that promise automated market gains. Never assume a familiar name means the same company, owner, or safety standard.",
+        ],
+      },
+      {
+        heading: "Is Fundsmart AI Legit or a Scam?",
+        paragraphs: [
+          "Security scanners reviewing Fundsmart AI trading domains have raised phishing warnings, blacklist alerts, and scores near the bottom of the scale. Young registration dates and shared-server neighbors often appear alongside those alerts.",
+          "When a trading page asks for passwords, one-time codes, or fast deposits, treat it as a major threat. Close the tab and check official sources directly.",
+        ],
+      },
+      {
+        heading: "How Does Fundsmart AI Work?",
+        paragraphs: [
+          "Scam and high-risk funnels often borrow popular AI words to sound modern and effortless. They rely on urgency, ads, or fake dashboards to push quick sign-ups.",
+          "Even real algorithms cannot remove market risk, slippage, or sudden price gaps. If a site hides custody and legal terms, walk away.",
+        ],
+      },
+      {
+        heading: "Fundsmart AI Ratings and Our Verdict",
+        paragraphs: [
+          "Fundsmart AI earns 3.5 out of 5 in our review for the legitimate business funding side of the name, but the score comes with a hard warning.",
+          "Phishing and reputation alerts on lookalike AI trading domains mean the exact domain you visit changes the risk completely. Verify the exact address first.",
+        ],
+      },
+      {
+        heading: "Fundsmart AI Cost, Minimum Deposit, and Profit",
+        paragraphs: [
+          "Funding platforms and trading sites have very different cost traps. A business match tool may advertise no broker fee while lender terms, rates, and documents still apply.",
+          "On trading venues, spreads, financing fees, and cashout rules can wipe out a balance fast. Always read written agreements before you commit.",
+        ],
+      },
+      {
+        heading: "Conclusion Overview",
+        paragraphs: [
+          "This Fundsmart AI review calls for strict caution, especially around AI trading domains with phishing or low trust alerts. Separate real business finance tools from unverified trading offers before you share a single detail.",
+          "Stick to verified entities, clear terms, and strong account habits. Your privacy and capital deserve that bar.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Check The Exact URL",
+        paragraphs: [
+          "Watch for extra hyphens, odd extensions, or misspelled brand names.",
+        ],
+      },
+      {
+        heading: "Verify Oversight",
+        paragraphs: [
+          "Confirm authorization on an official regulator or business registry.",
+        ],
+      },
+      {
+        heading: "Keep Data Locked",
+        paragraphs: [
+          "Never reuse passwords or share card numbers on unverified forms.",
+        ],
+      },
+    ],
+    supportedAssets: ["Crypto", "Forex", "Commodities", "Business Loans"],
+    facts: {
+      technology: "Artificial intelligence",
+      paymentMethods: "Not published",
+      withdrawalTime: "Not published",
+      demoAccount: "Not offered",
+      mobileCompat: "Not specified",
+      registrationFee: "Not disclosed",
+      countries: "UK and select regions",
+      support: "Not specified",
+    },
+    factCheck: {
+      verified: [
+        "Legitimate business finance portals state eligibility rules, soft credit checks, and partner lender types",
+        "Basic TLS certificates can exist on risky sites, so a padlock icon alone does not prove safety",
+      ],
+      unverified: [
+        "Phishing and reputation alerts on lookalike AI trading domains",
+        "Vague ownership details paired with bold market return claims",
+        "Pressure to upload identity documents or fund accounts immediately",
+      ],
+    },
+    faq: [
+      {
+        question: "Is Fundsmart AI Safe To Use?",
+        answer:
+          "Do not assume safety without checking the exact domain, because security scanners have flagged lookalike AI trading sites while legitimate finance brands operate under separate rules.",
+      },
+      {
+        question: "Why Do Scanners Warn About Some Fundsmart Domains?",
+        answer:
+          "Automated checks flag traits like phishing indicators, very low trust scores, young domains, and risky server neighbors.",
+      },
+      {
+        question: "Does An AI Finance Tool Guarantee Approval Or Profits?",
+        answer:
+          "No. Lending decisions depend on underwriting rules, and trading carries real risk of loss.",
+      },
+      {
+        question: "What Should I Do If I Entered My Info On A Flagged Page?",
+        answer:
+          "Change passwords right away, alert your bank or card issuer, and monitor your accounts for fraud.",
+      },
+    ],
+  },
+  {
+    slug: "aurora-finspire-review",
+    name: "Aurora Finspire",
+    title: "Aurora Finspire Review 2026: Risks, Warnings & Safety",
+    metaDescription:
+      "Read our Aurora Finspire review covering domain warnings, trust signals, trading risks, fees, and checks to make before sharing details or depositing funds.",
+    monogram: "AF",
+    accent: "#db2777",
+    category: "AI Trading Platform",
+    tagline:
+      "Very young domains with low trust scores and high-risk finance claims, requiring full verification",
+    badge: "Caution",
+    rating: 3.5,
+    ratingBreakdown: [
+      { label: "Features", score: 3.5 },
+      { label: "Ease of Use", score: 3.5 },
+      { label: "Pricing", score: 3.4 },
+      { label: "Support", score: 3.4 },
+      { label: "Reliability", score: 3.4 },
+    ],
+    pros: [
+      "Early research helps you spot suspicious domains before losing savings",
+      "Card or wallet protections can sometimes assist if a merchant fails to deliver",
+    ],
+    cons: [
+      "Weak trust scores and limited history create high counterparty risk",
+      "Leveraged trades and volatile coins can erase balances quickly",
+      "Recovery cold calls after a bad experience often target frustrated users",
+    ],
+    bestFor: ["Caution-first users", "Regulator awareness", "Risk-averse traders"],
+    pricing: "Not published",
+    minimumDeposit: "Not disclosed",
+    url: "https://vectorai360.com/?f=aurora-finspire-review&subid=BIT&src=ST",
+    summary:
+      "Aurora Finspire related domains show very low trust scores, young registration dates and high-risk finance claims. Our review covers the warnings and the checks to run before sharing details.",
+    intro: [
+      "If you typed Aurora Finspire review into a search bar, you are probably trying to figure out whether this platform is safe or just another high-risk pitch. Smart traders check trust signals before sharing personal details or sending a deposit.",
+      "Public security checks point to major caution around Aurora Finspire related domains, including very low trust scores, young site age, and high-risk financial indicators.",
+      "When independent proof is thin and warning flags show up early, protecting your money comes first.",
+    ],
+    verdict:
+      "This Aurora Finspire review points to one clear conclusion: proceed with heavy caution. Low trust checks, young domain signals, and missing independent proof leave too much room for regret.",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    author: "Daniel Reeves",
+    sections: [
+      {
+        heading: "What is Aurora Finspire?",
+        paragraphs: [
+          "Searches for Aurora Finspire usually reflect curiosity about online trading portals, automated alerts, or crypto and currency offers. Scanners tracking related domains flag high-risk financial content and caution users to verify who stands behind the site.",
+          "Similar sounding names across the market also create confusion. Always match exact legal entities, not just a familiar word like Aurora.",
+        ],
+      },
+      {
+        heading: "Is Aurora Finspire Legit or a Scam?",
+        paragraphs: [
+          "Available security checks show very low trust indicators and limited independent verification, with very low trust ratings and fresh domain registration dates raising immediate fraud concerns.",
+          "Thin independent reviews leave you with little recourse if withdrawals stall. Stay on the sidelines until real authorization is proven.",
+        ],
+      },
+      {
+        heading: "How Does Aurora Finspire Work?",
+        paragraphs: [
+          "New trading domains often rely on urgent outreach, social ads, or polished dashboards to build early trust. Once a user deposits, friction can appear during identity checks or cashout requests.",
+          "Keeping your research slow breaks that pressure. If a platform cannot pass basic transparency checks, you do not owe it a trial deposit.",
+        ],
+      },
+      {
+        heading: "Aurora Finspire Ratings and Our Verdict",
+        paragraphs: [
+          "Aurora Finspire earns 3.5 out of 5 in our review for its polished presentation, but the score comes with a hard warning.",
+          "Weak trust scores, young domain signals, and missing independent proof leave too much room for regret. Prioritize licensed venues and transparent pricing instead.",
+        ],
+      },
+      {
+        heading: "Aurora Finspire Cost, Minimum Deposit, and Profit",
+        paragraphs: [
+          "Headline deposit offers rarely tell the full cost story. Spreads, conversion markups, inactivity charges, and withdrawal minimums can all shrink your balance.",
+          "Test any reputable broker's fee schedule in writing first, and never rely on verbal promises from an account rep.",
+        ],
+      },
+      {
+        heading: "Conclusion Overview",
+        paragraphs: [
+          "This Aurora Finspire review points to one clear conclusion: proceed with heavy caution. Low trust checks, young domain signals, and missing independent proof leave too much room for regret.",
+          "Prioritize licensed venues, transparent pricing, and disciplined risk control so your capital stays in your hands.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Check Official Registers",
+        paragraphs: [
+          "Search your country's securities or banking regulator for the exact company name.",
+        ],
+      },
+      {
+        heading: "Audit Payment Rules",
+        paragraphs: [
+          "Confirm refund windows, chargeback eligibility, and wire fees before sending funds.",
+        ],
+      },
+      {
+        heading: "Protect Your Identity",
+        paragraphs: [
+          "Avoid handing over ID scans or card numbers on unverified landing pages.",
+        ],
+      },
+    ],
+    supportedAssets: ["Crypto", "FX", "Commodities"],
+    facts: {
+      technology: "Artificial intelligence",
+      paymentMethods: "Not published",
+      withdrawalTime: "Not published",
+      demoAccount: "Not offered",
+      mobileCompat: "Not specified",
+      registrationFee: "Not disclosed",
+      countries: "Not disclosed",
+      support: "Not specified",
+    },
+    factCheck: {
+      verified: [
+        "Standard web layouts and familiar payment logos can make new sites look polished at first glance",
+        "Some automated scanners note payment rails that may support buyer disputes in certain cases",
+      ],
+      unverified: [
+        "Very low trust ratings and fresh domain registration dates",
+        "Promised high returns in crypto, oil, gold, or FX",
+        "Thin independent reviews",
+      ],
+    },
+    faq: [
+      {
+        question: "Is Aurora Finspire Proven Safe?",
+        answer:
+          "No. Available security checks show very low trust indicators and limited independent verification.",
+      },
+      {
+        question: "Can An AI Trading Site Guarantee Returns?",
+        answer:
+          "No trading system can guarantee profits, especially in volatile crypto or currency markets.",
+      },
+      {
+        question: "What Should I Do If I Already Shared Details?",
+        answer:
+          "Contact your bank or card issuer right away to monitor statements, freeze cards if needed, and watch for phishing.",
+      },
+      {
+        question: "How Do I Spot A Safer Platform?",
+        answer:
+          "Look for verifiable regulatory listings, clear fee schedules, segregated custody, and realistic risk disclosures.",
+      },
+    ],
+  },
 ];
