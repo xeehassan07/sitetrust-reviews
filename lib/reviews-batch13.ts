@@ -2261,4 +2261,341 @@ export const batch13: Review[] = [
       },
     ],
   },
+  {
+    slug: "ivory-kapitmoor-review",
+    name: "Ivory Kapitmoor",
+    title: "Ivory Kapitmoor Review 2026: Risks, Claims & Safety",
+    metaDescription:
+      "Read our Ivory Kapitmoor review covering its AI trading claims, regulatory warning, company details, fees, withdrawals, and key risks.",
+    monogram: "IK",
+    accent: "#1d4ed8",
+    category: "AI Trading Platform",
+    tagline:
+      "An AI trading pitch with a Finansinspektionen investor warning and unresolved company identity",
+    badge: "Caution",
+    rating: 3.5,
+    ratingBreakdown: [
+      { label: "Features", score: 3.5 },
+      { label: "Ease of Use", score: 3.5 },
+      { label: "Pricing", score: 3.4 },
+      { label: "Support", score: 3.4 },
+      { label: "Reliability", score: 3.4 },
+    ],
+    pros: [
+      "The website explains that it may connect visitors with external providers",
+      "Published terms cover eligibility, third party services, privacy, and risk",
+      "Promotional material presents automation as a time saver",
+    ],
+    cons: [
+      "The financial regulator has published a specific investor warning about Ivory Kapitmoor",
+      "The regulator could not establish the named business as a real company",
+      "The relationship between different domains using the name is not independently clear",
+      "AI capabilities and trading performance are not supported by independent test results",
+      "Fees, minimum deposits, and withdrawal conditions have not been independently verified",
+    ],
+    bestFor: ["Caution-first users", "Regulator awareness", "Risk-averse traders"],
+    pricing: "Not published",
+    minimumDeposit: "Not disclosed",
+    url: "https://vectorai360.com/?f=ivory-kapitmoor-review&subid=BIT&src=ST",
+    summary:
+      "Ivory Kapitmoor promotes AI-based trading but carries a Finansinspektionen investor warning and an unestablished company identity. Our review covers the claims, the risks, and the checks to run first.",
+    intro: [
+      "If you have come across Ivory Kapitmoor while looking for an automated trading service, you may want to know who is behind it and what happens after you register. The website promotes AI based market tools, but its public information raises questions that deserve attention before you share your details.",
+      "This Ivory Kapitmoor review looks at the available website information, the service model described in its terms, and a warning published by the financial regulator.",
+      "Do not treat an AI label, a polished website, or a positive testimonial as proof that a trading service is safe. Your first step should be to verify the legal business and the company that would receive or hold your money.",
+    ],
+    verdict:
+      "We cannot verify Ivory Kapitmoor as a trustworthy trading provider. The prudent choice is to avoid depositing money or sending sensitive documents unless the exact company and its regulatory status can be confirmed through official sources.",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    author: "Daniel Reeves",
+    sections: [
+      {
+        heading: "What is Ivory Kapitmoor?",
+        paragraphs: [
+          "Ivory Kapitmoor is presented online through promotional pages that describe an AI assisted trading experience. The website discusses automated market analysis and access to trading services.",
+          "However, the terms published describe a different role from that suggested by some promotional language. They say the website collects enquiries and connects visitors with third party advertisers, and that the operator does not directly provide brokerage, investment, or trading services.",
+          "That distinction matters. If a visitor is referred to another company, the third party may set the account rules, handle deposits, provide the trading software, and control withdrawals. You need to know the name and legal status of that company before taking any next step.",
+        ],
+      },
+      {
+        heading: "Is Ivory Kapitmoor Legit or a Scam?",
+        paragraphs: [
+          "After looking into the matter, the regulator said it could not determine that Ivory Kapitmoor was a real company. It also said the name was not authorised to provide securities business or other financial services in the relevant jurisdiction, and that it was not authorised in the country where it claimed to be based.",
+          "This is a specific regulatory warning, not a general statement that the service simply has limited reviews. Check the exact domain and legal entity you are dealing with.",
+        ],
+      },
+      {
+        heading: "How Does the Ivory Kapitmoor Service Model Work?",
+        paragraphs: [
+          "The public material needs to be read in two parts: promotional pages describe automated trading and AI based market analysis, while the terms describe a referral model where enquiries may be shared with third party advertisers.",
+          "Any trading relationship would be governed by the third party's agreement, not simply by the marketing website's description. This is the model stated in the website terms, not confirmation that a particular broker is properly authorised.",
+        ],
+      },
+      {
+        heading: "Ivory Kapitmoor Rating and Our Verdict",
+        paragraphs: [
+          "Ivory Kapitmoor earns 3.5 out of 5 in our review for its clear website terms, but the score comes with a hard warning.",
+          "The regulatory warning and unresolved identity questions are material concerns. We cannot responsibly describe Ivory Kapitmoor as a verified or trusted trading provider based on the evidence reviewed.",
+        ],
+      },
+      {
+        heading: "Ivory Kapitmoor Cost, Minimum Deposit, and Profit",
+        paragraphs: [
+          "The sources reviewed do not provide a sufficiently verified basis for stating a minimum deposit, typical trading cost, or expected profit for Ivory Kapitmoor.",
+          "The website terms explain that third party advertisers may provide services under their own agreements, so costs and payment conditions may depend on the separate provider a visitor is referred to. No AI trading system can guarantee profit, and you may lose some or all of the money you invest.",
+        ],
+      },
+      {
+        heading: "Conclusion Overview",
+        paragraphs: [
+          "Ivory Kapitmoor's promotional pages describe an AI based trading experience, which makes it important to identify who would actually provide the financial service.",
+          "The most significant finding is the investor warning published by the financial supervisory authority. Based on the available evidence, we cannot verify Ivory Kapitmoor as a trustworthy trading provider.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Check The Exact Website Address",
+        paragraphs: [
+          "Confirm the full domain shown in the browser. A warning about one domain should not be casually applied to another, but a different domain is not proof of safety either.",
+        ],
+      },
+      {
+        heading: "Identify The Legal Company",
+        paragraphs: [
+          "Ask for the registered company name, registration number, physical address, and the name of the firm that would provide the trading service.",
+        ],
+      },
+      {
+        heading: "Check The Financial Regulator",
+        paragraphs: [
+          "Search the regulator's official register yourself and make sure the legal entity and the service it offers are covered by the authorisation.",
+        ],
+      },
+      {
+        heading: "Understand Who Handles Your Money",
+        paragraphs: [
+          "Before any payment, establish which company receives the funds, where they are held, and which legal agreement governs the account.",
+        ],
+      },
+    ],
+    supportedAssets: ["Crypto", "Forex", "Commodities"],
+    facts: {
+      technology: "Artificial intelligence",
+      paymentMethods: "Not published",
+      withdrawalTime: "Not published",
+      demoAccount: "Not offered",
+      mobileCompat: "Not specified",
+      registrationFee: "Not disclosed",
+      countries: "Not disclosed",
+      support: "Not specified",
+    },
+    factCheck: {
+      verified: [
+        "Finansinspektionen published an investor alert dated October 6, 2026",
+        "The regulator said it could not establish Ivory Kapitmoor as a real company",
+        "The regulator said the name was not authorised to provide financial services in the relevant jurisdiction or its claimed country of domicile",
+        "The website terms say the operator does not itself provide financial, investment, or trading services",
+      ],
+      unverified: [
+        "The identity and ownership of the operator behind each Ivory Kapitmoor domain",
+        "Whether any advertised AI trading system is operating as described",
+        "Any independently audited trading results or reliable performance history",
+        "The identity and authorisation of every third party provider a visitor may be referred to",
+        "The safety of deposits, withdrawal reliability, or the handling of customer funds",
+      ],
+    },
+    faq: [
+      {
+        question: "Is Ivory Kapitmoor A Real Company?",
+        answer:
+          "The financial supervisory authority said it could not establish that Ivory Kapitmoor was a real company. The exact legal entity behind each website using the name should be checked independently.",
+      },
+      {
+        question: "Is Ivory Kapitmoor Regulated?",
+        answer:
+          "The financial regulator said Ivory Kapitmoor was not authorised to provide financial services in the relevant jurisdiction and was not authorised by the supervisory authority in the country where it claimed to be based.",
+      },
+      {
+        question: "Does Ivory Kapitmoor Use AI?",
+        answer:
+          "Its promotional pages claim to offer AI based market analysis and automated trading. We did not find independent testing that verifies how the technology works or how it performs.",
+      },
+      {
+        question: "What Is The Minimum Deposit?",
+        answer:
+          "A minimum deposit could not be independently verified from the sources reviewed. Check the written terms of the actual provider before considering any payment.",
+      },
+      {
+        question: "Can You Withdraw Money From Ivory Kapitmoor?",
+        answer:
+          "There is not enough verified information to confirm a withdrawal process. The website terms say third party providers set the terms for services they offer.",
+      },
+      {
+        question: "Is Ivory Kapitmoor Safe For Beginners?",
+        answer:
+          "We cannot establish that it is safe for beginners. The regulatory warning and unclear provider identity are reasons to avoid sharing money or sensitive information until these issues are resolved.",
+      },
+      {
+        question: "Should I Register With Ivory Kapitmoor?",
+        answer:
+          "Do not register or submit sensitive information until you have independently verified the legal company, its authorisation, and how your data will be shared.",
+      },
+    ],
+  },
+  {
+    slug: "trutera-trade-app-review",
+    name: "Trutera Trade App",
+    title: "Trutera Trade App Review 2026: Safety, Features & Warning Signs",
+    metaDescription:
+      "Read our Trutera Trade App review covering trust warnings, phishing flags, fees and the safety checks to run before you sign up or deposit.",
+    monogram: "TT",
+    accent: "#b45309",
+    category: "AI Trading Platform",
+    tagline:
+      "Crypto and trading analytics claims with low trust scores and phishing flags on related domains",
+    badge: "Caution",
+    rating: 3.5,
+    ratingBreakdown: [
+      { label: "Features", score: 3.5 },
+      { label: "Ease of Use", score: 3.5 },
+      { label: "Pricing", score: 3.4 },
+      { label: "Support", score: 3.4 },
+      { label: "Reliability", score: 3.4 },
+    ],
+    pros: [
+      "Focuses on a topic traders care about, such as market tracking and analytics",
+      "May attract users who want simple portfolio views in one place",
+    ],
+    cons: [
+      "ScamAdviser flagged truteratrade.online with a very low trust score and recent registration",
+      "Gridinsoft flagged trutera-trade.sbs for phishing signals and security warnings",
+      "Independent proof on fees, custody, and audited trading results is missing",
+    ],
+    bestFor: ["Caution-first users", "Regulator awareness", "Risk-averse traders"],
+    pricing: "Not published",
+    minimumDeposit: "Not verified",
+    url: "https://vectorai360.com/?f=trutera-trade-app-review&subid=BIT&src=ST",
+    summary:
+      "Trutera Trade App promotes crypto market access and analytics, but related domains carry low trust scores and phishing flags. Our review covers the warnings and the checks to run first.",
+    intro: [
+      "If you typed Trutera Trade App review, you probably want a straight answer before you put money in. Right now, public trust checks show serious red flags around domains linked to this name, so you should treat it with heavy caution.",
+      "Public listings mention crypto market access, analytics, and automated or AI assisted tools, but those descriptions do not prove how the app executes orders, holds funds, or handles withdrawals in real life.",
+    ],
+    verdict:
+      "Treat Trutera Trade claims with skepticism until independent proof improves. Never share one time codes, card numbers, or ID scans on unverified pages.",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    author: "Daniel Reeves",
+    sections: [
+      {
+        heading: "What is Trutera Trade App?",
+        paragraphs: [
+          "Public listings mention crypto market access, analytics, and automated or AI assisted tools. Those descriptions do not prove how the app executes orders, holds funds, or handles withdrawals in real life.",
+          "People searching for a Trutera Trade App review usually want to know if the app is real, safe, and worth their time. When a brand has young domains, security warnings, and scarce independent track records, hesitation is smart.",
+        ],
+      },
+      {
+        heading: "Is Trutera Trade App Legit or a Scam?",
+        paragraphs: [
+          "Current public checks raise strong caution because related domains show low trust scores and phishing warnings.",
+          "ScamAdviser flagged truteratrade.online with a very low trust score and recent registration, and Gridinsoft flagged trutera-trade.sbs for phishing signals. No verified regulatory license is confirmed.",
+        ],
+      },
+      {
+        heading: "How Does Trutera Trade App Work?",
+        paragraphs: [
+          "We look at public security scans, regulatory disclosures, fee clarity, and real user complaints rather than ad copy. If a platform hides basic facts, we tell you to pause.",
+          "Confirm ownership, test withdrawal rules, and limit exposure before sharing anything on a trading app.",
+        ],
+      },
+      {
+        heading: "Trutera Trade App Ratings and Our Verdict",
+        paragraphs: [
+          "Trutera Trade App earns 3.5 out of 5 in our review for its clear market focus, but the score comes with a hard warning.",
+          "Trust and safety are low based on current domain warnings, fee transparency is incomplete, and the track record is limited. Treat the claims with skepticism until independent proof improves.",
+        ],
+      },
+      {
+        heading: "Trutera Trade App Cost, Minimum Deposit, and Profit",
+        paragraphs: [
+          "Pricing and fees are not transparently published, and the minimum deposit is not independently verified.",
+          "Traders often run into surprise spreads, confusing leverage rules, and delayed support replies during busy markets. Clear documentation before you deposit saves you from arguing with a help desk later.",
+        ],
+      },
+      {
+        heading: "Conclusion Overview",
+        paragraphs: [
+          "Treat Trutera Trade claims with skepticism until independent proof improves.",
+          "Never share one time codes, card numbers, or ID scans on unverified pages, and keep savings separate from high risk trading accounts.",
+        ],
+      },
+    ],
+    tradingSteps: [
+      {
+        heading: "Confirm Ownership",
+        paragraphs: [
+          "Match the exact company name, legal address, and terms across independent sources.",
+        ],
+      },
+      {
+        heading: "Test Withdrawal Rules",
+        paragraphs: [
+          "Read payout terms, fees, and verification steps before depositing.",
+        ],
+      },
+      {
+        heading: "Limit Exposure",
+        paragraphs: [
+          "Keep savings separate from high risk trading accounts.",
+        ],
+      },
+    ],
+    supportedAssets: ["Crypto", "Forex", "Commodities"],
+    facts: {
+      technology: "Artificial intelligence",
+      paymentMethods: "Not published",
+      withdrawalTime: "Not published",
+      demoAccount: "Not offered",
+      mobileCompat: "Not specified",
+      registrationFee: "Not disclosed",
+      countries: "Not disclosed",
+      support: "Not specified",
+    },
+    factCheck: {
+      verified: [
+        "ScamAdviser flagged truteratrade.online with a very low trust score and recent registration",
+        "Gridinsoft flagged trutera-trade.sbs for phishing signals and security warnings",
+      ],
+      unverified: [
+        "No verified regulatory license confirmed",
+        "Minimum deposit and pricing are not transparently published",
+        "Independent proof on fees, custody, and audited trading results is missing",
+        "Support channels have limited public verification",
+      ],
+    },
+    faq: [
+      {
+        question: "Is Trutera Trade Safe To Use?",
+        answer:
+          "Current public checks raise strong caution because related domains show low trust scores and phishing warnings.",
+      },
+      {
+        question: "Does Trutera Trade Have Verified Reviews?",
+        answer:
+          "Independent, verified user reviews are very limited, so you should not rely on promotional pages alone.",
+      },
+      {
+        question: "What Should I Do If I Already Shared Details?",
+        answer:
+          "Change your passwords right away, contact your bank or card issuer, and watch your accounts for unusual activity.",
+      },
+      {
+        question: "How Can I Compare Trading Apps Fairly?",
+        answer:
+          "Check licensing, fee tables, withdrawal timelines, and security warnings side by side before opening an account.",
+      },
+    ],
+  },
 ];
