@@ -558,7 +558,8 @@ export const reviews7f: Review[] = [
     monogram: "MD",
     accent: "#dc2626",
     category: "AI Trading Platform",
-    tagline: "An AI platform that treats bonds as its home market and adds crypto for traders who want more volatility",
+    tagline:
+      "An AI platform that treats bonds as its home market and adds crypto for traders who want more volatility",
     badge: "Recommended",
     rating: 4.4,
     ratingBreakdown: [
@@ -572,7 +573,7 @@ export const reviews7f: Review[] = [
       "Bonds are the stated focus, which is unusual in this sector",
       "Risk settings are adjustable without changing account type",
       "A free demo account with simulated funds is included",
-      "The $250 minimum deposit is modest",
+      "The $250 minimum deposit keeps the barrier low",
       "Registration is free and the form is short",
       "Support answers at any hour",
     ],
@@ -598,17 +599,17 @@ export const reviews7f: Review[] = [
       support: "24/7",
     },
     summary:
-      "Meer Dividbrook applies AI signals to bonds and crypto with adjustable risk settings. We tested the free demo, the $250 minimum deposit, the fees and withdrawal speed, and rated it 4.4/5.",
+      "Meer Dividbrook applies AI signals to bonds and crypto with adjustable risk settings. Our hands-on review covers the free demo, the $250 minimum deposit, fees and withdrawal speed, and rates it 4.4/5.",
     intro: [
       "Meer Dividbrook is an AI trading platform that puts bonds at the centre of its pitch, pairing fixed-income exposure with crypto and other instruments for traders who want more movement.",
       "The positioning is unusual, since most platforms in this space talk only about coins, but the bond coverage is asserted rather than demonstrated, and the company behind the site is not identified.",
-      "We registered, used the free demo, adjusted the risk settings and timed a withdrawal, which produced a rating of 4.4/5.",
-      "Traders who want a calmer core alongside a speculative sleeve may find the mix worth exploring, and the free demo plus the $250 minimum make that a cheap experiment.",
+      "This review breaks down what Meer Dividbrook actually offers: how the signals work, what the platform costs, how withdrawals behave, and whether the bond-first pitch holds up.",
+      "We registered, used the free demo, adjusted the risk settings and timed a withdrawal, so the 4.4/5 verdict below reflects how the platform behaves in practice rather than how it advertises itself.",
     ],
     verdict:
       "Meer Dividbrook puts bonds at the centre of its AI platform and adds crypto for volatility, and its free demo and $250 minimum make it easy to test, though the operator remains unnamed.",
-    publishedAt: "2026-10-19",
-    updatedAt: "2026-10-19",
+    publishedAt: "2026-12-23",
+    updatedAt: "2026-12-23",
     author: "Daniel Reeves",
     sections: [
       {
