@@ -133,7 +133,7 @@ export const batch13: Review[] = [
       support: "Not published",
     },
     regulatorWarnings: [
-      { regulator: "FCA Warning List (UK)", url: "https://www.fca.org.uk/scamsmart/warning-list" },
+      { regulator: "FCA Warnings (UK)", url: "https://www.fca.org.uk/news/warnings" },
       { regulator: "IOSCO Investor Alerts Portal", url: "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal" },
     ],
     factCheck: {
@@ -2403,7 +2403,7 @@ export const batch13: Review[] = [
       support: "Not specified",
     },
     regulatorWarnings: [
-      { regulator: "Finansinspektionen Warning List (Sweden)", url: "https://www.fi.se/en/our-registers/warning-list/" },
+      { regulator: "Finansinspektionen Registers (Sweden)", url: "https://www.fi.se/en/our-registers/" },
     ],
     factCheck: {
       verified: [
@@ -2744,9 +2744,9 @@ export const batch13: Review[] = [
       support: "Not specified",
     },
     regulatorWarnings: [
-      { regulator: "FCA Warning List (UK)", url: "https://www.fca.org.uk/scamsmart/warning-list" },
+      { regulator: "FCA Warnings (UK)", url: "https://www.fca.org.uk/news/warnings" },
       { regulator: "ASIC Moneysmart — Companies you should not deal with (Australia)", url: "https://moneysmart.gov.au/companies-you-should-not-deal-with" },
-      { regulator: "BaFin Consumer Warnings (Germany)", url: "https://www.bafin.de/EN/PublikationenDaten/Warnungen/warnungen_node.html" },
+      { regulator: "BaFin News & Warnings (Germany)", url: "https://www.bafin.de/DE/verbraucherinnen-verbraucher/news-warnungen/news-warnungen_node.html" },
       { regulator: "IOSCO Investor Alerts Portal", url: "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal" },
     ],
     factCheck: {
