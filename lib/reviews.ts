@@ -78,6 +78,8 @@ export type Review = {
   facts: ReviewFacts;
   /** Optional editorial fact-check: claims we confirmed vs could not verify. */
   factCheck?: { verified: string[]; unverified: string[] };
+  /** Official regulator warning-list links, shown when a platform is flagged. */
+  regulatorWarnings?: { regulator: string; url: string }[];
   faq: Faq[];
 };
 

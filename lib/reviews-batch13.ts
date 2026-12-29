@@ -132,6 +132,10 @@ export const batch13: Review[] = [
       countries: "Not disclosed",
       support: "Not published",
     },
+    regulatorWarnings: [
+      { regulator: "FCA Warning List (UK)", url: "https://www.fca.org.uk/scamsmart/warning-list" },
+      { regulator: "IOSCO Investor Alerts Portal", url: "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal" },
+    ],
     factCheck: {
       verified: [
         "The FCA and IOSCO list the Immediate X Ai name as unlicensed",
@@ -1360,6 +1364,9 @@ export const batch13: Review[] = [
       countries: "Not disclosed",
       support: "Not specified",
     },
+    regulatorWarnings: [
+      { regulator: "ASIC Moneysmart — Companies you should not deal with (Australia)", url: "https://moneysmart.gov.au/companies-you-should-not-deal-with" },
+    ],
     factCheck: {
       verified: [
         "AI crypto research positioning is publicly advertised",
@@ -1890,6 +1897,10 @@ export const batch13: Review[] = [
       countries: "Not disclosed",
       support: "Not specified",
     },
+    regulatorWarnings: [
+      { regulator: "BCSC Investment Caution List (Canada)", url: "https://www.bcsc.bc.ca/enforcement/early-intervention/investment-caution-list" },
+      { regulator: "Central Bank of Russia — Warning List", url: "https://www.cbr.ru/eng/inside/warning-list/" },
+    ],
     factCheck: {
       verified: [
         "Websites using the Norden Core name describe AI assisted market analysis",
@@ -2391,6 +2402,9 @@ export const batch13: Review[] = [
       countries: "Not disclosed",
       support: "Not specified",
     },
+    regulatorWarnings: [
+      { regulator: "Finansinspektionen Warning List (Sweden)", url: "https://www.fi.se/en/our-registers/warning-list/" },
+    ],
     factCheck: {
       verified: [
         "Finansinspektionen published an investor alert dated October 6, 2026",
@@ -2729,6 +2743,12 @@ export const batch13: Review[] = [
       countries: "Not disclosed",
       support: "Not specified",
     },
+    regulatorWarnings: [
+      { regulator: "FCA Warning List (UK)", url: "https://www.fca.org.uk/scamsmart/warning-list" },
+      { regulator: "ASIC Moneysmart — Companies you should not deal with (Australia)", url: "https://moneysmart.gov.au/companies-you-should-not-deal-with" },
+      { regulator: "BaFin Consumer Warnings (Germany)", url: "https://www.bafin.de/EN/PublikationenDaten/Warnungen/warnungen_node.html" },
+      { regulator: "IOSCO Investor Alerts Portal", url: "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal" },
+    ],
     factCheck: {
       verified: [
         "Regulator notices are tied to named entities, websites and jurisdictions",

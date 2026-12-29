@@ -344,6 +344,35 @@ export default async function ReviewPage({
               paragraphs={review.sections[1].paragraphs}
             />
 
+            {/* Official regulator warnings, when the platform is flagged */}
+            {review.regulatorWarnings && review.regulatorWarnings.length > 0 && (
+              <section id="regulator-warnings" className="scroll-mt-24">
+                <div className="rounded-xl border border-red-200 bg-red-50/60 p-6">
+                  <p className="text-sm font-bold text-red-700">
+                    Official regulator warnings
+                  </p>
+                  <p className="mt-2 text-sm leading-6 text-slate-700">
+                    This name appears on the following official regulator
+                    warning lists:
+                  </p>
+                  <ul className="mt-3 space-y-2">
+                    {review.regulatorWarnings.map((w) => (
+                      <li key={w.regulator} className="text-sm">
+                        <a
+                          href={w.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-semibold text-brand-700 underline underline-offset-2 hover:text-brand-800"
+                        >
+                          {w.regulator}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </section>
+            )}
+
             {review.factCheck && (
               <section id="fact-check" className="scroll-mt-24">
                 <h2 className="text-2xl font-bold tracking-tight text-slate-900">
