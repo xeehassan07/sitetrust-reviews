@@ -133,8 +133,8 @@ export const batch13: Review[] = [
       support: "Not published",
     },
     regulatorWarnings: [
-      { regulator: "FCA Warnings (UK)", url: "https://www.fca.org.uk/news/warnings" },
-      { regulator: "IOSCO Investor Alerts Portal", url: "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal" },
+      { regulator: "FCA search: Immediate X Ai", url: "https://www.fca.org.uk/search?q=Immediate+X+Ai" },
+      { regulator: "IOSCO Investor Alerts Portal: Immediate X Ai", url: "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal&criteria=Immediate+X+Ai" },
     ],
     factCheck: {
       verified: [
@@ -1898,8 +1898,8 @@ export const batch13: Review[] = [
       support: "Not specified",
     },
     regulatorWarnings: [
-      { regulator: "BCSC Investment Caution List (Canada)", url: "https://www.bcsc.bc.ca/enforcement/early-intervention/investment-caution-list" },
-      { regulator: "Central Bank of Russia — Warning List", url: "https://www.cbr.ru/eng/inside/warning-list/" },
+      { regulator: "BCSC search: Norden Core", url: "https://www.bcsc.bc.ca/search?q=Norden+Core" },
+      { regulator: "Central Bank of Russia search: Norden Core", url: "https://www.cbr.ru/search/?text=Norden+Core" },
     ],
     factCheck: {
       verified: [
@@ -2403,7 +2403,7 @@ export const batch13: Review[] = [
       support: "Not specified",
     },
     regulatorWarnings: [
-      { regulator: "Finansinspektionen Registers (Sweden)", url: "https://www.fi.se/en/our-registers/" },
+      { regulator: "Finansinspektionen search: Ivory Kapitmoor", url: "https://www.fi.se/en/search/?query=Ivory+Kapitmoor" },
     ],
     factCheck: {
       verified: [
@@ -2744,10 +2744,8 @@ export const batch13: Review[] = [
       support: "Not specified",
     },
     regulatorWarnings: [
-      { regulator: "FCA Warnings (UK)", url: "https://www.fca.org.uk/news/warnings" },
-      { regulator: "ASIC Moneysmart — Companies you should not deal with (Australia)", url: "https://moneysmart.gov.au/companies-you-should-not-deal-with" },
-      { regulator: "BaFin News & Warnings (Germany)", url: "https://www.bafin.de/DE/verbraucherinnen-verbraucher/news-warnungen/news-warnungen_node.html" },
-      { regulator: "IOSCO Investor Alerts Portal", url: "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal" },
+      { regulator: "FCA search: Quantum AI", url: "https://www.fca.org.uk/search?q=Quantum+AI" },
+      { regulator: "IOSCO Investor Alerts Portal: Quantum AI", url: "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal&criteria=Quantum+AI" },
     ],
     factCheck: {
       verified: [
