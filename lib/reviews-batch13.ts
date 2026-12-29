@@ -2744,7 +2744,7 @@ export const batch13: Review[] = [
       support: "Not specified",
     },
     regulatorWarnings: [
-      { regulator: "FCA search: Quantum AI", url: "https://www.fca.org.uk/search?q=Quantum+AI" },
+      { regulator: "FCA Warning: Quantum AI", url: "https://www.fca.org.uk/news/warnings/quantum-ai" },
       { regulator: "IOSCO Investor Alerts Portal: Quantum AI", url: "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal&criteria=Quantum+AI" },
     ],
     factCheck: {
