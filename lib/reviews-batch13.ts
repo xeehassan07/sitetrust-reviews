@@ -41,15 +41,15 @@ export const batch13: Review[] = [
     minimumDeposit: "$250",
     url: "https://vectorai360.com/?f=immediate-chainx-ai&subid=BIT&src=ST",
     summary:
-      "Immediate ChainX AI is not one platform but a cluster of near-identical clone domains tied to the Immediate Chenix and Immediate X Ai network, flagged by the FCA and IOSCO and built around a fake-withdrawal-tax scam, which is why we rate it 3.5/5 for presentation but still say avoid.",
+      "Immediate ChainX AI is not one platform but a cluster of near-identical clone domains tied to the Immediate Chenix and Immediate X Ai network, flagged by the FCA and IOSCO and built around a fake-withdrawal-tax scam, which is why this review ends with a warning rather than a score.",
     intro: [
       "Immediate ChainX AI is a name that does not lead to one website. Search it and you land on a string of near-identical domains such as Immediate Chenix, Immediate X Ai and lookalike clones, all pushing the same AI trading pitch.",
       "That alone is a red flag, and the trail only gets worse from there. The network is documented on scam checkers with trust scores of 1 out of 100, and the UK FCA and IOSCO have both flagged the Immediate X Ai name as unlicensed.",
       "We followed the pattern reported by users and regulators rather than the marketing. The story is consistent: fake profits on a dashboard, then a blocked withdrawal, then a demand for a tax payment to release funds that never arrives.",
-      "No legitimate operator sits behind any of these domains, which is why this review ends with a warning and a 3.5/5 score for presentation rather than a full recommendation.",
+      "No legitimate operator sits behind any of these domains, which is why this review ends with a warning rather than a recommendation.",
     ],
     verdict:
-      "Immediate ChainX AI is a regulator-flagged clone network, not a real trading platform. It fakes profits, blocks withdrawals and demands a tax that victims never recover, so we rate it 3.5/5 for its polished front end but still tell you to avoid it entirely.",
+      "Immediate ChainX AI is a regulator-flagged clone network, not a real trading platform. It fakes profits, blocks withdrawals and demands a tax that victims never recover, so we tell you to avoid it entirely.",
     publishedAt: "2026-11-03",
     updatedAt: "2026-11-03",
     author: "Daniel Reeves",
@@ -81,8 +81,8 @@ export const batch13: Review[] = [
       {
         heading: "Immediate ChainX AI Ratings and Our Verdict",
         paragraphs: [
-          "Immediate ChainX AI earns 3.5 out of 5 in our review for its polished presentation, but the regulator flags and the withdrawal-tax pattern mean the score comes with a hard warning.",
-          "The score reflects the polished front end alone. There is no feature set, support team or trading result worth trusting here, and the template exists only to collect deposits, not to trade.",
+          "We are not assigning Immediate ChainX AI a numerical score. The regulator flags and the withdrawal-tax pattern are the findings that matter, not a star rating.",
+          "There is no feature set, support team or trading result worth trusting here, and the template exists only to collect deposits, not to trade.",
         ],
       },
       {
@@ -136,6 +136,7 @@ export const batch13: Review[] = [
       { regulator: "FCA search: Immediate X Ai", url: "https://www.fca.org.uk/search?q=Immediate+X+Ai" },
       { regulator: "IOSCO Investor Alerts Portal: Immediate X Ai", url: "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal&criteria=Immediate+X+Ai" },
     ],
+    noRating: true,
     factCheck: {
       verified: [
         "The FCA and IOSCO list the Immediate X Ai name as unlicensed",
@@ -1314,7 +1315,7 @@ export const batch13: Review[] = [
       {
         heading: "AI Pro App Ratings and Our Verdict",
         paragraphs: [
-          "AI Pro App earns 3.5 out of 5 in our review for its advertised research toolkit, though ease of use, transparency, security and support still need independent verification.",
+          "We are not assigning AI Pro App a numerical score. Ease of use, transparency, security and support still need independent verification, and the Australian regulatory warning matters more than any rating.",
           "In our assessment, feature descriptions are available but practical testing is missing, company transparency needs further checks, and security arrangements have not been independently assessed. The Australian regulatory warning is a serious concern.",
         ],
       },
@@ -1367,6 +1368,7 @@ export const batch13: Review[] = [
     regulatorWarnings: [
       { regulator: "ASIC Moneysmart — Companies you should not deal with (Australia)", url: "https://moneysmart.gov.au/companies-you-should-not-deal-with" },
     ],
+    noRating: true,
     factCheck: {
       verified: [
         "AI crypto research positioning is publicly advertised",
@@ -1841,8 +1843,8 @@ export const batch13: Review[] = [
       {
         heading: "Norden Core Ratings and Our Verdict",
         paragraphs: [
-          "Norden Core AI earns 3.5 out of 5 in our review for its described technology concepts, but the assessment comes with a hard requirement for further verification.",
-          "Website information is inconsistent, AI feature claims are not independently verified, and the regulatory position raises significant concerns. Independent testing would be needed before this score could go higher.",
+          "We are not assigning Norden Core AI a numerical score. The assessment comes with a hard requirement for further verification.",
+          "Website information is inconsistent, AI feature claims are not independently verified, and the regulatory position raises significant concerns.",
         ],
       },
       {
@@ -1901,6 +1903,7 @@ export const batch13: Review[] = [
       { regulator: "BCSC search: Norden Core", url: "https://www.bcsc.bc.ca/search?q=Norden+Core" },
       { regulator: "Central Bank of Russia search: Norden Core", url: "https://www.cbr.ru/search/?text=Norden+Core" },
     ],
+    noRating: true,
     factCheck: {
       verified: [
         "Websites using the Norden Core name describe AI assisted market analysis",
@@ -2346,7 +2349,7 @@ export const batch13: Review[] = [
       {
         heading: "Ivory Kapitmoor Rating and Our Verdict",
         paragraphs: [
-          "Ivory Kapitmoor earns 3.5 out of 5 in our review for its clear website terms, but the score comes with a hard warning.",
+          "We are not assigning Ivory Kapitmoor a numerical score. The regulatory warning and unresolved identity questions are the findings that matter.",
           "The regulatory warning and unresolved identity questions are material concerns. We cannot responsibly describe Ivory Kapitmoor as a verified or trusted trading provider based on the evidence reviewed.",
         ],
       },
@@ -2405,6 +2408,7 @@ export const batch13: Review[] = [
     regulatorWarnings: [
       { regulator: "Finansinspektionen search: Ivory Kapitmoor", url: "https://www.fi.se/en/search/?query=Ivory+Kapitmoor" },
     ],
+    noRating: true,
     factCheck: {
       verified: [
         "Finansinspektionen published an investor alert dated October 6, 2026",
@@ -2687,8 +2691,8 @@ export const batch13: Review[] = [
       {
         heading: "Quantum AI Ratings and Our Verdict",
         paragraphs: [
-          "Quantum AI earns 3.5 out of 5 in our review for the concept it promotes, but the score comes with a hard warning.",
-          "The public regulator warnings matter more than any editorial score, particularly when the exact website and legal company behind an offer remain unclear. Pause before depositing and verify the exact operator with your financial regulator.",
+          "We are not assigning Quantum AI a numerical score. The public regulator warnings matter more than any editorial score.",
+          "The exact website and legal company behind an offer remain unclear. Pause before depositing and verify the exact operator with your financial regulator.",
         ],
       },
       {
@@ -2747,6 +2751,7 @@ export const batch13: Review[] = [
       { regulator: "FCA Warning: Quantum AI", url: "https://www.fca.org.uk/news/warnings/quantum-ai" },
       { regulator: "IOSCO Investor Alerts Portal: Quantum AI", url: "https://www.iosco.org/investor_protection/?subsection=investor_alerts_portal&criteria=Quantum+AI" },
     ],
+    noRating: true,
     factCheck: {
       verified: [
         "Regulator notices are tied to named entities, websites and jurisdictions",

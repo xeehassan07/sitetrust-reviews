@@ -187,14 +187,18 @@ export default async function ReviewPage({
             </div>
           </div>
           <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-slate-500">
-            <span className="flex items-center gap-1.5">
-              <RatingStars rating={review.rating} className="h-4 w-4" />
-              <span className="font-bold text-slate-900">
-                {review.rating.toFixed(1)}
-              </span>
-              <span className="text-slate-400">/ 5</span>
-            </span>
-            <span className="text-slate-300" aria-hidden="true">·</span>
+            {!review.noRating && (
+              <>
+                <span className="flex items-center gap-1.5">
+                  <RatingStars rating={review.rating} className="h-4 w-4" />
+                  <span className="font-bold text-slate-900">
+                    {review.rating.toFixed(1)}
+                  </span>
+                  <span className="text-slate-400">/ 5</span>
+                </span>
+                <span className="text-slate-300" aria-hidden="true">·</span>
+              </>
+            )}
             <span className="font-semibold text-brand-700">{review.badge}</span>
             <span className="text-slate-300" aria-hidden="true">·</span>
             <span>
@@ -251,18 +255,20 @@ export default async function ReviewPage({
                 <dd className="text-sm leading-6 text-slate-600">{row.value}</dd>
               </div>
             ))}
-            <div className="grid gap-1 border-t border-slate-100 bg-slate-50 px-5 py-3.5 sm:grid-cols-[13rem_1fr] sm:gap-6">
-              <dt className="text-sm font-semibold text-slate-900">
-                {m.review.ourRating}
-              </dt>
-              <dd className="flex items-center gap-2 text-sm text-slate-600">
-                <RatingStars rating={review.rating} className="h-4 w-4" />
-                <span className="font-bold text-slate-900">
-                  {review.rating.toFixed(1)}
-                </span>
-                <span className="text-slate-400">/ 5</span>
-              </dd>
-            </div>
+            {!review.noRating && (
+              <div className="grid gap-1 border-t border-slate-100 bg-slate-50 px-5 py-3.5 sm:grid-cols-[13rem_1fr] sm:gap-6">
+                <dt className="text-sm font-semibold text-slate-900">
+                  {m.review.ourRating}
+                </dt>
+                <dd className="flex items-center gap-2 text-sm text-slate-600">
+                  <RatingStars rating={review.rating} className="h-4 w-4" />
+                  <span className="font-bold text-slate-900">
+                    {review.rating.toFixed(1)}
+                  </span>
+                  <span className="text-slate-400">/ 5</span>
+                </dd>
+              </div>
+            )}
           </dl>
         </section>
 
@@ -457,54 +463,56 @@ export default async function ReviewPage({
                 {review.sections[3].heading}
               </h2>
 
-              <div className="mt-5 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
-                <div className="grid gap-8 lg:grid-cols-[14rem_1fr] lg:items-center lg:gap-12">
-                  {/* Overall score */}
-                  <div className="flex flex-col items-center text-center">
-                    <span className="text-6xl font-bold leading-none tracking-tight text-slate-900">
-                      {review.rating.toFixed(1)}
-                    </span>
-                    <RatingStars
-                      rating={review.rating}
-                      className="mt-3 h-5 w-5"
-                    />
-                    <span className="mt-3 inline-flex items-center rounded-full bg-amber-50 px-3 py-1 text-sm font-semibold text-amber-700 ring-1 ring-inset ring-amber-200">
-                      {review.rating >= 4.5
-                        ? m.review.verdictExcellent
-                        : review.rating >= 4.0
-                          ? m.review.verdictVeryGood
-                          : review.rating >= 3.0
-                            ? m.review.verdictGood
-                            : m.review.verdictMixed}
-                    </span>
-                    <span className="mt-3 text-xs font-medium uppercase tracking-wide text-slate-400">
-                      {m.review.editorialRating}
-                    </span>
-                  </div>
+              {!review.noRating && (
+                <div className="mt-5 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+                  <div className="grid gap-8 lg:grid-cols-[14rem_1fr] lg:items-center lg:gap-12">
+                    {/* Overall score */}
+                    <div className="flex flex-col items-center text-center">
+                      <span className="text-6xl font-bold leading-none tracking-tight text-slate-900">
+                        {review.rating.toFixed(1)}
+                      </span>
+                      <RatingStars
+                        rating={review.rating}
+                        className="mt-3 h-5 w-5"
+                      />
+                      <span className="mt-3 inline-flex items-center rounded-full bg-amber-50 px-3 py-1 text-sm font-semibold text-amber-700 ring-1 ring-inset ring-amber-200">
+                        {review.rating >= 4.5
+                          ? m.review.verdictExcellent
+                          : review.rating >= 4.0
+                            ? m.review.verdictVeryGood
+                            : review.rating >= 3.0
+                              ? m.review.verdictGood
+                              : m.review.verdictMixed}
+                      </span>
+                      <span className="mt-3 text-xs font-medium uppercase tracking-wide text-slate-400">
+                        {m.review.editorialRating}
+                      </span>
+                    </div>
 
-                  {/* Breakdown */}
-                  <div className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
-                    {review.ratingBreakdown.map((b) => (
-                      <div key={b.label}>
-                        <div className="flex items-baseline justify-between gap-2">
-                          <span className="text-sm font-medium text-slate-700">
-                            {b.label}
-                          </span>
-                          <span className="text-sm font-bold text-slate-900">
-                            {b.score.toFixed(1)}
-                          </span>
+                    {/* Breakdown */}
+                    <div className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
+                      {review.ratingBreakdown.map((b) => (
+                        <div key={b.label}>
+                          <div className="flex items-baseline justify-between gap-2">
+                            <span className="text-sm font-medium text-slate-700">
+                              {b.label}
+                            </span>
+                            <span className="text-sm font-bold text-slate-900">
+                              {b.score.toFixed(1)}
+                            </span>
+                          </div>
+                          <div className="mt-2 h-2 overflow-hidden rounded-full bg-slate-100">
+                            <div
+                              className="h-full rounded-full bg-brand-500"
+                              style={{ width: `${(b.score / 5) * 100}%` }}
+                            />
+                          </div>
                         </div>
-                        <div className="mt-2 h-2 overflow-hidden rounded-full bg-slate-100">
-                          <div
-                            className="h-full rounded-full bg-brand-500"
-                            style={{ width: `${(b.score / 5) * 100}%` }}
-                          />
-                        </div>
-                      </div>
-                    ))}
+                      ))}
+                    </div>
                   </div>
                 </div>
-              </div>
+              )}
 
               <div className="mt-6 space-y-4">
                 {review.sections[3].paragraphs.map((p) => (

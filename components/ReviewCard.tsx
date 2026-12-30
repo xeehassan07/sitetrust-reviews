@@ -19,7 +19,13 @@ export default function ReviewCard({
 
   return (
     <article className="surface surface-hover flex h-full flex-col p-6">
-      <RatingBadgeWithStars rating={review.rating} />
+      {review.noRating ? (
+        <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-red-50 px-3 py-1 text-xs font-bold text-red-700 ring-1 ring-red-100">
+          Warning
+        </span>
+      ) : (
+        <RatingBadgeWithStars rating={review.rating} />
+      )}
 
       <h3 className="mt-2 text-lg font-bold tracking-tight text-slate-900">
         <Link href={href} className="focus-ring rounded hover:text-brand-700">

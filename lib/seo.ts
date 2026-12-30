@@ -146,12 +146,16 @@ export function jsonLdReview(review: Review, locale: Locale) {
       name: site.name,
       url: site.url,
     },
-    reviewRating: {
-      "@type": "Rating",
-      ratingValue: review.rating,
-      bestRating: 5,
-      worstRating: 1,
-    },
+    ...(review.noRating
+      ? {}
+      : {
+          reviewRating: {
+            "@type": "Rating",
+            ratingValue: review.rating,
+            bestRating: 5,
+            worstRating: 1,
+          },
+        }),
     reviewBody: review.verdict,
     datePublished: toIsoDate(review.publishedAt),
     dateModified: toIsoDate(review.updatedAt),

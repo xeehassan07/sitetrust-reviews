@@ -81,10 +81,16 @@ export default function BestPlatformsTable({
                   </Link>
                 </td>
                 <td className="px-5 py-4">
-                  <span className="font-bold text-slate-900">
-                    {r.rating.toFixed(1)}
-                  </span>
-                  <RatingStars rating={r.rating} className="h-3 w-3" />
+                  {r.noRating ? (
+                    <span className="font-semibold text-red-700">Not rated</span>
+                  ) : (
+                    <>
+                      <span className="font-bold text-slate-900">
+                        {r.rating.toFixed(1)}
+                      </span>
+                      <RatingStars rating={r.rating} className="h-3 w-3" />
+                    </>
+                  )}
                 </td>
                 <td className="px-5 py-4 text-slate-600">{r.bestFor[0]}</td>
                 <td className="px-5 py-4 text-slate-600">

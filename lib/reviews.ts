@@ -80,6 +80,8 @@ export type Review = {
   factCheck?: { verified: string[]; unverified: string[] };
   /** Official regulator warning-list links, shown when a platform is flagged. */
   regulatorWarnings?: { regulator: string; url: string }[];
+  /** Flagged platforms get no numerical score or stars anywhere. */
+  noRating?: boolean;
   faq: Faq[];
 };
 
@@ -87,7 +89,7 @@ export type Review = {
 export type ComparisonRow = Pick<
   Review,
   "slug" | "name" | "category" | "rating" | "bestFor" | "pricing" | "url"
->;
+> & { noRating?: boolean };
 
 /** Project a (possibly localized) review down to its comparison-table fields. */
 export function toComparisonRow(review: Review): ComparisonRow {
@@ -99,6 +101,7 @@ export function toComparisonRow(review: Review): ComparisonRow {
     bestFor: review.bestFor,
     pricing: review.pricing,
     url: review.url,
+    noRating: review.noRating,
   };
 }
 
@@ -121,6 +124,7 @@ export type ReviewCardData = Pick<
 > & {
   /** Precomputed read time, so the client never has to ship the full prose. */
   readMinutes: number;
+  noRating?: boolean;
 };
 
 /** Estimate reading time from a review's full prose (server-side only). */
@@ -155,6 +159,7 @@ export function toReviewCardData(review: Review): ReviewCardData {
     tagline: review.tagline,
     publishedAt: review.publishedAt,
     readMinutes: readMinutes(review),
+    noRating: review.noRating,
   };
 }
 
