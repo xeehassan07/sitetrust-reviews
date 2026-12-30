@@ -93,7 +93,7 @@ function TextSection({
       <div className="mt-5 space-y-4">
         {paragraphs.map((p) => (
           <p key={p} className="text-[17px] leading-8 text-slate-600">
-            {p}
+            {renderRich(p)}
           </p>
         ))}
       </div>
@@ -101,17 +101,35 @@ function TextSection({
   );
 }
 
-/** Render a paragraph string, turning **bold** spans into <strong>. */
+/** Render a paragraph string: **bold** spans become <strong> and
+ *  [label](url) markdown links become clickable <a> tags. */
 function renderRich(text: string) {
-  return text.split("**").map((part, i) =>
-    i % 2 === 1 ? (
-      <strong key={i} className="font-semibold text-slate-900">
-        {part}
-      </strong>
-    ) : (
-      <span key={i}>{part}</span>
-    ),
-  );
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, i) => {
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link) {
+      return (
+        <a
+          key={i}
+          href={link[2]}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-brand-700 underline underline-offset-2 hover:text-brand-800"
+        >
+          {link[1]}
+        </a>
+      );
+    }
+    return part.split("**").map((sub, j) =>
+      j % 2 === 1 ? (
+        <strong key={j} className="font-semibold text-slate-900">
+          {sub}
+        </strong>
+      ) : (
+        <span key={j}>{sub}</span>
+      ),
+    );
+  });
 }
 
 export default async function ReviewPage({
