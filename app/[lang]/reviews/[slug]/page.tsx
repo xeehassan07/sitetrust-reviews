@@ -438,14 +438,22 @@ export default async function ReviewPage({
               </div>
             </section>
 
-            {/* How the system works */}
-            <TextSection
-              id="how-system-works"
-              heading={interpolate(m.review.howSystemWorksTitle, {
-                name: review.name,
-              })}
-              paragraphs={m.review.howSystemWorksBody}
-            />
+            {/* How the system works — the review's own section when present */}
+            {review.sections[2] ? (
+              <TextSection
+                id="how-system-works"
+                heading={review.sections[2].heading}
+                paragraphs={review.sections[2].paragraphs}
+              />
+            ) : (
+              <TextSection
+                id="how-system-works"
+                heading={interpolate(m.review.howSystemWorksTitle, {
+                  name: review.name,
+                })}
+                paragraphs={m.review.howSystemWorksBody}
+              />
+            )}
 
             {/* Pros and cons */}
             <section id="pros-cons" className="scroll-mt-24">
@@ -681,6 +689,16 @@ export default async function ReviewPage({
               heading={review.sections[5].heading}
               paragraphs={review.sections[5].paragraphs}
             />
+
+            {/* Extra content sections beyond the standard template */}
+            {review.sections.slice(6).map((s, i) => (
+              <TextSection
+                key={s.heading}
+                id={`extra-${i + 1}`}
+                heading={s.heading}
+                paragraphs={s.paragraphs}
+              />
+            ))}
 
             {/* Ready to try */}
             <div className="mt-10 flex flex-col items-center gap-3 text-center">

@@ -3921,8 +3921,42 @@ export const batch13: Review[] = [
       {
         heading: "Bitget Fees, Minimum Deposit, and Withdrawal Costs",
         paragraphs: [
-          "Trading costs depend on the product, market, account tier, promotions and any applicable discounts. Spot fees may differ by maker or taker status, trading pair and VIP level, while futures trading can involve maker and taker fees as well as funding payments.",
-          "There may not be one universal minimum deposit for every coin, network and payment method, and withdrawal charges depend on the cryptocurrency and network. Confirm the current rates in your account before trading.",
+          "Trading costs depend on the product, market, account tier, promotions and any applicable discounts. Check the fee information shown in your own account before trading.",
+          "Spot fees may differ by maker or taker status, trading pair, VIP level and promotions. Do not rely on a fee figure copied from an old review — confirm the current rate in the account fee schedule.",
+          "Futures trading can involve maker and taker fees as well as funding payments, and leverage can increase the impact of price movements and trading costs.",
+          "There may not be one universal minimum deposit for every coin, network and payment method, and withdrawal charges depend on the cryptocurrency and network. Confirm the selected network carefully; sending assets over an unsupported network can result in loss.",
+        ],
+      },
+      {
+        heading: "What You Should Check Before Using Bitget",
+        paragraphs: [
+          "Find the legal entity named in the account terms and confirm whether it is authorized to provide the specific service you intend to use. Do not assume that a registration for one activity covers derivatives, investment products or every other service.",
+          "Review deposit methods, withdrawal limits, network fees, processing times and account restrictions, and make sure you understand how to withdraw your assets before transferring funds. Spot, futures and leveraged products carry different risks — futures can magnify losses and may lead to liquidation.",
+          "Use strong, unique passwords and enable available account security measures. Be cautious of messages asking for passwords, verification codes or wallet access.",
+        ],
+      },
+      {
+        heading: "Bitget Security, Proof Of Reserves, and User Risks",
+        paragraphs: [
+          "Bitget describes account security measures such as two-factor authentication and anti-phishing protections. These can reduce some account takeover risks, but they cannot eliminate phishing, compromised devices or mistakes by users.",
+          "Bitget publishes Proof of Reserves information. Reserve reports can provide information about specified assets and wallet balances, but they are not automatically a full independent audit of the company's liabilities, financial health or internal controls.",
+          "When you leave cryptocurrency on a centralized exchange, you depend on that provider's systems, policies and ability to process withdrawals. Consider how much you need to keep on the platform and understand the risks before depositing. Never share your password, two-factor codes, recovery phrases or private keys with anyone claiming to be support.",
+        ],
+      },
+      {
+        heading: "Bitget Supported Assets and Countries",
+        paragraphs: [
+          "Bitget lists multiple cryptocurrency markets. Supported assets and trading pairs can change, and availability may differ by region or product. Examples of widely traded digital assets include Bitcoin (BTC), Ethereum (ETH), Tether (USDT), Solana (SOL) and XRP.",
+          "Bitget's services are not available under identical conditions in every country. The official ASIC notice concerns certain unlicensed crypto futures products offered to Australian investors, and the Thailand SEC's November 2026 notice states that access blocking was to take effect from 5 December 2026.",
+          "Before placing an order, check the exact trading pair, liquidity, spread, deposit network and withdrawal support, and confirm the current restricted locations list plus your local regulator's register before registering.",
+        ],
+      },
+      {
+        heading: "Official Government and Regulatory Resources",
+        paragraphs: [
+          "Use regulator websites to check the legal position in your location. These are official public authority resources, not third-party review sites.",
+          "The official ASIC investor alert on Bitget concerns unlicensed crypto futures products for Australian investors. The Thailand SEC enforcement notice is dated 5 November 2026 and concerns BG Limited and Bitget in Thailand.",
+          "The French AMF notice includes an update stating that bitget.com was removed from the crypto-asset blacklist on 9 July 2026, so the older blacklist notice should not be described as a current listing after that removal.",
         ],
       },
       {
