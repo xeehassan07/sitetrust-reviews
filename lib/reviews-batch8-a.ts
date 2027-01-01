@@ -551,7 +551,7 @@ export const reviews8a: Review[] = [
   {
     slug: "fxalchemist",
     name: "FXAlchemist",
-    title: "FXAlchemist Review 2026: AI Signals, Fees & Verdict",
+    title: "FXAlchemist Review 2027: AI Signals, Fees & Verdict",
     metaDescription:
       "We tested FXAlchemist's AI signals, $250 minimum deposit and withdrawal speed. Read our hands-on 4.3/5 verdict before you sign up.",
     monogram: "FX",
@@ -606,8 +606,8 @@ export const reviews8a: Review[] = [
     ],
     verdict:
       "FXAlchemist brings disciplined, drawdown-capped forex automation to MT4 and MT5, but a self-reported record and some pricing ambiguity hold it to 4.3/5.",
-    publishedAt: "2026-10-19",
-    updatedAt: "2026-10-19",
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
     author: "Daniel Reeves",
     sections: [
       {
